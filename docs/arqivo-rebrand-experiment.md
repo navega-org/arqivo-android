@@ -189,3 +189,15 @@ claro (verde sobre verde) e ficava invisível. Agora o drawer mantém o logo emb
 `show_server_logo_in_drawer=false` em `values/setup.xml` (`DrawerHeaderController.kt`); a cor de fundo continua vindo do
 servidor. Com `true`, volta o comportamento original. Alternativa no servidor: subir o logo para fundo escuro no
 Theming, mas ele também é usado na tela de login e em e-mails do servidor.
+
+## 8. Itens removidos das Configurações
+Removidos de **Configurações > Mais**: "Sincronizar calendário e contatos" (atalho de configuração do DAVx⁵;
+`DavX5Launcher.kt` e a entrada `<queries>` do manifesto foram apagados), "Ajuda" e "Recomendar a um amigo". Removidos de
+**Configurações > Sobre**: "Privacidade", "Obter código-fonte" e "Licença" (ficou só "arqivo Android app"). Também saíram
+os flags/URLs de `values/setup.xml` e as strings de `values/strings.xml` que só esses itens usavam (as traduções em
+`values-*` não foram tocadas). O backup diário de contatos/calendário, os logs e o Imprint continuam.
+
+> **Atenção (licença):** tirar "Obter código-fonte" e "Licença" da interface conflita com o item 3.2. Para uso pessoal
+> neste aparelho não há problema, mas **antes de distribuir o APK a terceiros** é preciso devolver um link para o código
+> do fork (AGPL-3.0 §13), o texto da licença e uma política de privacidade própria do arqivo (o link removido apontava
+> para `nextcloud.com/privacy`).

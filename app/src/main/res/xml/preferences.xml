@@ -90,10 +90,6 @@
         android:title="@string/prefs_category_more"
         android:key="more">
         <Preference
-            android:title="@string/prefs_calendar_contacts"
-            android:key="calendar_contacts"
-            android:summary="@string/prefs_calendar_contacts_summary" />
-        <Preference
             android:title="@string/backup_title"
             android:key="backup"
             android:summary="@string/prefs_daily_backup_summary" />
@@ -121,12 +117,6 @@
             android:key="renew_e2e_certificate" />
 
         <Preference
-            android:title="@string/prefs_help"
-            android:key="help" />
-        <Preference
-            android:title="@string/prefs_recommend"
-            android:key="recommend" />
-        <Preference
             android:title="@string/logs_title"
             android:key="logger"
             android:summary="@string/logs_summary" />
@@ -135,18 +125,6 @@
             android:key="imprint" />
     </PreferenceCategory>
 	<PreferenceCategory android:title="@string/prefs_category_about" android:key="about">
-		<Preference
-			android:title="@string/privacy"
-			android:id="@+id/privacy"
-			android:key="privacy"/>
-		<Preference
-			android:title="@string/prefs_sourcecode"
-			android:id="@+id/sourcecode"
-			android:key="sourcecode"/>
-		<Preference
-			android:title="@string/prefs_license"
-			android:id="@+id/license"
-			android:key="license"/>
 		<Preference android:title="@string/about_title" android:id="@+id/about_app" android:key="about_app" />
 	</PreferenceCategory>
 

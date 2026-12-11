@@ -174,11 +174,6 @@
     <string name="prefs_show_ecosystem_apps_summary">Show app suggestions in the navigation heading</string>
     <string name="prefs_enable_media_scan_notifications">Show media scan notifications</string>
     <string name="prefs_enable_media_scan_notifications_summary">Notify about newly found media folders</string>
-    <string name="prefs_calendar_contacts">Sync calendar and contacts</string>
-    <string name="prefs_calendar_contacts_summary">Set up DAVx⁵ (formerly known as DAVdroid) (v1.3.0+) for current account</string>
-    <string name="prefs_davx5_setup_error">Unexpected error while setting up DAVx⁵ (formerly known as DAVdroid)</string>
-    <string name="prefs_calendar_contacts_no_store_error">Neither F-Droid nor Google Play is installed</string>
-    <string name="prefs_calendar_contacts_sync_setup_successful">Calendar and contacts sync set up</string>
     <string name="prefs_daily_backup_summary">Daily backup of your calendar and contacts</string>
     <string name="prefs_daily_contact_backup_summary">Daily backup of your contacts</string>
     <string name="prefs_sycned_folders_summary">Manage folders for auto upload</string>
@@ -186,8 +181,6 @@
     <string name="prefs_all_files_access_title">All files access</string>
     <string name="prefs_all_files_access_summary">Allow the app to access and manage all files on your device</string>
 
-    <string name="prefs_help">Help</string>
-    <string name="prefs_recommend">Recommend to a friend</string>
     <string name="prefs_imprint">Imprint</string>
     <string name="prefs_value_theme_light">Light</string>
     <string name="prefs_value_theme_dark">Dark</string>
@@ -219,10 +212,6 @@
         <item quantity="one">%d hour ago</item>
         <item quantity="other">%d hours ago</item>
     </plurals>
-
-    <string name="recommend_subject">Try %1$s on your device!</string>
-    <string name="recommend_text">I want to invite you to use %1$s on your device.\nDownload here: %2$s</string>
-    <string name="recommend_urls">%1$s or %2$s</string>
 
     <string name="auth_host_url">Server address https://…</string>
     <string name="sync_string_files">Files</string>
@@ -874,7 +863,6 @@
     <string name="contact_backup_title">Contacts backup</string>
     <string name="drawer_logout">Log out</string>
     <string name="picture_set_as_no_app">No app found to set a picture with</string>
-    <string name="privacy">Privacy</string>
     <string name="file_not_found">File not found</string>
     <string name="file_not_synced">File could not be synced. Showing latest available version.</string>
 
@@ -919,9 +907,6 @@
     <string name="foreground_service_upload">Uploading files…</string>
     <string name="worker_download">Downloading files…</string>
 
-    <string name="prefs_sourcecode">Get source code</string>
-    <string name="prefs_license">License</string>
-    <string name="prefs_gpl_v2">GNU General Public License, version 2</string>
     <string name="push_notifications_not_implemented">Push notifications disabled due to dependencies on proprietary Google Play services.</string>
     <string name="push_notifications_old_login">No push notifications due to outdated login session. Please consider re-adding your account.</string>
     <string name="push_notifications_temp_error">Push notifications currently not available.</string>
@@ -1103,7 +1088,6 @@
     <string name="note_could_not_sent">Could not send note</string>
     <string name="hint_note">Note</string>
     <string name="no_browser_available">No app available to handle links</string>
-    <string name="no_pdf_app_available">No App available to handle PDF</string>
     <string name="no_email_app_available">No App available to handle mail address</string>
     <string name="no_map_app_availble">No App available to handle maps</string>
     <string name="share_via_link_hide_download">Hide download</string>
