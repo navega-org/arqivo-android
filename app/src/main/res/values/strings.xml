@@ -1061,12 +1061,7 @@
     <string name="prefs_e2e_no_device_credentials">To show mnemonic please enable device credentials.</string>
     <string name="error_retrieving_mnemonic">Error retrieving mnemonic!</string>
     <string name="login">Log in</string>
-    <string name="signup_with_provider">Sign up with provider</string>
-    <string name="host_your_own_server">Host your own server</string>
-    <string name="first_run_1_text">Keep your data secure and under your control</string>
-    <string name="first_run_2_text">Keep your files up to date on every device</string>
-    <string name="first_run_3_text">Share files with the people you choose</string>
-    <string name="first_run_4_text">Find and manage your files in one place</string>
+    <string name="arqivo_logo_content_description">arqivo logo</string>
     <string name="restore_button_description">Restore deleted file</string>
     <string name="restore">Restore file</string>
     <string name="restore_item">Restore</string>

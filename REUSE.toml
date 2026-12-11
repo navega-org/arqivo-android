@@ -42,7 +42,7 @@ SPDX-FileCopyrightText = "2017-2025 Nextcloud GmbH <https://nextcloud.com/tradem
 SPDX-License-Identifier = "LicenseRef-NextcloudTrademarks"
 
 [[annotations]]
-path = ["app/src/main/res/mipmap-**dpi/ic_launcher.png", "app/src/main/ic_launcher-web.png", "app/src/main/ic_launcher-web-round.png", "app/src/main/res/drawable-nodpi/arqivo_cloud_pattern.png"]
+path = ["app/src/main/res/mipmap-**dpi/ic_launcher.png", "app/src/main/ic_launcher-web.png", "app/src/main/ic_launcher-web-round.png"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 arqivo (titular legal a definir)"
 SPDX-License-Identifier = "LicenseRef-ArqivoBrand"

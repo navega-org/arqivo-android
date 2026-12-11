@@ -4,7 +4,7 @@
 -->
 # Experimento: rebranding visual "Nextcloud" → "arqivo"
 
-Branch: `experiment/arqivo-rebrand` (a partir de `master` @ `4a10583`). Nada foi commitado.
+Branch: `experiment/arqivo-rebrand` (a partir de `master` @ `4a10583`).
 Variante testada: `gplayDebug` (`applicationId` `com.nextcloud.client`), instalada por cima da versão anterior.
 
 Fonte da identidade: `~/Documents/manual-marca/arqivo-identidade-04/` (logo, ícones, tokens, fontes, grafismos).
@@ -30,8 +30,6 @@ Fonte da identidade: `~/Documents/manual-marca/arqivo-identidade-04/` (logo, íc
 - `drawable/logo.xml` e `drawable/nextcloud_logo.xml` (logo horizontal, usado no login/drawer/splash).
   O nome do arquivo `nextcloud_logo` foi mantido de propósito, para não mexer em referências.
 - `drawable/notification_icon.xml` (símbolo compacto monocromático).
-- Novos: `arqivo_symbol_dark/light.xml`, `arqivo_logo_horizontal_light.xml`, `arqivo_waves.xml`,
-  `drawable-nodpi/arqivo_cloud_pattern.png`.
 - Fontes: `res/font/{inter,nunito}.ttf` + `inter_family.xml`, `nunito_family.xml`.
 - Arquivos-fonte (SVG) da arte em `drawable_resources/arqivo/`.
 - Vetores que usavam o azul antigo (`#0082c9`, `#006aa3`, `#007cc2`) agora usam `@color/arqivo_primary_foreground`:
@@ -39,15 +37,14 @@ Fonte da identidade: `~/Documents/manual-marca/arqivo-identidade-04/` (logo, íc
 
 ### Telas
 - Splash, login (retrato e paisagem), login por deep link, cabeçalho do drawer.
-- Onboarding (`FirstRunActivity.kt`): 3 slides com arte arqivo e texto neutro.
+- Tela inicial sem conta (`FirstRunActivity.kt`): ver seção 6.
 - Folhas de compartilhamento/ações (`file_details_*`, `file_list_actions_bottom_sheet_fragment`,
   `fragment_gallery_bottom_sheet`): cores/raios do novo sistema.
 - Textos em `values/strings.xml` com a marca (Assistant, bateria, onboarding etc.).
 
-### Ponto de conflito com o upstream
-`FeatureFragment.java` ganhou uma exceção mínima: as três imagens multicoloridas do arqivo
-(`arqivo_waves`, `arqivo_cloud_pattern`, `arqivo_symbol_dark`) **não** recebem o tint `ON_PRIMARY`.
-É o único arquivo Java com mudança lógica; vai gerar conflito em merges do upstream.
+### Pontos de conflito com o upstream
+Mudanças de lógica (não só recursos) que vão gerar conflito em merges do upstream: `FirstRunActivity.kt`
+e `AuthenticatorActivity.kt` (seção 6).
 
 ## 2. O que continua com a marca Nextcloud (o que falta)
 
@@ -57,7 +54,7 @@ Fonte da identidade: `~/Documents/manual-marca/arqivo-identidade-04/` (logo, íc
 | Ícones das variantes `qa` e `versionDev` | `app/src/{qa,versionDev}/res/mipmap-*` | Ainda Nextcloud |
 | Logos legados | `drawable_resources/{logo,logo_dev,logo_qa,nextcloud-logo,nextcloud-splash-logo}.svg` | Ainda Nextcloud (fonte de design, não usados no app) |
 | Imagens de loja / screenshots | `app/src/{generic,versionDev}/fastlane/metadata/en-US/images/{1..8,icon}.png` | Ainda Nextcloud; precisam de **novos screenshots** com o app rebrandizado |
-| Ilustrações do onboarding | `first_run_*` | Substituídas por grafismos genéricos; falta arte própria aprovada |
+| Ilustrações do onboarding | `FeatureFragment` / `whatsnew` | O onboarding de slides foi removido da tela inicial; o "What's new" ainda usa o mecanismo upstream |
 | Animação de splash | — | Estática; sem especificação no manual |
 | Imagens geradas por IA do pacote | `07-documentacao/` (`family.png`, `objetos.png`) | Não usadas; origem/direito de uso a confirmar |
 | Variantes monocromáticas de ícone de loja (Play 512, feature graphic) | — | Não geradas |
@@ -87,13 +84,9 @@ Fonte da identidade: `~/Documents/manual-marca/arqivo-identidade-04/` (logo, íc
 - Tema escuro derivado (ver acima) precisa de especificação oficial.
 - Testes de captura (Shot): todas as imagens de referência vão mudar → regenerar com `scripts/updateScreenshots.sh`.
 - Falta revisar telas legadas que usam cores hardcoded fora do conjunto já trocado.
-- Revisão visual no aparelho (Galaxy A06, 720×1600, só o onboarding foi conferido; login, drawer, lista de arquivos,
-  tema escuro e ícone na tela inicial **não** foram revisados):
-  - Slide 1: as ondas âmbar/verde aparecem cortadas no topo e **não há logo/wordmark "arqivo"** visível.
-  - Slide 2: o padrão de nuvens tem contraste baixo e é cortado nas bordas do painel.
-  - Slide 3: símbolo nuvem + documento âmbar renderiza corretamente.
-  - Nenhum texto "Nextcloud" nem azul antigo visível nas 3 telas.
-  Ajustar `arqivo_waves` / `arqivo_cloud_pattern` (escala/`scaleType`) e incluir o wordmark no onboarding.
+- Revisão visual no aparelho (Galaxy A06, 720×1600): a versão antiga dos slides (cortes, contraste baixo, sem wordmark)
+  foi substituída pela tela com logo + botão de login. Drawer, lista de arquivos, tema escuro e ícone na tela inicial
+  **ainda não** foram revisados.
 - O manual pede teste em máscaras de ícone de vários aparelhos e piloto de acessibilidade (`validacao.md`).
 
 ### 2.4 Pacote da marca
@@ -160,7 +153,7 @@ O código do cliente é AGPL-3.0-or-later (novo) e GPL-2.0-only (partes antigas)
 - Política de nomes da Google Play: nome do app, ícone e descrição não podem sugerir ser o app oficial de terceiros.
 
 ## 4. Como reverter / testar
-- Reverter: `git checkout master` (a branch fica separada; nada foi commitado).
+- Reverter: `git checkout master` (a branch fica separada do `master`).
 - Instalar: `./gradlew installGplayDebug` (usar `unset CI`, JDK 21; o build debug passa pelo R8 e leva ~16 min).
   Ou instalar o APK pronto: `adb install -r app/build/outputs/apk/gplay/debug/app-gplay-debug.apk`.
 - Idioma: o aparelho está em en-US, o app aparece em inglês.
@@ -169,3 +162,23 @@ O código do cliente é AGPL-3.0-or-later (novo) e GPL-2.0-only (partes antigas)
 - `values-night/themes.xml`: estilos `Theme.ownCloud`, `Theme.ownCloud.Toolbar.Drawer` e `FallbackThemingTheme`
   precisavam de `parent` explícito (sem ele o AAPT procura o pai `Theme` e falha).
 - Arquivos `.license` ao lado de recursos em `res/` quebram o AAPT; a licença desses arquivos passou para `REUSE.toml`.
+
+## 6. Tela inicial sem conta e login direto
+Quando não há conta no aparelho:
+- `FirstRunActivity` mostra só o logo arqivo (com nome) e o botão **Login** (`first_run_activity.xml`). Foram removidos
+  o slideshow, "Sign up with provider" e "Host your own server" (e os recursos órfãos: strings `first_run_*`,
+  `signup_with_provider`, `host_your_own_server`, estilo `OutlineLoginButton`, drawables `arqivo_waves`,
+  `arqivo_cloud_pattern`, `arqivo_symbol_dark/light`, exceção de tint em `FeatureFragment.java`).
+- Servidor fixo: `webview_login_url` em `values/setup.xml` = `https://arqivo.navega.tech/index.php/login/v2`.
+  O Login pula a tela de URL e abre direto o navegador do sistema no Login Flow v2 do servidor. O valor precisa ser a
+  URL completa terminando em `/index.php/login/v2`.
+- `AuthenticatorActivity.kt`: o início do login agora espera o retorno da `FirstRunActivity`
+  (`onActivityResult` + `REQUEST_CODE_FIRST_RUN`). Sem isso, com URL fixa, o navegador abriria por cima da tela inicial.
+- `show_provider_or_own_installation` continua `true` (se for `false` a tela inicial é pulada).
+- Código do cadastro por provedor (`SignupWebViewLogin`, `EXTRA_USE_PROVIDER_AS_WEBLOGIN`, `provider_registration_server`)
+  ficou, mas não é mais alcançável pela interface.
+- Testado no aparelho: Login abre direto a página "Conectar à sua conta" de `arqivo.navega.tech`. Essa página mostra o
+  user-agent do app ("Nextcloud-android/35.2.0 …"), que ainda carrega a marca Nextcloud (ver `GlideHelper.kt:226`).
+- Pendências: as 6 imagens de referência `FirstRunActivityIT_open*.png` em `app/screenshots/generic/debug/` ficaram
+  desatualizadas (regenerar com `scripts/updateScreenshots.sh`); a URL fixa vale para todos os usuários do build
+  (sem servidor alternativo, sem QR code, sem `enforce_servers`).

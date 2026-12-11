@@ -197,9 +197,7 @@ open class AuthenticatorActivity :
         viewThemeUtils.platform.colorStatusBar(this, ContextCompat.getColor(this, R.color.primary))
 
         val isDirectLogin = intent.data?.toString()?.let(::isLoginData) == true
-        if (savedInstanceState == null && !isDirectLogin) {
-            onboarding.launchFirstRunIfNeeded(this)
-        }
+        val isFirstRunShown = savedInstanceState == null && !isDirectLogin && onboarding.launchFirstRunIfNeeded(this)
 
         onlyAdd = isOnlyAddRequest(intent)
         deleteCookies()
@@ -215,8 +213,10 @@ open class AuthenticatorActivity :
         }
 
         registerBackNavigation()
-        startInitialLogin(savedInstanceState)
-        resumePendingCredentialsCheck()
+        if (!isFirstRunShown) {
+            startInitialLogin(savedInstanceState)
+            resumePendingCredentialsCheck()
+        }
 
         val actionName = if (authenticatorAction == ACTION_CREATE) "create account" else "update credentials"
         val isWebViewLogin = accountSetupWebviewBinding != null
@@ -225,6 +225,14 @@ open class AuthenticatorActivity :
             "Started, action=$actionName, recreated=${savedInstanceState != null}, webViewLogin=$isWebViewLogin"
         )
         ProcessLifecycleOwner.get().lifecycle.addObserver(lifecycleEventObserver)
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == REQUEST_CODE_FIRST_RUN && !isFinishing) {
+            startInitialLogin(null)
+        }
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
