@@ -46,6 +46,8 @@ class DrawerHeaderController(private val activity: DrawerActivity, navigator: Dr
         val primaryColor = brandingColors.getPrimaryColor(account)
         header.findViewById<LinearLayout>(R.id.drawer_header_view).setBackgroundColor(primaryColor)
 
+        if (!activity.resources.getBoolean(R.bool.show_server_logo_in_drawer)) return
+
         val serverLogoURL = capability.serverLogo
         if (serverLogoURL.isNullOrEmpty() || !URLUtil.isValidUrl(serverLogoURL)) return
 

@@ -52,6 +52,7 @@
     <bool name="show_outdated_server_warning">true</bool>
     <bool name="is_branded_client">false</bool>
     <bool name="is_branded_plus_client">false</bool>
+    <bool name="show_server_logo_in_drawer">false</bool>
 
     <!-- Calendar & Contacts backup -->
     <string name="contacts_backup_folder">/.Contacts-Backup</string>

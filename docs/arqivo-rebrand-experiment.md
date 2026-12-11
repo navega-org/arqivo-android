@@ -182,3 +182,10 @@ Quando não há conta no aparelho:
 - Pendências: as 6 imagens de referência `FirstRunActivityIT_open*.png` em `app/screenshots/generic/debug/` ficaram
   desatualizadas (regenerar com `scripts/updateScreenshots.sh`); a URL fixa vale para todos os usuários do build
   (sem servidor alternativo, sem QR code, sem `enforce_servers`).
+
+## 7. Logo do drawer
+O cabeçalho do drawer usava o logo vindo do servidor (Theming do `arqivo.navega.tech`). Esse logo é a versão para fundo
+claro (verde sobre verde) e ficava invisível. Agora o drawer mantém o logo embutido (versão branca) por causa do bool
+`show_server_logo_in_drawer=false` em `values/setup.xml` (`DrawerHeaderController.kt`); a cor de fundo continua vindo do
+servidor. Com `true`, volta o comportamento original. Alternativa no servidor: subir o logo para fundo escuro no
+Theming, mas ele também é usado na tela de login e em e-mails do servidor.
