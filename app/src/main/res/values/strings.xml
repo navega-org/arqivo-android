@@ -295,7 +295,6 @@
     <string name="upload_chooser_title">Upload from…</string>
     <string name="uploader_info_dirname">Folder name</string>
 
-    <string name="set_online_status_bottom_sheet_error_message">Failed to set status!</string>
 
 
     <!-- Upload notification title while several files are uploaded, e.g. "3 / 10 - photo.jpg": %1$d = number of the current file, %2$d = total number of files, %3$s = file name. Change only the order or separators if your language needs it. -->
@@ -532,7 +531,6 @@
     <string name="placeholder_share_internal_folder_text" translatable="false">Internal share link only works for users with access to this folder</string>
     <string name="placeholder_share_internal_e2ee_keyword_description" translatable="false">All 12 words together make a very strong password, letting only you view and make use of your encrypted files. Please write it down and keep it somewhere safe.</string>
     <string name="placeholder_share_no_internet_connection" translatable="false">No internet connection</string>
-    <string name="placeholder_status" translatable="false">☁️ My custom status</string>
     <string name="placeholder_random_link" translatable="false">https://nextcloud.localhost/nextcloud</string>
     <string name="placeholder_random_account" translatable="false">firstname@example.nextcloud.com</string>
     <string name="placeholder_date" translatable="false">12. Dec 2020 - 23:10:20</string>
@@ -558,9 +556,6 @@
     <string name="placeholder_year" translatable="false">2025</string>
     <string name="placeholder_month" translatable="false">October</string>
     <string name="placeholder_auto_upload_overview_path" translatable="false">For /storage/emulated/0/DCIM/Camera</string>
-    <string name="placeholder_predefined_status_icon" translatable="false">📆</string>
-    <string name="placeholder_predefined_status_name" translatable="false">In a meeting</string>
-    <string name="placeholder_predefined_status_clear_at" translatable="false">an hour</string>
     <string name="placeholder_image_detail_date" translatable="false">Wednesday • 26 Jul 2023 • 12:27</string>
     <string name="placeholder_image_details" translatable="false">12 MP • 3024 × 4032 • 923 KB</string>
     <string name="placeholder_image_detail_model" translatable="false">Camera Phone (4th generation)</string>
@@ -1267,23 +1262,6 @@
     <string name="failed_update_ui">Failed to update UI</string>
     <string name="email_pick_failed">Failed to pick email address.</string>
     <string name="remote">(remote)</string>
-    <string name="online_status">Online status</string>
-    <string name="status_message">Status message</string>
-    <string name="whats_your_status">What is your status?</string>
-    <string name="clear_status_after">Clear status after</string>
-    <string name="online">Online</string>
-    <string name="dnd">Do not disturb</string>
-    <string name="away">Away</string>
-    <string name="invisible">Invisible</string>
-    <string name="divider" translatable="false">—</string>
-    <string name="default_emoji" translatable="false">😃</string>
-    <string name="dontClear">Don\'t clear</string>
-    <string name="today">Today</string>
-    <string name="fifteenMinutes">15 minutes</string>
-    <string name="thirtyMinutes">30 minutes</string>
-    <string name="oneHour">1 hour</string>
-    <string name="fourHours">4 hours</string>
-    <string name="thisWeek">This week</string>
     <string name="drawer_item_gallery">Media</string>
     <string name="choose_which_file">Choose which file to keep!</string>
     <string name="wrong_storage_path">Data storage folder does not exist!</string>
@@ -1559,13 +1537,6 @@
     <string name="document_storage_provider_cannot_create_folder_inside_folder">Can’t create folder: missing permission.</string>
     <string name="link_not_followed_due_to_security_settings">Link not followed due to security settings.</string>
     <string name="extented_list_fragment_empty_list_message_no_write_permission">You don’t have permission to create or upload files in this folder.</string>
-    <string name="busy">Busy</string>
-    <string name="mute_all_notifications">Mute all notifications</string>
-    <string name="appear_offline">Appear offline</string>
-    <string name="set_online_status">Online status</string>
-    <string name="clear">Clear</string>
-    <string name="set_message">Set message</string>
-    <string name="error_setting_status_message">Error setting status message!</string>
     <string name="sort_folders_before_files">Sort folders before files</string>
     <string name="sort_favorites_first">Sort favorites first</string>
     <string name="prefs_category_files">Files</string>

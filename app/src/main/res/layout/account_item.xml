@@ -81,21 +81,6 @@
                 tools:text="@string/placeholder_first_name_last_name" />
 
             <TextView
-                android:id="@+id/status"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="@dimen/standard_half_margin"
-                android:layout_marginEnd="@dimen/standard_double_margin"
-                android:layout_marginBottom="@dimen/standard_quarter_margin"
-                android:ellipsize="end"
-                android:gravity="top"
-                android:maxLines="1"
-                android:text="@string/placeholder_sentence"
-                android:textColor="?android:attr/textColorSecondary"
-                android:visibility="gone"
-                tools:text="@string/placeholder_status" />
-
-            <TextView
                 android:id="@+id/account"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

@@ -40,7 +40,6 @@ import com.nextcloud.client.device.DeviceInfo
 import com.nextcloud.client.documentscan.AppScanOptionalFeature
 import com.nextcloud.ui.dialog.account.ChooseAccountDialogFragment
 import com.nextcloud.ui.dialog.account.ChooseAccountDialogFragment.Companion.newInstance
-import com.nextcloud.ui.dialog.account.onlineStatus.SetOnlineStatusBottomSheet
 import com.nextcloud.ui.fileactions.FileActionsBottomSheet.Companion.newInstance
 import com.nextcloud.utils.EditorUtils
 import com.owncloud.android.AbstractIT
@@ -49,7 +48,6 @@ import com.owncloud.android.R
 import com.owncloud.android.authentication.server.EnforcedServer
 import com.owncloud.android.datamodel.ArbitraryDataProvider
 import com.owncloud.android.datamodel.ArbitraryDataProviderImpl
-import com.owncloud.android.datamodel.FileDataStorageManager
 import com.owncloud.android.datamodel.OCFile
 import com.owncloud.android.lib.common.Creator
 import com.owncloud.android.lib.common.DirectEditing
@@ -58,10 +56,7 @@ import com.owncloud.android.lib.common.OwnCloudAccount
 import com.owncloud.android.lib.common.accounts.AccountTypeUtils
 import com.owncloud.android.lib.common.accounts.AccountUtils
 import com.owncloud.android.lib.resources.status.CapabilityBooleanType
-import com.owncloud.android.lib.resources.status.OCCapability
 import com.owncloud.android.lib.resources.status.OwnCloudVersion
-import com.owncloud.android.lib.resources.users.Status
-import com.owncloud.android.lib.resources.users.StatusType
 import com.owncloud.android.ui.activity.FileDisplayActivity
 import com.owncloud.android.ui.fragment.OCFileListBottomSheetActions
 import com.owncloud.android.ui.fragment.OCFileListBottomSheetDialog
@@ -76,7 +71,6 @@ import org.junit.Assert.fail
 import org.junit.Rule
 import org.junit.Test
 import java.net.URI
-import java.util.function.Supplier
 
 class DialogFragmentIT : AbstractIT() {
     private val testClassName = "com.owncloud.android.ui.dialog.DialogFragmentIT"
@@ -273,8 +267,6 @@ class DialogFragmentIT : AbstractIT() {
                     AccountTypeUtils.getAuthTokenTypePass(newAccount.type),
                     "password"
                 )
-                val newUser = userAccountManager.getUser(newAccount.name)
-                    .orElseThrow(Supplier { RuntimeException() })
                 userAccountManager.setCurrentOwnCloudAccount(newAccount.name)
 
                 val newAccount2 = Account("user1@nextcloud.localhost", MainApp.getAccountType(targetContext))
@@ -287,17 +279,6 @@ class DialogFragmentIT : AbstractIT() {
                     AccountTypeUtils.getAuthTokenTypePass(newAccount.type),
                     "password"
                 )
-
-                val fileDataStorageManager = FileDataStorageManager(
-                    newUser,
-                    targetContext.contentResolver
-                )
-
-                val capability = OCCapability().apply {
-                    userStatus = CapabilityBooleanType.TRUE
-                    userStatusSupportsEmoji = CapabilityBooleanType.TRUE
-                }
-                fileDataStorageManager.saveCapabilities(capability)
 
                 sut = newInstance(
                     RegisteredUser(
@@ -318,102 +299,8 @@ class DialogFragmentIT : AbstractIT() {
                     hideCursors(viewGroup)
                 }
 
-                sut.setStatus(
-                    Status(
-                        StatusType.DND,
-                        "Busy fixing 🐛…",
-                        "",
-                        -1
-                    ),
-                    targetContext
-                )
-                screenshot(sut, "dnd")
-
-                sut.setStatus(
-                    Status(
-                        StatusType.ONLINE,
-                        "",
-                        "",
-                        -1
-                    ),
-                    targetContext
-                )
-                screenshot(sut, "online")
-
-                sut.setStatus(
-                    Status(
-                        StatusType.ONLINE,
-                        "Let's have some fun",
-                        "🎉",
-                        -1
-                    ),
-                    targetContext
-                )
-                screenshot(sut, "fun")
-
-                sut.setStatus(
-                    Status(StatusType.OFFLINE, "", "", -1),
-                    targetContext
-                )
-                screenshot(sut, "offline")
-
-                sut.setStatus(
-                    Status(StatusType.AWAY, "Vacation", "🌴", -1),
-                    targetContext
-                )
-                screenshot(sut, "away")
+                screenshot(sut!!, "")
             }
-        }
-    }
-
-    @Test
-    @ScreenshotTest
-    @Throws(AccountUtils.AccountNotFoundException::class)
-    fun testAccountChooserDialogWithStatusDisabled() {
-        val accountManager = AccountManager.get(targetContext)
-        for (account in accountManager.accounts) {
-            accountManager.removeAccountExplicitly(account)
-        }
-
-        val newAccount = Account("test@https://nextcloud.localhost", MainApp.getAccountType(targetContext))
-        accountManager.addAccountExplicitly(newAccount, "password", null)
-        accountManager.setUserData(newAccount, AccountUtils.Constants.KEY_OC_BASE_URL, serverUrl)
-        accountManager.setUserData(newAccount, AccountUtils.Constants.KEY_USER_ID, "test")
-        accountManager.setAuthToken(newAccount, AccountTypeUtils.getAuthTokenTypePass(newAccount.type), "password")
-
-        launchActivity<FileDisplayActivity>().use { scenario ->
-            var sut: ChooseAccountDialogFragment? = null
-            scenario.onActivity { fda ->
-                val userAccountManager = fda.userAccountManager
-                val newUser = userAccountManager.getUser(newAccount.name).get()
-                val fileDataStorageManager = FileDataStorageManager(
-                    newUser,
-                    targetContext.contentResolver
-                )
-
-                val capability = OCCapability().apply {
-                    userStatus = CapabilityBooleanType.FALSE
-                }
-
-                fileDataStorageManager.saveCapabilities(capability)
-
-                sut = newInstance(
-                    RegisteredUser(
-                        newAccount,
-                        OwnCloudAccount(newAccount, targetContext),
-                        Server(
-                            URI.create(serverUrl),
-                            OwnCloudVersion.nextcloud_20
-                        )
-                    )
-                )
-
-                sut.show(fda.supportFragmentManager, null)
-            }
-
-            waitForDialog(sut!!) ?: throw IllegalStateException("Dialog was not created")
-
-            onView(isRoot()).check(matches(isDisplayed()))
         }
     }
 
@@ -538,33 +425,6 @@ class DialogFragmentIT : AbstractIT() {
             onView(isRoot()).check(matches(isDisplayed()))
 
             screenshotViaName(sut.window?.decorView, screenShotName)
-        }
-    }
-
-    @Test
-    @ScreenshotTest
-    fun testOnlineStatusBottomSheet() {
-        if (Looper.myLooper() == null) {
-            Looper.prepare()
-        }
-
-        val intent = Intent(targetContext, FileDisplayActivity::class.java)
-
-        launchActivity<FileDisplayActivity>(intent).use { scenario ->
-            var sut: SetOnlineStatusBottomSheet? = null
-            scenario.onActivity { fda ->
-                sut = SetOnlineStatusBottomSheet(
-                    Status(StatusType.DND, "Focus time", "\uD83E\uDD13", -1)
-                )
-                sut.show(fda.supportFragmentManager, "set_online_status")
-            }
-
-            val screenShotName = createName(testClassName + "_" + "testOnlineStatusBottomSheet", "")
-            onView(isRoot()).check(matches(isDisplayed()))
-
-            scenario.onActivity {
-                screenshotViaName(sut!!.view, screenShotName)
-            }
         }
     }
 

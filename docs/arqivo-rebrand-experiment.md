@@ -201,3 +201,13 @@ os flags/URLs de `values/setup.xml` e as strings de `values/strings.xml` que só
 > neste aparelho não há problema, mas **antes de distribuir o APK a terceiros** é preciso devolver um link para o código
 > do fork (AGPL-3.0 §13), o texto da licença e uma política de privacidade própria do arqivo (o link removido apontava
 > para `nextcloud.com/privacy`).
+
+## 9. Status removido do diálogo de conta
+Ao tocar na miniatura do perfil, o diálogo agora mostra só a conta atual, as outras contas, "Adicionar conta" e
+"Gerenciar contas". Saíram "Status" (online/ausente/não perturbe/invisível) e "Mensagem de status", junto com os
+bottom sheets, as tarefas que gravam o status no servidor, a lista de status predefinidos (e o download dela em
+`RefreshFolderOperation`), os layouts, strings, dimens, cores, drawables e testes/screenshots que só eles usavam.
+
+Continua no código, de propósito: `StatusDrawable` e `BitmapUtils.createAvatarWithStatus` (usados pelas sugestões de
+busca do Android em `UsersAndGroupsSearchProvider`, que mostram o status de **outros** usuários) e as colunas
+`user_status*` do banco de capacidades (esquema Room; mexer exigiria migração). Se quiser, dá para remover também.

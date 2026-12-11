@@ -42,7 +42,6 @@ import com.owncloud.android.lib.resources.files.ReadFileRemoteOperation
 import com.owncloud.android.lib.resources.files.ReadFolderRemoteOperation
 import com.owncloud.android.lib.resources.files.model.RemoteFile
 import com.owncloud.android.lib.resources.status.E2EVersion
-import com.owncloud.android.lib.resources.users.GetPredefinedStatusesRemoteOperation
 import com.owncloud.android.syncadapter.FileSyncAdapter
 import com.owncloud.android.utils.DataHolderUtil
 import com.owncloud.android.utils.EncryptionUtils
@@ -306,8 +305,6 @@ class RefreshFolderOperation private constructor(
             Log_OC.d(TAG, "[$folderPath] direct editing eTag changed, updating editors")
             updateDirectEditing(arbitraryDataProvider, serverDirectEditingEtag)
         }
-
-        updatePredefinedStatuses(arbitraryDataProvider)
     }
 
     private fun updateDirectEditing(
@@ -321,21 +318,6 @@ class RefreshFolderOperation private constructor(
             ArbitraryDataProvider.DIRECT_EDITING_ETAG,
             serverDirectEditingEtag
         )
-    }
-
-    private fun updatePredefinedStatuses(arbitraryDataProvider: ArbitraryDataProviderImpl) {
-        val client = try {
-            OwnCloudClientFactory.createNextcloudClient(user, context)
-        } catch (e: AccountNotFoundException) {
-            Log_OC.e(TAG, "[$folderPath] predefined statuses update failed", e)
-            return
-        } catch (e: NullPointerException) {
-            Log_OC.e(TAG, "[$folderPath] predefined statuses update failed", e)
-            return
-        }
-
-        val result = GetPredefinedStatusesRemoteOperation().execute(client)
-        storeResultAsJsonOrDelete(arbitraryDataProvider, ArbitraryDataProvider.PREDEFINED_STATUS, result)
     }
 
     private fun storeResultAsJsonOrDelete(

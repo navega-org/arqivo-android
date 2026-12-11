@@ -31,8 +31,6 @@ import com.nextcloud.client.widget.DashboardWidgetService
 import com.nextcloud.ui.albumItemActions.AlbumItemActionsBottomSheet
 import com.nextcloud.ui.composeActivity.ComposeActivity
 import com.nextcloud.ui.dialog.account.ChooseAccountDialogFragment
-import com.nextcloud.ui.dialog.account.onlineStatus.SetOnlineStatusBottomSheet
-import com.nextcloud.ui.dialog.account.statusMessage.SetStatusMessageBottomSheet
 import com.nextcloud.ui.dialog.chooseStorage.ChooseStorageLocationDialogFragment
 import com.nextcloud.ui.fileInfo.FileInfoFragment
 import com.nextcloud.ui.fileactions.FileActionsBottomSheet
@@ -304,9 +302,6 @@ internal interface ComponentsModule {
     fun chooseAccountDialogFragment(): ChooseAccountDialogFragment
 
     @ContributesAndroidInjector
-    fun setOnlineStatusBottomSheet(): SetOnlineStatusBottomSheet
-
-    @ContributesAndroidInjector
     fun previewPlaybackFragment(): PreviewPlaybackFragment
 
     @ContributesAndroidInjector
@@ -507,9 +502,6 @@ internal interface ComponentsModule {
     @OptIn(UnstableApi::class)
     @ContributesAndroidInjector
     fun termsOfServiceDialog(): TermsOfServiceDialog
-
-    @ContributesAndroidInjector
-    fun setStatusMessageBottomSheet(): SetStatusMessageBottomSheet
 
     @ContributesAndroidInjector
     fun tagManagementBottomSheet(): TagManagementBottomSheet
