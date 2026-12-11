@@ -1,0 +1,9 @@
+<!--
+  ~ arqivo - Android Client
+  ~
+  ~ SPDX-FileCopyrightText: 2026 arqivo (titular legal a definir)
+  ~ SPDX-License-Identifier: LicenseRef-ArqivoBrand
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title"><title id="title">arqivo · ondas verdes e âmbar</title><path d="M0 60C112 18 159 46 241 105C331 170 425 95 510 39C615-30 710-18 800 22V190H0Z" fill="#F2A33A"/>
+<path d="M0 80C122 22 187 94 265 129C362 169 439 95 509 81C625 58 710 139 800 88V190H0Z" fill="#208677"/>
+<path d="M0 145C129 170 190 120 256 113C335 108 366 154 444 142C572 122 587 46 690 65C738 74 772 101 800 111V190H0Z" fill="#0B5D52"/></svg>

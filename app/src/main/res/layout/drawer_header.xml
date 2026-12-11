@@ -18,7 +18,7 @@
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="96dp"
+        android:layout_height="@dimen/arqivo_drawer_logo_row_height"
         android:gravity="center"
         android:paddingHorizontal="@dimen/standard_padding"
         android:paddingTop="@dimen/standard_padding"
@@ -26,10 +26,9 @@
 
         <ImageView
             android:id="@+id/drawer_header_logo"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
+            android:layout_width="@dimen/arqivo_drawer_logo_width"
+            android:layout_height="@dimen/arqivo_drawer_logo_height"
             android:contentDescription="@null"
-            android:maxWidth="96dp"
             android:scaleType="fitCenter"
             android:src="@drawable/nextcloud_logo" />
 
@@ -39,7 +38,7 @@
             android:layout_height="match_parent"
             android:layout_marginLeft="@dimen/standard_half_margin"
             android:ellipsize="end"
-            android:fontFamily="sans-serif"
+            android:fontFamily="@font/nunito_family"
             android:gravity="center_vertical"
             android:maxLines="2"
             android:textColor="@color/text_color_inverse"

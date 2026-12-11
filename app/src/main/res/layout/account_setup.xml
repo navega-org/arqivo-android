@@ -26,10 +26,11 @@
 
         <ImageView
             android:id="@+id/thumbnail"
-            android:layout_width="@dimen/splash_image_size"
-            android:layout_height="@dimen/splash_image_size"
+            android:layout_width="@dimen/arqivo_login_logo_width"
+            android:layout_height="@dimen/arqivo_login_logo_height"
             android:layout_marginBottom="@dimen/standard_padding"
             android:contentDescription="@string/app_name"
+            android:scaleType="fitCenter"
             android:src="@drawable/logo" />
 
         <LinearLayout

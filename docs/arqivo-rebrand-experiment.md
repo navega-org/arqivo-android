@@ -1,0 +1,171 @@
+<!--
+  - SPDX-FileCopyrightText: 2026 Nextcloud GmbH and Nextcloud contributors
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+# Experimento: rebranding visual "Nextcloud" → "arqivo"
+
+Branch: `experiment/arqivo-rebrand` (a partir de `master` @ `4a10583`). Nada foi commitado.
+Variante testada: `gplayDebug` (`applicationId` `com.nextcloud.client`), instalada por cima da versão anterior.
+
+Fonte da identidade: `~/Documents/manual-marca/arqivo-identidade-04/` (logo, ícones, tokens, fontes, grafismos).
+
+> Escopo: **só a camada visual do app em inglês**. Servidor, protocolo, identificadores técnicos,
+> traduções (`values-*`) e lógica de tema do servidor **não** foram alterados.
+
+## 1. O que foi modificado
+
+### Identidade e cores
+- `values/setup.xml`: `app_name` e nome da pasta raiz → `arqivo`; `primary` `#0B5D52` (Verde), `primary_dark` `#08483F`,
+  `color_accent` `#0B5D52`; cores de texto do login.
+- `values/colors.xml`, `values-night/colors.xml`, `values/themes.xml`, `values-night/themes.xml`, `values/styles.xml`,
+  `values/dims.xml`: paleta do manual (Carvão, Névoa, Areia, Âmbar), raios de 16 dp (cards) / 8 dp (controles),
+  botões preenchidos Verde + texto branco (7,77:1).
+- Tema escuro: **o manual não tem tema escuro.** Como Verde sobre Carvão dá só 1,96:1, foi criada uma cor derivada
+  `#65B6A8` (`arqivo_primary_foreground`, 6,38:1 sobre Carvão). **Não está no manual**, precisa de aprovação.
+- Âmbar Terra (`#C97A1E`) não foi usado em controles genéricos claros (2,91:1 sobre Névoa, reprova).
+
+### Logos e ícones
+- Ícone adaptativo: `ic_launcher_background/foreground.xml`, novo `ic_launcher_monochrome.xml`,
+  `mipmap-anydpi/ic_launcher.xml`, `mipmap-*dpi/ic_launcher.png`, `ic_launcher-web*.png`.
+- `drawable/logo.xml` e `drawable/nextcloud_logo.xml` (logo horizontal, usado no login/drawer/splash).
+  O nome do arquivo `nextcloud_logo` foi mantido de propósito, para não mexer em referências.
+- `drawable/notification_icon.xml` (símbolo compacto monocromático).
+- Novos: `arqivo_symbol_dark/light.xml`, `arqivo_logo_horizontal_light.xml`, `arqivo_waves.xml`,
+  `drawable-nodpi/arqivo_cloud_pattern.png`.
+- Fontes: `res/font/{inter,nunito}.ttf` + `inter_family.xml`, `nunito_family.xml`.
+- Arquivos-fonte (SVG) da arte em `drawable_resources/arqivo/`.
+- Vetores que usavam o azul antigo (`#0082c9`, `#006aa3`, `#007cc2`) agora usam `@color/arqivo_primary_foreground`:
+  `file_zip`, `folder`, `ic_checkbox_marked`, `ic_list_empty_create_folder`.
+
+### Telas
+- Splash, login (retrato e paisagem), login por deep link, cabeçalho do drawer.
+- Onboarding (`FirstRunActivity.kt`): 3 slides com arte arqivo e texto neutro.
+- Folhas de compartilhamento/ações (`file_details_*`, `file_list_actions_bottom_sheet_fragment`,
+  `fragment_gallery_bottom_sheet`): cores/raios do novo sistema.
+- Textos em `values/strings.xml` com a marca (Assistant, bateria, onboarding etc.).
+
+### Ponto de conflito com o upstream
+`FeatureFragment.java` ganhou uma exceção mínima: as três imagens multicoloridas do arqivo
+(`arqivo_waves`, `arqivo_cloud_pattern`, `arqivo_symbol_dark`) **não** recebem o tint `ON_PRIMARY`.
+É o único arquivo Java com mudança lógica; vai gerar conflito em merges do upstream.
+
+## 2. O que continua com a marca Nextcloud (o que falta)
+
+### 2.1 Assets
+| Item | Local | Situação |
+|---|---|---|
+| Ícones das variantes `qa` e `versionDev` | `app/src/{qa,versionDev}/res/mipmap-*` | Ainda Nextcloud |
+| Logos legados | `drawable_resources/{logo,logo_dev,logo_qa,nextcloud-logo,nextcloud-splash-logo}.svg` | Ainda Nextcloud (fonte de design, não usados no app) |
+| Imagens de loja / screenshots | `app/src/{generic,versionDev}/fastlane/metadata/en-US/images/{1..8,icon}.png` | Ainda Nextcloud; precisam de **novos screenshots** com o app rebrandizado |
+| Ilustrações do onboarding | `first_run_*` | Substituídas por grafismos genéricos; falta arte própria aprovada |
+| Animação de splash | — | Estática; sem especificação no manual |
+| Imagens geradas por IA do pacote | `07-documentacao/` (`family.png`, `objetos.png`) | Não usadas; origem/direito de uso a confirmar |
+| Variantes monocromáticas de ícone de loja (Play 512, feature graphic) | — | Não geradas |
+
+### 2.2 Texto e identificadores
+- `strings.xml`: ainda há `Nextcloud` em placeholders (`placeholder_search_in_nextcloud`, `placeholder_random_link`,
+  `placeholder_random_account`, `placeholder_sso`, `placeholder_example_mail`), em `store_full_desc`,
+  `single_sign_on_request_token` e em `ecosystem_apps_notes/talk/more` (nomes de **outros** produtos).
+- **66 pastas `values-*`** (traduções) ainda dizem "Nextcloud". Por regra do projeto (`AGENTS.md`) não são editadas
+  à mão; o fluxo é pelo Transifex. Em português (`values-pt-rBR`) o app continua dizendo "Nextcloud".
+- `setup.xml`: URLs de ajuda, privacidade, código-fonte, Play Store, beta, tradução e relatório de problemas
+  (linhas ~33, 88, 90, 95, 99–100, 115–125, 154–156) e `android@nextcloud.com` (logger, linha ~150) seguem apontando
+  para o Nextcloud.
+- `GlideHelper.kt:226` (user-agent) e `EcosystemAppsBanner.kt:69` (busca "Nextcloud" na loja).
+- `applicationId` (`com.nextcloud.client`), `account_type`, `authorities`, nomes de banco: mantidos de propósito.
+  Trocar o `applicationId` instala como **outro app** (perde contas/dados locais) e muda provedores/sync.
+- Push: `gplay` aponta para `https://push-notifications.nextcloud.com` (proxy do Nextcloud) e Firebase de terceiros.
+  Um app com outro `applicationId` precisa do **próprio** projeto Firebase e de um proxy próprio.
+
+### 2.3 Design
+- Cor primária do **servidor** continua tendo prioridade sobre o tema local
+  (`ServerThemeImpl.kt:27–33`, `MaterialSchemesProviderImpl.kt:31–64`, `ServerBrandingColors.kt:25–28`).
+  Para um rebranding rígido é preciso decidir se a cor do servidor ainda manda; o manual diz que a marca do provedor
+  vive no tema do servidor, não no app.
+- Tipografia: fontes foram adicionadas, mas não há `Typography` central no Compose; telas Compose (Assistant etc.) ainda usam a fonte do sistema.
+- `color/card_border_selector.xml:9` ainda usa `@color/primary` no escuro (1,96:1).
+- Tema escuro derivado (ver acima) precisa de especificação oficial.
+- Testes de captura (Shot): todas as imagens de referência vão mudar → regenerar com `scripts/updateScreenshots.sh`.
+- Falta revisar telas legadas que usam cores hardcoded fora do conjunto já trocado.
+- Revisão visual no aparelho (Galaxy A06, 720×1600, só o onboarding foi conferido; login, drawer, lista de arquivos,
+  tema escuro e ícone na tela inicial **não** foram revisados):
+  - Slide 1: as ondas âmbar/verde aparecem cortadas no topo e **não há logo/wordmark "arqivo"** visível.
+  - Slide 2: o padrão de nuvens tem contraste baixo e é cortado nas bordas do painel.
+  - Slide 3: símbolo nuvem + documento âmbar renderiza corretamente.
+  - Nenhum texto "Nextcloud" nem azul antigo visível nas 3 telas.
+  Ajustar `arqivo_waves` / `arqivo_cloud_pattern` (escala/`scaleType`) e incluir o wordmark no onboarding.
+- O manual pede teste em máscaras de ícone de vários aparelhos e piloto de acessibilidade (`validacao.md`).
+
+### 2.4 Pacote da marca
+- `04-brand-strategy.md`, `05-brand-system.md`, `06-brand-book.md` em `~/Documents/manual-marca/` são da identidade
+  antiga **"Quintal Cloud"** e estão desatualizados em relação a `arqivo-identidade-04/`.
+- `01.jpeg`, `02.jpeg`, `05.jpeg` são explorações de **outras** identidades, não o símbolo final.
+- Slogan "Seus arquivos em um só lugar." está **sem aprovação** e só existe em português; não foi usado na UI em inglês.
+
+## 3. O que fazer para cumprir a licença
+
+> Isto é um levantamento técnico, **não é parecer jurídico**. Confirmar com advogado antes de distribuir.
+
+### 3.1 Marca registrada do Nextcloud (a parte mais crítica)
+Política em <https://nextcloud.com/trademarks/>. Para clientes móveis modificados:
+- **Não usar o termo "Nextcloud" no nome do app** nem nenhuma marca Nextcloud além de uso nominativo justo.
+- **Deixar claro que o app não é o cliente oficial** e que contém modificações.
+- Produto "seriamente modificado" deve **remover nome e logos Nextcloud da UI** e não usá-los em divulgação/documentação.
+- Não usar domínios contendo "nextcloud" sem permissão.
+- Pode ser exigida a retirada das lojas.
+
+Para este repositório isso significa:
+1. Remover os **assets restantes** da seção 2.1 (ícones qa/versionDev, imagens fastlane, SVGs legados).
+2. Trocar os textos restantes da seção 2.2 (inclusive nas traduções, via fluxo de tradução próprio).
+3. Substituir URLs de ajuda/privacidade/suporte/loja por URLs **do arqivo**.
+4. Em `REUSE.toml`, os PNGs de `qa`/`versionDev` e as imagens fastlane continuam anotados como
+   `LicenseRef-NextcloudTrademarks`. Ao substituí-los, trocar a anotação para `LicenseRef-ArqivoBrand`.
+   (Os ícones de `main` já foram movidos para `LicenseRef-ArqivoBrand`.)
+   Arquivos `.license` ao lado de recursos dentro de `res/` **quebram o build** (o AAPT exige `.xml`/`.png`),
+   por isso a licença dos PNGs e das fontes fica em `REUSE.toml`.
+5. Incluir um aviso visível na tela "Sobre": *"Aplicativo independente baseado no código aberto do cliente Nextcloud
+   para Android. Não é o cliente oficial do Nextcloud nem é endossado pela Nextcloud GmbH."*
+   (Citar o nome apenas de forma descritiva; confirmar redação com jurídico.)
+6. Atenção a links para outros apps Nextcloud (Notes, Talk) no `EcosystemAppsBanner`: a política desaconselha para produto
+   muito modificado.
+
+### 3.2 Licença de código (AGPL-3.0-or-later / GPL-2.0-only)
+O código do cliente é AGPL-3.0-or-later (novo) e GPL-2.0-only (partes antigas); 849 arquivos têm `AGPL-3.0-or-later OR GPL-2.0-only`.
+- **Distribuir o APK** (loja, link, para outras pessoas) obriga a **oferecer o código-fonte correspondente completo**
+  sob a mesma licença, incluindo as suas modificações (esta branch).
+- **Manter** os cabeçalhos de copyright/SPDX existentes e o texto da licença (`LICENSE.txt`, `LICENSES/`).
+- **Indicar as modificações** (histórico git público basta; mencionar no README/NOTICE do fork).
+- Manter a tela **Sobre/licença** funcionando e fazer `sourcecode_url` (hoje `https://github.com/nextcloud/android`)
+  apontar para o **repositório do fork**; revisar também `license_url` (hoje GPL-2.0, enquanto o código novo é AGPL-3.0).
+- Se um dia o app for oferecido como serviço de rede: a AGPL também cobre acesso por rede ao código modificado.
+- A marca arqivo **não** pode ser coberta pela AGPL de forma que dê direito de reuso da marca; o texto
+  `LICENSES/LicenseRef-ArqivoBrand.txt` (placeholder) separa **código aberto** de **identidade proprietária**.
+  Se o fork for público, qualquer pessoa pode reusar o código, mas **não** a marca arqivo.
+
+### 3.3 Licenças dos assets novos
+- Fontes **Inter** e **Nunito**: SIL OFL 1.1. Texto em `LICENSES/OFL-1.1.txt` (copiado do pacote Inter) e anotação em
+  `REUSE.toml`. Falta incluir o texto específico do Nunito (`OFL-Nunito.txt` do pacote).
+- Arte arqivo (SVG/PNG): `SPDX-FileCopyrightText: 2026 arqivo (titular legal a definir)` /
+  `LicenseRef-ArqivoBrand` (cabeçalho nos vetores, `REUSE.toml` nos PNGs; texto em `LICENSES/LicenseRef-ArqivoBrand.txt`).
+  **Falta**: definir o titular legal e rodar `reuse lint` (não foi executado).
+- Imagens geradas por IA: confirmar termos de uso e titularidade antes de usar.
+
+### 3.4 Registro e pendências jurídicas do pacote da marca (`validacao.md`)
+- Busca de anterioridade/INPI para **nome, símbolo e slogan**.
+- Titular legal da marca e da distribuição.
+- Aprovação formal do design e do slogan.
+- Política de privacidade e termos próprios.
+- Licenças de software de terceiros (dependências do app: lista via `./gradlew` + `LICENSES/`).
+- Aviso/link de acesso ao código-fonte na tela Sobre.
+- Política de nomes da Google Play: nome do app, ícone e descrição não podem sugerir ser o app oficial de terceiros.
+
+## 4. Como reverter / testar
+- Reverter: `git checkout master` (a branch fica separada; nada foi commitado).
+- Instalar: `./gradlew installGplayDebug` (usar `unset CI`, JDK 21; o build debug passa pelo R8 e leva ~16 min).
+  Ou instalar o APK pronto: `adb install -r app/build/outputs/apk/gplay/debug/app-gplay-debug.apk`.
+- Idioma: o aparelho está em en-US, o app aparece em inglês.
+
+## 5. Correções feitas durante o build
+- `values-night/themes.xml`: estilos `Theme.ownCloud`, `Theme.ownCloud.Toolbar.Drawer` e `FallbackThemingTheme`
+  precisavam de `parent` explícito (sem ele o AAPT procura o pai `Theme` e falha).
+- Arquivos `.license` ao lado de recursos em `res/` quebram o AAPT; a licença desses arquivos passou para `REUSE.toml`.

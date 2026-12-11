@@ -1,0 +1,11 @@
+<!--
+  ~ arqivo - Android Client
+  ~
+  ~ SPDX-FileCopyrightText: 2026 arqivo (titular legal a definir)
+  ~ SPDX-License-Identifier: LicenseRef-ArqivoBrand
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="800dp" android:height="190dp" android:viewportWidth="800" android:viewportHeight="190">
+    <path android:pathData="M0 60C112 18 159 46 241 105C331 170 425 95 510 39C615-30 710-18 800 22V190H0Z" android:fillColor="#F2A33A" />
+    <path android:pathData="M0 80C122 22 187 94 265 129C362 169 439 95 509 81C625 58 710 139 800 88V190H0Z" android:fillColor="#208677" />
+    <path android:pathData="M0 145C129 170 190 120 256 113C335 108 366 154 444 142C572 122 587 46 690 65C738 74 772 101 800 111V190H0Z" android:fillColor="#0B5D52" />
+</vector>

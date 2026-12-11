@@ -62,7 +62,7 @@
                     android:contentDescription="@null"
                     android:src="@drawable/ic_tick"
                     android:visibility="gone"
-                    app:tint="@color/primary"
+                    app:tint="@color/arqivo_primary_foreground"
                     tools:visibility="visible" />
 
 
@@ -98,7 +98,7 @@
                     android:contentDescription="@null"
                     android:src="@drawable/ic_tick"
                     android:visibility="gone"
-                    app:tint="@color/primary"
+                    app:tint="@color/arqivo_primary_foreground"
                     tools:visibility="visible" />
 
             </LinearLayout>
@@ -132,6 +132,5 @@
     </FrameLayout>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
-
 
 

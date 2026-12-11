@@ -7,37 +7,57 @@
 -->
 <resources>
 
-    <color name="text_color">#E3E3E3</color>
-    <color name="text_color_inverse">#000000</color>
-    <color name="disabled_text">#ff6F6F6F</color>
-    <color name="secondary_text_color">#A5A5A5</color>
-    <color name="list_divider_background">#49454F</color>
-    <color name="task_container">#222222</color>
+    <color name="primary">#0B5D52</color>
+    <color name="primary_dark">#08483F</color>
+    <color name="color_accent">#F2A33A</color>
+    <color name="arqivo_primary_foreground">#65B6A8</color>
+    <color name="arqivo_on_primary">@color/arqivo_charcoal</color>
+    <color name="login_text_color">#FFFFFF</color>
+    <color name="login_text_hint_color">#EAF1EE</color>
+    <color name="white_helper_text">#EAF1EE</color>
+    <color name="arqivo_surface_variant">#303B38</color>
+    <color name="arqivo_outline">#687A75</color>
+    <color name="arqivo_secondary">@color/arqivo_amber_sun</color>
+    <color name="arqivo_on_secondary">@color/arqivo_charcoal</color>
+    <color name="arqivo_error">#FFB4AB</color>
+    <color name="arqivo_warning">@color/arqivo_amber_sun</color>
+    <color name="text_color">#FAF6EE</color>
+    <color name="text_color_inverse">#FFFFFF</color>
+    <color name="disabled_text">#FF95A29E</color>
+    <color name="secondary_text_color">#BFCBC7</color>
+    <color name="list_divider_background">@color/arqivo_surface_variant</color>
+    <color name="task_container">#26322F</color>
 
     <!-- Colors -->
-    <color name="dark">#ffffff</color>
-    <color name="bg_default">#121212</color>
-    <color name="media_placeholder_background">#2C2C2C</color>
-    <color name="primary_button_text_color">#000000</color>
-    <color name="grey_200">#818181</color>
-    <color name="nc_grey">#222222</color>
-    <color name="icon_on_nc_grey">#ffffff</color>
-    <color name="foreground_highlight">#EAE0E5</color>
+    <color name="dark">#1C2826</color>
+    <color name="bg_default">#1C2826</color>
+    <color name="media_placeholder_background">#303B38</color>
+    <color name="background_color_inverse">#FAF6EE</color>
+    <color name="primary_button_text_color">#FFFFFF</color>
+    <color name="secondary_button_background_color">#26322F</color>
+    <color name="secondary_button_text_color">#FAF6EE</color>
+    <color name="grey_200">#303B38</color>
+    <color name="nc_grey">#26322F</color>
+    <color name="icon_on_nc_grey">#FAF6EE</color>
+    <color name="foreground_highlight">#F2A33A</color>
 
     <!-- Multiselect backgrounds -->
-    <color name="action_mode_background">@color/appbar</color>
-    <color name="selected_item_background">#373535</color>
+    <color name="action_mode_background">#1C2826</color>
+    <color name="selected_item_background">#303B38</color>
 
-    <color name="filelist_icon_background">#222222</color>
-    <color name="standard_grey">#DADADA</color>
+    <color name="filelist_icon_background">#26322F</color>
+    <color name="standard_grey">#BFCBC7</color>
+    <color name="player_background_color">#1C2826</color>
 
-    <color name="drawer_menu_icon">#ffffff</color>
-    <color name="bg_fallback_highlight">#737373</color>
-    <color name="drawer_active_item_background">@color/white</color>
+    <color name="drawer_menu_icon">#EAF1EE</color>
+    <color name="bg_fallback_highlight">#F2A33A</color>
+    <color name="drawer_active_item_background">#F2A33A</color>
 
     <!-- App bar -->
-    <color name="appbar">#1E1E1E</color>
-    <color name="fontAppbar">@android:color/white</color>
+    <color name="appbar">#1C2826</color>
+    <color name="fontAppbar">#FAF6EE</color>
+    <color name="fontSecondaryAppbar">#BFCBC7</color>
+    <color name="background_color_png">#1C2826</color>
 
-    <color name="bg_message_bubble">#2A2A2A</color>
+    <color name="bg_message_bubble">#303B38</color>
 </resources>

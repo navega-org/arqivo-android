@@ -24,10 +24,12 @@
 
         <ImageView
             android:id="@+id/thumbnail"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_width="@dimen/arqivo_login_logo_width"
+            android:layout_height="@dimen/arqivo_login_logo_height"
+            android:layout_gravity="center_horizontal"
             android:contentDescription="@null"
             android:layout_marginBottom="@dimen/standard_margin"
+            android:scaleType="fitCenter"
             android:src="@drawable/logo" />
 
         <com.google.android.material.textview.MaterialTextView

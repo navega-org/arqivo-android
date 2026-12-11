@@ -69,7 +69,13 @@ public class FeatureFragment extends Fragment implements Injectable {
         if (item.shouldShowImage()) {
             final Drawable image = ResourcesCompat.getDrawable(getResources(), item.getImage(), null);
             if (image != null) {
-                whatsNewImage.setImageDrawable(viewThemeUtils.platform.tintDrawable(requireContext(), image, ColorRole.ON_PRIMARY));
+                if (item.getImage() == R.drawable.arqivo_waves ||
+                    item.getImage() == R.drawable.arqivo_cloud_pattern ||
+                    item.getImage() == R.drawable.arqivo_symbol_dark) {
+                    whatsNewImage.setImageDrawable(image);
+                } else {
+                    whatsNewImage.setImageDrawable(viewThemeUtils.platform.tintDrawable(requireContext(), image, ColorRole.ON_PRIMARY));
+                }
             }
         }
 

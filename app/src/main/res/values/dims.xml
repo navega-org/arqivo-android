@@ -32,7 +32,7 @@
     <dimen name="pagination_loader_indicator_size">24dp</dimen>
     <dimen name="pagination_loader_track_thickness">3dp</dimen>
     <dimen name="standard_padding">16dp</dimen>
-    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
     <dimen name="standard_double_padding">32dp</dimen>
     <dimen name="standard_quadruple_icon_size">64dp</dimen>
     <dimen name="standard_half_padding">8dp</dimen>
@@ -142,7 +142,7 @@
     <dimen name="synced_folders_control_width">80dp</dimen>
     <dimen name="bottom_sheet_text_size">16sp</dimen>
     <dimen name="permission_dialog_text_size">18sp</dimen>
-    <dimen name="button_corner_radius">24dp</dimen>
+    <dimen name="button_corner_radius">8dp</dimen>
     <dimen name="status_corner_radius">12dp</dimen>
     <dimen name="backup_button_width">160dp</dimen>
     <integer name="media_grid_width">4</integer>
@@ -154,10 +154,15 @@
     <dimen name="minimum_size_for_touchable_area_icon_padding">12dp</dimen>
     <dimen name="dialog_elevation">24dp</dimen>
     <dimen name="default_login_width">400dp</dimen>
-    <dimen name="dialogBorderRadius">24dp</dimen>
+    <dimen name="dialogBorderRadius">16dp</dimen>
     <dimen name="dialog_padding">24dp</dimen>
     <dimen name="storage_migration_status_icon_size">40dp</dimen>
     <dimen name="splash_image_size">180dp</dimen>
+    <dimen name="arqivo_login_logo_width">240dp</dimen>
+    <dimen name="arqivo_login_logo_height">61dp</dimen>
+    <dimen name="arqivo_drawer_logo_row_height">96dp</dimen>
+    <dimen name="arqivo_drawer_logo_width">132dp</dimen>
+    <dimen name="arqivo_drawer_logo_height">34dp</dimen>
     <dimen name="splash_text_size">20sp</dimen>
     <dimen name="gallery_cell_spacing">2dp</dimen>
     <integer name="gallery_selection_animation_duration">150</integer>

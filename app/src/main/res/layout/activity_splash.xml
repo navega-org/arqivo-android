@@ -27,6 +27,8 @@
             android:text="@string/splashScreenBold"
             android:textColor="@color/white"
             android:textSize="@dimen/splash_text_size"
+            android:fontFamily="@font/nunito_family"
+            android:fontWeight="800"
             android:textStyle="bold" />
 
         <androidx.appcompat.widget.AppCompatTextView
@@ -35,6 +37,7 @@
             android:layout_height="wrap_content"
             android:text="@string/splashScreenNormal"
             android:textColor="@color/white"
+            android:fontFamily="@font/inter_family"
             android:textSize="@dimen/splash_text_size" />
     </LinearLayout>
 

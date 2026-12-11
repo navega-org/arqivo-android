@@ -36,7 +36,7 @@
         app:iconGravity="start"
         app:iconPadding="@dimen/standard_padding"
         app:iconSize="@dimen/iconized_single_line_item_icon_size"
-        app:iconTint="@color/primary" />
+        app:iconTint="@color/arqivo_primary_foreground" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/menu_share_send_new_email"
@@ -54,7 +54,7 @@
         app:iconGravity="start"
         app:iconPadding="@dimen/standard_padding"
         app:iconSize="@dimen/iconized_single_line_item_icon_size"
-        app:iconTint="@color/primary" />
+        app:iconTint="@color/arqivo_primary_foreground" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/menu_share_send_link"
@@ -73,7 +73,7 @@
         app:iconGravity="start"
         app:iconPadding="@dimen/standard_padding"
         app:iconSize="@dimen/iconized_single_line_item_icon_size"
-        app:iconTint="@color/primary"
+        app:iconTint="@color/arqivo_primary_foreground"
         tools:visibility="visible" />
 
     <com.google.android.material.button.MaterialButton
@@ -92,6 +92,6 @@
         app:iconGravity="start"
         app:iconPadding="@dimen/standard_padding"
         app:iconSize="@dimen/iconized_single_line_item_icon_size"
-        app:iconTint="@color/primary" />
+        app:iconTint="@color/arqivo_primary_foreground" />
 
 </LinearLayout>

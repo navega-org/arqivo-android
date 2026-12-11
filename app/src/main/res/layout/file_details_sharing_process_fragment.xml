@@ -35,7 +35,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="@string/share_permissions"
-                android:textColor="@color/primary"
+                android:textColor="@color/arqivo_primary_foreground"
                 android:textStyle="bold" />
 
             <RadioGroup
@@ -99,7 +99,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/standard_margin"
                     android:text="@string/share_custom_permission"
-                    android:textColor="@color/primary"
+                    android:textColor="@color/arqivo_primary_foreground"
                     android:textStyle="bold"/>
 
                 <com.google.android.material.checkbox.MaterialCheckBox

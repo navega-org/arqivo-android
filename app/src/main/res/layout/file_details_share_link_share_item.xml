@@ -72,8 +72,8 @@
             tools:text="@string/placeholder_view_only"
             android:drawablePadding="@dimen/standard_quarter_margin"
             app:drawableEndCompat="@drawable/ic_baseline_arrow_drop_down_24"
-            app:drawableTint="@color/primary"
-            android:textColor="@color/primary"
+            app:drawableTint="@color/arqivo_primary_foreground"
+            android:textColor="@color/arqivo_primary_foreground"
             android:textSize="@dimen/two_line_secondary_text_size" />
     </LinearLayout>
 

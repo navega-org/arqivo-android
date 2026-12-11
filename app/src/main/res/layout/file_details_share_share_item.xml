@@ -57,11 +57,11 @@
             android:layout_height="wrap_content"
             android:gravity="center_vertical"
             android:singleLine="true"
-            android:textColor="@color/primary"
+            android:textColor="@color/arqivo_primary_foreground"
             android:textSize="@dimen/two_line_secondary_text_size"
             android:drawablePadding="4dp"
             app:drawableEndCompat="@drawable/ic_baseline_arrow_drop_down_24"
-            app:drawableTint="@color/primary"
+            app:drawableTint="@color/arqivo_primary_foreground"
             tools:text="@string/placeholder_view_only" />
     </LinearLayout>
 

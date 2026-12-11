@@ -1,0 +1,7 @@
+<!--
+  ~ arqivo - Android Client
+  ~
+  ~ SPDX-FileCopyrightText: 2026 arqivo (titular legal a definir)
+  ~ SPDX-License-Identifier: LicenseRef-ArqivoBrand
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title"><title id="title">Ícone arqivo · aplicativo</title><rect width="128" height="128" rx="28" fill="#0B5D52"/><g transform="translate(16.96 30.4) scale(0.84)"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M38 66H25C13 66 5 58 5 47C5 36 14 27 25 27H27C29 13 40 5 53 5C67 5 78 14 80 27H85C97 27 107 36 107 47C107 58 98 66 86 66H81" stroke="#FFFFFF" stroke-width="8.5"/><path d="M42 39H67L79 51V77H42Z" stroke="#F2A33A" stroke-width="6.3"/><path d="M67 39V51H79" stroke="#F2A33A" stroke-width="4.4"/><path d="M51 56H63M51 66H65" stroke="#F2A33A" stroke-width="4.5"/></g></g></svg>

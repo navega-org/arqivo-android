@@ -12,9 +12,27 @@
         <item name="android:alertDialogTheme">@style/Theme.ownCloud.Dialog</item>
         <item name="android:colorBackground">@color/bg_default</item>
         <item name="android:windowBackground">@color/bg_default</item>
+        <item name="android:fontFamily">@font/inter_family</item>
         <item name="colorAccent">@color/color_accent</item>
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="colorPrimary">@color/arqivo_primary_foreground</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/arqivo_on_primary</item>
+        <item name="colorPrimaryContainer">@color/arqivo_surface_variant</item>
+        <item name="colorOnPrimaryContainer">@color/text_color</item>
+        <item name="colorSecondary">@color/arqivo_secondary</item>
+        <item name="colorOnSecondary">@color/arqivo_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/arqivo_surface_variant</item>
+        <item name="colorOnSecondaryContainer">@color/text_color</item>
+        <item name="colorTertiary">@color/arqivo_secondary</item>
+        <item name="colorOnTertiary">@color/arqivo_on_secondary</item>
+        <item name="colorSurface">@color/bg_default</item>
+        <item name="colorOnSurface">@color/text_color</item>
+        <item name="colorSurfaceVariant">@color/arqivo_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/secondary_text_color</item>
+        <item name="colorOutline">@color/arqivo_outline</item>
+        <item name="colorOutlineVariant">@color/list_divider_background</item>
+        <item name="colorError">@color/arqivo_error</item>
+        <item name="colorOnError">@color/arqivo_charcoal</item>
         <item name="searchViewStyle">@style/ownCloud.SearchView</item>
         <item name="windowActionBar">false</item>
         <item name="windowActionModeOverlay">true</item>
@@ -23,5 +41,18 @@
         <item name="popupMenuStyle">@style/Nextcloud.Widget.PopupMenu</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.App.BottomSheetDialog</item>
         <item name="actionModeStyle">@style/App.ActionMode</item>
+        <item name="materialButtonStyle">@style/Button</item>
+    </style>
+
+    <style name="Theme.ownCloud" parent="BaseTheme.ownCloud">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.ownCloud.Toolbar.Drawer" parent="Theme.ownCloud.Toolbar.DrawerBase">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="FallbackThemingTheme" parent="FallbackThemingThemeBase">
+        <item name="android:windowLightNavigationBar">false</item>
     </style>
 </resources>

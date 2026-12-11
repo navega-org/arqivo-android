@@ -1,0 +1,7 @@
+<!--
+  ~ arqivo - Android Client
+  ~
+  ~ SPDX-FileCopyrightText: 2026 arqivo (titular legal a definir)
+  ~ SPDX-License-Identifier: LicenseRef-ArqivoBrand
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="264" viewBox="0 0 496 264" role="img" aria-labelledby="title"><title id="title">arqivo · padrão de nuvens</title><rect width="496" height="264" fill="#EAF1EE"/><defs><pattern id="nuvens" width="124" height="88" patternUnits="userSpaceOnUse"><g fill="none" stroke="#0B5D52" opacity=".25" stroke-width="1.2"><path d="M18 45a10 10 0 0 1 0-20h2a14 14 0 0 1 27-1h3a10.5 10.5 0 0 1 0 21Z"/><path d="M18 45a10 10 0 0 1 0-20h2a14 14 0 0 1 27-1h3a10.5 10.5 0 0 1 0 21Z" transform="translate(62 44)"/><path d="M18 45a10 10 0 0 1 0-20h2a14 14 0 0 1 27-1h3a10.5 10.5 0 0 1 0 21Z" transform="translate(-62 44)"/></g></pattern></defs><rect width="496" height="264" fill="url(#nuvens)"/></svg>

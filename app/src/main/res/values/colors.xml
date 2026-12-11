@@ -10,89 +10,106 @@
   ~ SPDX-License-Identifier: GPL-2.0-only AND (AGPL-3.0-or-later OR GPL-2.0-only)
 -->
 <resources>
+    <color name="arqivo_green">#0B5D52</color>
+    <color name="arqivo_primary_foreground">@color/arqivo_green</color>
+    <color name="arqivo_on_primary">@color/white</color>
+    <color name="arqivo_amber_sun">#F2A33A</color>
+    <color name="arqivo_amber_earth">#C97A1E</color>
+    <color name="arqivo_charcoal">#1C2826</color>
+    <color name="arqivo_gray">#4A5956</color>
+    <color name="arqivo_fog">#EAF1EE</color>
+    <color name="arqivo_sand">#FAF6EE</color>
+    <color name="arqivo_error">#B3261E</color>
+    <color name="arqivo_success">#1B7F4B</color>
+    <color name="arqivo_warning">#9A5B00</color>
+    <color name="arqivo_surface_variant">@color/arqivo_fog</color>
+    <color name="arqivo_outline">@color/arqivo_gray</color>
+    <color name="arqivo_secondary">@color/arqivo_green</color>
+    <color name="arqivo_on_secondary">@color/white</color>
+
     <color name="list_item_lastmod_and_filesize_text">@color/secondary_text_color</color>
     <color name="black">#000000</color>
     <color name="white">#ffffff</color>
-    <color name="white_helper_text">#B3FFFFFF</color>
-    <color name="text_color">#333333</color>
-    <color name="grid_file_features_icon_color">#303034</color>
-    <color name="grid_file_features_background_color">#E9E8EB</color>
+    <color name="white_helper_text">@color/arqivo_fog</color>
+    <color name="text_color">@color/arqivo_charcoal</color>
+    <color name="grid_file_features_icon_color">@color/arqivo_charcoal</color>
+    <color name="grid_file_features_background_color">@color/arqivo_fog</color>
     <color name="drawer_text_color">@color/secondary_text_color</color>
     <color name="text_color_inverse">#ffffff</color>
-    <color name="disabled_text">#ff888888</color>
-    <color name="list_divider_background">#CAC4D0</color>
+    <color name="disabled_text">#FF888888</color>
+    <color name="list_divider_background">@color/arqivo_fog</color>
     <color name="list_expand_icon_color">@color/list_divider_background</color>
     <color name="fg_inverse">#FFFFFF</color>
-    <color name="filelist_icon_background">#DDDDDD</color>
+    <color name="filelist_icon_background">@color/arqivo_fog</color>
     <color name="transparent">#00000000</color>
     <color name="gallery_selection_scrim">#33000000</color>
-    <color name="secondary_text_color">#666666</color>
-    <color name="highlight_textColor_Warning">#e53935</color>
+    <color name="secondary_text_color">@color/arqivo_gray</color>
+    <color name="highlight_textColor_Warning">@color/arqivo_error</color>
 
     <!-- Colors -->
-    <color name="standard_grey">#757575</color>
-    <color name="actionbar_shadow">#222222</color>
-    <color name="grey_200">#EEEEEE</color>
+    <color name="standard_grey">@color/arqivo_gray</color>
+    <color name="actionbar_shadow">@color/arqivo_charcoal</color>
+    <color name="grey_200">@color/arqivo_fog</color>
     <color name="grey_400">#BDBDBD</color>
     <color name="grey_600">#666666</color>
     <color name="grey_800_transparent">#CC000000</color>
 
     <!-- level colors for info notifications/visualisations -->
-    <color name="infolevel_warning">#e9322d</color>
+    <color name="infolevel_warning">@color/arqivo_warning</color>
 
     <!-- Log Colors -->
     <color name="log_level_verbose">#9E9E9E</color>
-    <color name="log_level_debug">#2196F3</color>
-    <color name="log_level_info">#4CAF50</color>
-    <color name="log_level_warning">#FFA000</color>
-    <color name="log_level_error">#F44336</color>
-    <color name="log_level_assert">#D50000</color>
-    <color name="log_level_unknown">#757575</color>
+    <color name="log_level_debug">@color/arqivo_gray</color>
+    <color name="log_level_info">@color/arqivo_success</color>
+    <color name="log_level_warning">@color/arqivo_warning</color>
+    <color name="log_level_error">@color/arqivo_error</color>
+    <color name="log_level_assert">@color/arqivo_error</color>
+    <color name="log_level_unknown">@color/arqivo_gray</color>
 
     <!-- Colors -->
-    <color name="dark">#000000</color>
-    <color name="login_btn_tint">#ffffff</color>
-    <color name="login_btn_stroke">#ffffff</color>
-    <color name="bg_default">#FFFFFF</color>
-    <color name="media_placeholder_background">#EEEEEE</color>
-    <color name="background_color_inverse">#000000</color>
-    <color name="primary_button_background_color">@color/color_accent</color>
-    <color name="primary_button_text_color">#ffffff</color>
-    <color name="secondary_button_background_color">#D6D7D7</color>
-    <color name="secondary_button_text_color">#000000</color>
-    <color name="nc_grey">#ededed</color>
-    <color name="task_container">#F4F4F4</color>
-    <color name="icon_on_nc_grey">#000000</color>
-    <color name="foreground_highlight">#1D1B1E</color>
-    <color name="indicator_dot_selected">#ffffff</color>
-    <color name="drawer_shadow">#000000</color>
-    <color name="online">#2D7B41</color>
-    <color name="busy">#DB0606</color>
+    <color name="dark">@color/arqivo_charcoal</color>
+    <color name="login_btn_tint">@color/white</color>
+    <color name="login_btn_stroke">@color/white</color>
+    <color name="bg_default">@color/arqivo_sand</color>
+    <color name="media_placeholder_background">@color/arqivo_fog</color>
+    <color name="background_color_inverse">@color/arqivo_charcoal</color>
+    <color name="primary_button_background_color">@color/primary</color>
+    <color name="primary_button_text_color">@color/white</color>
+    <color name="secondary_button_background_color">@color/white</color>
+    <color name="secondary_button_text_color">@color/primary</color>
+    <color name="nc_grey">@color/arqivo_fog</color>
+    <color name="task_container">@color/white</color>
+    <color name="icon_on_nc_grey">@color/arqivo_charcoal</color>
+    <color name="foreground_highlight">@color/arqivo_green</color>
+    <color name="indicator_dot_selected">@color/white</color>
+    <color name="drawer_shadow">@color/arqivo_charcoal</color>
+    <color name="online">@color/arqivo_success</color>
+    <color name="busy">@color/arqivo_error</color>
     <color name="offline">@color/high_emphasis_text</color>
 
-    <color name="background_color_png">#FFFFFF</color>
+    <color name="background_color_png">@color/white</color>
 
     <!-- special transparent action bar colors for image preview -->
-    <color name="color_transparent">#201D2D44</color>
-    <color name="color_dark_transparent">#40162233</color>
+    <color name="color_transparent">#20000000</color>
+    <color name="color_dark_transparent">#40000000</color>
 
     <!-- Multiselect backgrounds -->
-    <color name="action_mode_background">@color/fontAppbar</color>
-    <color name="selected_item_background">#ECECEC</color>
+    <color name="action_mode_background">@color/arqivo_green</color>
+    <color name="selected_item_background">@color/arqivo_fog</color>
 
-    <color name="drawer_menu_icon">#757575</color>
-    <color name="bg_fallback_highlight">#616161</color>
-    <color name="drawer_active_item_background">#80000000</color>
+    <color name="drawer_menu_icon">@color/arqivo_gray</color>
+    <color name="bg_fallback_highlight">@color/arqivo_green</color>
+    <color name="drawer_active_item_background">@color/arqivo_green</color>
 
     <!-- App bar -->
-    <color name="appbar">@android:color/white</color>
-    <color name="fontAppbar">#666666</color>
-    <color name="fontSecondaryAppbar">#A5A5A5</color>
+    <color name="appbar">@color/white</color>
+    <color name="fontAppbar">@color/arqivo_charcoal</color>
+    <color name="fontSecondaryAppbar">@color/arqivo_gray</color>
 
-    <color name="bg_message_bubble">#EFEFEF</color>
+    <color name="bg_message_bubble">@color/arqivo_fog</color>
 
     <!-- Player -->
-    <color name="player_background_color">#111111</color>
+    <color name="player_background_color">@color/arqivo_charcoal</color>
     <color name="player_default_text_color">@color/white</color>
     <color name="player_toolbar_text_color">@color/white</color>
     <color name="player_default_icon_color">@color/white</color>
