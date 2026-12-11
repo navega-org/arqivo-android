@@ -25,7 +25,6 @@ object DrawerMenuFilter {
 
         DrawerMenuUtil.filterSearchMenuItems(menu, user)
         DrawerMenuUtil.setupHomeMenuItem(menu, resources)
-        DrawerMenuUtil.removeMenuItem(menu, R.id.nav_community, !resources.getBoolean(R.bool.participate_enabled))
         DrawerMenuUtil.removeMenuItem(menu, R.id.nav_shared, !resources.getBoolean(R.bool.shared_enabled))
         DrawerMenuUtil.removeMenuItem(menu, R.id.nav_logout, !resources.getBoolean(R.bool.show_drawer_logout))
     }

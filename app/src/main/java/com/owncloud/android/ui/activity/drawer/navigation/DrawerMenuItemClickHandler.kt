@@ -90,8 +90,7 @@ class DrawerMenuItemClickHandler(
             mapOf(
                 R.id.nav_uploads to NavigatorScreen.UploadList,
                 R.id.nav_trashbin to NavigatorScreen.Trashbin,
-                R.id.nav_activity to NavigatorScreen.Activities,
-                R.id.nav_community to NavigatorScreen.Community
+                R.id.nav_activity to NavigatorScreen.Activities
             )
         }
     }

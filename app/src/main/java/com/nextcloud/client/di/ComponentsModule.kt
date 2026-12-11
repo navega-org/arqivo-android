@@ -120,7 +120,6 @@ import com.owncloud.android.ui.fragment.UnifiedSearchFragment
 import com.owncloud.android.ui.fragment.albums.AlbumItemsFragment
 import com.owncloud.android.ui.fragment.albums.AlbumsFragment
 import com.owncloud.android.ui.fragment.albums.bottomsheet.AlbumSharingBottomSheet
-import com.owncloud.android.ui.fragment.community.CommunityFragment
 import com.owncloud.android.ui.fragment.contactsbackup.BackupFragment
 import com.owncloud.android.ui.fragment.contactsbackup.BackupListFragment
 import com.owncloud.android.ui.fragment.internalTwoWaySync.InternalTwoWaySyncFragment
@@ -517,9 +516,6 @@ internal interface ComponentsModule {
 
     @ContributesAndroidInjector
     fun navigatorActivity(): NavigatorActivity
-
-    @ContributesAndroidInjector
-    fun communityFragment(): CommunityFragment
 
     @ContributesAndroidInjector
     fun albumsPickerActivity(): AlbumsPickerActivity

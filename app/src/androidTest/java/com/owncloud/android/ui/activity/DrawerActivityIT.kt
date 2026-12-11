@@ -82,7 +82,7 @@ class DrawerActivityIT : AbstractIT() {
 
         Intents.init()
         try {
-            val intent = NavigatorActivity.intent(targetContext, NavigatorScreen.Community)
+            val intent = NavigatorActivity.intent(targetContext, NavigatorScreen.Activities)
             ActivityScenario.launch<NavigatorActivity>(intent).use { scenario ->
                 waitUntil { scenario.hasDrawerMenuItem(menuItemId) }
 
