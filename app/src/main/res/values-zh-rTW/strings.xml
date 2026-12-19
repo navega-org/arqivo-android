@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">沒有瀏覽器可以開啟此連結。</string>
     <string name="authenticator_activity_please_complete_login_process">請在瀏覽器中完成登入流程</string>
     <string name="auto_upload_background_activity_action">允許背景活動</string>
-    <string name="auto_upload_battery_optimization_reason">Nextcloud 的背景活動受電池最佳化限制。</string>
+    <string name="auto_upload_battery_optimization_reason">arqivo 的背景活動受電池最佳化限制。</string>
     <string name="auto_upload_battery_saver_action">開啟電池省電設定</string>
     <string name="auto_upload_battery_saver_reason">省電模式已啟用，可能會暫停上傳</string>
     <string name="auto_upload_delete_dialog_description">此操作將刪除該資料夾及自動上傳設定。任何尚未完成的上傳作業都將被取消。</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">本機聯絡人</string>
     <string name="backup_settings">備份設定</string>
     <string name="backup_title">聯絡人與行事曆備份</string>
-    <string name="battery_optimization_banner_message">Nextcloud 的電池用量受限，因此 Android 可能會延遲自動上傳。解除電池用量限制後，即使在省電模式下，自動上傳亦可運作。</string>
+    <string name="battery_optimization_banner_message">arqivo 的電池用量受限，因此 Android 可能會延遲自動上傳。解除電池用量限制後，即使在省電模式下，自動上傳亦可運作。</string>
     <string name="battery_optimization_close">關閉</string>
     <string name="battery_optimization_disable">停用</string>
     <string name="battery_optimization_exempt_action">允許無限制的電池用量</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">發現問題或瑕疵？</string>
     <string name="community_testing_headline">協助測試</string>
     <string name="community_testing_report_text">在 GitHub 上回報問題</string>
-    <string name="compose_activity_label">Nextcloud 小幫手</string>
+    <string name="compose_activity_label">arqivo 小幫手</string>
     <string name="configure_new_media_folder_detection_notifications">設定</string>
     <string name="confirm_removal">移除本機加密</string>
     <string name="confirmation_remove_file_alert">您真的想要刪除 %1$s 嗎？</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">無法驗證中介資料，簽章為空。</string>
     <string name="ecosystem_apps_display_assistant">助理</string>
     <string name="ecosystem_apps_display_more">更多</string>
-    <string name="ecosystem_apps_more">更多 Nextcloud 應用程式</string>
+    <string name="ecosystem_apps_more">更多 arqivo 應用程式</string>
     <string name="editor_web_view_cannot_open_file">無法開啟檔案選取程式</string>
     <string name="email_pick_failed">挑選電子郵件地址失敗。</string>
     <string name="empty_albums_message">您可以將所有照片整理到任意數量的相簿中。您目前尚未建立任何相簿。</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">正在清理…</string>
     <string name="file_migration_dialog_title">正在更新資料儲存資料夾</string>
     <string name="file_migration_directory_already_exists">資料儲存資料夾已存在。請從下列選擇一個：</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloud 資料夾已經存在</string>
+    <string name="file_migration_failed_dir_already_exists">arqivo 資料夾已經存在</string>
     <string name="file_migration_failed_not_enough_space">需要更多空間</string>
     <string name="file_migration_failed_not_readable">無法讀取來源檔案</string>
     <string name="file_migration_failed_not_writable">無法寫入目標檔案</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">關閉</string>
     <string name="please_select_a_server">請選取伺服器……</string>
     <string name="power_save_check_dialog_message">停用省電檢查時，就算電池電量偏低，檔案仍會持續上傳！</string>
-    <string name="power_saving_banner_ignored_by_app_message">省電模式已啟用，但 Nextcloud 的電池用量不受限制，因此自動上傳仍會運作。</string>
+    <string name="power_saving_banner_ignored_by_app_message">省電模式已啟用，但 arqivo 的電池用量不受限制，因此自動上傳仍會運作。</string>
     <string name="power_saving_banner_restricting_app_message">省電模式已啟用，因此自動上傳已暫停，直到您關閉省電模式後才會繼續。</string>
     <string name="power_saving_settings_action">開啟省電設定</string>
     <string name="pref_behaviour_entries_delete_file">已刪除</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">更新加密憑證</string>
     <string name="prefs_setup_e2e">設置端對端加密</string>
     <string name="prefs_show_ecosystem_apps">顯示應用程式切換器</string>
-    <string name="prefs_show_ecosystem_apps_summary">導覽標頭中的 Nextcloud 應用程式建議</string>
+    <string name="prefs_show_ecosystem_apps_summary">導覽標頭中的 arqivo 應用程式建議</string>
     <string name="prefs_show_hidden_files">顯示隱藏檔案</string>
     <string name="prefs_sourcecode">取得原始碼</string>
     <string name="prefs_sycned_folders_summary">管理自動上傳使用的資料夾</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">顯示影片</string>
     <string name="sign_tos_failed">請手動檢查服務條款！</string>
     <string name="signup_with_provider">向提供者註冊</string>
-    <string name="single_sign_on_request_token" formatted="true">允許 %1$s 存取您的 Nextcloud 帳號 %2$s？</string>
+    <string name="single_sign_on_request_token" formatted="true">允許 %1$s 存取您的 arqivo 帳號 %2$s？</string>
     <string name="sort_by">排序依照</string>
     <string name="sort_favorites_first">先排序最愛</string>
     <string name="sort_folders_before_files">將資料夾排序在檔案前</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">不要詢問</string>
     <string name="storage_permission_media_read_only">媒體唯讀</string>
     <string name="storage_pictures">圖片</string>
-    <string name="store_full_desc">自主架設的生產力平台，讓你完全掌控自己的資料。\n\n功能特色：\n* 簡潔現代的介面，完美契合伺服器主題\n* 將檔案上傳至您的 Nextcloud 伺服器\n* 與他人共用檔案\n* 保持最愛的檔案與資料夾同步\n* 搜尋伺服器上的所有資料夾\n* 自動上傳裝置所拍攝的照片與影片\n* 隨時掌握最新通知\n* 支援多帳號\n* 透過指紋或 PIN 碼安全存取您的資料\n* 整合 DAVx⁵（前身為 DAVdroid），輕鬆設定行事曆與聯絡人同步\n\n請至 https://github.com/nextcloud/android/issues 回報所有問題，並至 https://help.nextcloud.com/c/clients/android 討論此應用程式。\n\n初次接觸 Nextcloud？Nextcloud 是一套私人的檔案同步、共用與通訊伺服器。這是自由軟體，您可以自行架設或委託公司代管。透過這種方式，您可以完全掌控自己的照片、行事曆與聯絡人資料、文件以及所有一切。\n\n請至 https://nextcloud.com 了解更多關於 Nextcloud 的資訊</string>
+    <string name="store_full_desc">自主架設的生產力平台，讓你完全掌控自己的資料。\n\n功能特色：\n* 簡潔現代的介面，完美契合伺服器主題\n* 將檔案上傳至您的 arqivo 伺服器\n* 與他人共用檔案\n* 保持最愛的檔案與資料夾同步\n* 搜尋伺服器上的所有資料夾\n* 自動上傳裝置所拍攝的照片與影片\n* 隨時掌握最新通知\n* 支援多帳號\n* 透過指紋或 PIN 碼安全存取您的資料\n* 整合 DAVx⁵（前身為 DAVdroid），輕鬆設定行事曆與聯絡人同步\n\n請至 https://github.com/nextcloud/android/issues 回報所有問題，並至 https://help.nextcloud.com/c/clients/android 討論此應用程式。\n\n初次接觸 arqivo？arqivo 是一套私人的檔案同步、共用與通訊伺服器。這是自由軟體，您可以自行架設或委託公司代管。透過這種方式，您可以完全掌控自己的照片、行事曆與聯絡人資料、文件以及所有一切。\n\n請至 https://nextcloud.com 了解更多關於 arqivo 的資訊</string>
     <string name="store_full_dev_desc">可自架且始終讓您掌控一切的生產力平台。\n這是官方的開發版本，每天都會提供任何未經測試的新功能的每日成品，它可能造成不穩定或資料遺失。此應用程式適合願意測試，且回報所遇到問題的使用者。不要將它用於您的生產力工作環境！\n\nF-Droid 同時提供了官方的開發版本與一般版本，兩者可同時安裝。</string>
     <string name="store_short_desc">讓您能完全掌控、可自架的生產力平台</string>
     <string name="store_short_dev_desc">讓您能完全掌控、可自架的生產力平台（開發者預覽版）</string>

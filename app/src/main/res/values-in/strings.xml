@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Tidak ada peramban yang tersedia untuk membuka tautan ini.</string>
     <string name="authenticator_activity_please_complete_login_process">Tolong selesaikan proses login Anda di browser</string>
     <string name="auto_upload_background_activity_action">Izinkan aktivitas latar belakang</string>
-    <string name="auto_upload_battery_optimization_reason">Aktivitas latar belakang Nextcloud dibatasi oleh pengoptimalan baterai.</string>
+    <string name="auto_upload_battery_optimization_reason">Aktivitas latar belakang arqivo dibatasi oleh pengoptimalan baterai.</string>
     <string name="auto_upload_battery_saver_action">Buka pengaturan penghemat baterai</string>
     <string name="auto_upload_battery_saver_reason">Penghemat baterai aktif dan dapat menjeda unggahan.</string>
     <string name="auto_upload_delete_dialog_description">Tindakan ini akan menghapus folder dan konfigurasi unggah otomatis. Semua unggahan yang belum selesai akan dibatalkan.</string>
@@ -240,7 +240,7 @@ Otomatis unggah hanya bekerja dengan baik apabila Anda mengeluarkan aplikasi ini
     <string name="community_testing_bug_text">Menemukan kesalahan?</string>
     <string name="community_testing_headline">Bantu dengan menguji.</string>
     <string name="community_testing_report_text">Laporkan di GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistant</string>
+    <string name="compose_activity_label">arqivo Assistant</string>
     <string name="configure_new_media_folder_detection_notifications">Konfigurasi</string>
     <string name="confirm_removal">Hilangkan enkripsi lokal</string>
     <string name="confirmation_remove_file_alert">Apakah anda yakin ingin menghapus %1$s?</string>
@@ -387,7 +387,7 @@ Otomatis unggah hanya bekerja dengan baik apabila Anda mengeluarkan aplikasi ini
     <string name="e2e_signature_is_empty">Tidak dapat memverifikasi metadata, tanda tangan kosong.</string>
     <string name="ecosystem_apps_display_assistant">Asisten</string>
     <string name="ecosystem_apps_display_more">Lainnya</string>
-    <string name="ecosystem_apps_more">Aplikasi Nextcloud Lainnya</string>
+    <string name="ecosystem_apps_more">Aplikasi arqivo Lainnya</string>
     <string name="editor_web_view_cannot_open_file">Tidak dapat membuka pemilih berkas</string>
     <string name="email_pick_failed">Gagal memilih alamat email.</string>
     <string name="empty_albums_message">Anda dapat mengatur semua foto Anda ke dalam album sebanyak yang Anda inginkan. Anda belum membuat album.</string>
@@ -532,7 +532,7 @@ Otomatis unggah hanya bekerja dengan baik apabila Anda mengeluarkan aplikasi ini
     <string name="file_migration_cleaning">Membersihkan…</string>
     <string name="file_migration_dialog_title">Membarui folder penyimpanan data</string>
     <string name="file_migration_directory_already_exists">Folder data sudah ada. Pilih salah satu dari berikut:</string>
-    <string name="file_migration_failed_dir_already_exists">Direktori NextCloud sudah ada</string>
+    <string name="file_migration_failed_dir_already_exists">Direktori arqivo sudah ada</string>
     <string name="file_migration_failed_not_enough_space">Ruang lebih dibutuhkan</string>
     <string name="file_migration_failed_not_readable">Tidak dapat membaca berkas sumber</string>
     <string name="file_migration_failed_not_writable">Tidak dapat menulis berkas tujuan</string>
@@ -853,7 +853,7 @@ Otomatis unggah hanya bekerja dengan baik apabila Anda mengeluarkan aplikasi ini
     <string name="prefs_renew_e2e_certificate">Perbarui sertifikat enkripsi</string>
     <string name="prefs_setup_e2e">Setel enkripsi end-to-end</string>
     <string name="prefs_show_ecosystem_apps">Tampilkan pengalih aplikasi</string>
-    <string name="prefs_show_ecosystem_apps_summary">Saran aplikasi Nextcloud dalam judul navigasi</string>
+    <string name="prefs_show_ecosystem_apps_summary">Saran aplikasi arqivo dalam judul navigasi</string>
     <string name="prefs_show_hidden_files">Lihat berkas tersembunyi</string>
     <string name="prefs_sourcecode">Dapatkan kode sumber</string>
     <string name="prefs_sycned_folders_summary">Kelola folder untuk pengunggahan otomatis</string>
@@ -1019,7 +1019,7 @@ Otomatis unggah hanya bekerja dengan baik apabila Anda mengeluarkan aplikasi ini
     <string name="show_video">Tampilkan video</string>
     <string name="sign_tos_failed">Tolong periksa syarat dan ketentuan secara manual!</string>
     <string name="signup_with_provider">Daftar dengan penyedia</string>
-    <string name="single_sign_on_request_token" formatted="true">Izinkan %1$s untuk mengakses akun NextCloud %2$s?</string>
+    <string name="single_sign_on_request_token" formatted="true">Izinkan %1$s untuk mengakses akun arqivo %2$s?</string>
     <string name="sort_by">Urut berdasarkan</string>
     <string name="sort_favorites_first">Urutkan favorit terlebih dahulu</string>
     <string name="sort_folders_before_files">Urutkan folder sebelum file</string>
@@ -1064,7 +1064,7 @@ Otomatis unggah hanya bekerja dengan baik apabila Anda mengeluarkan aplikasi ini
     <string name="storage_permission_dont_ask">Jangan tanya</string>
     <string name="storage_permission_media_read_only">Media hanya baca</string>
     <string name="storage_pictures">Gambar</string>
-    <string name="store_full_desc">Platform produktivitas mandiri yang memberi Anda kendali penuh.\n\Fitur:\n* Mudah, tampilan modern, dan cocok dengan tema server Anda\n* Unggah file ke server Nextcloud Anda\n* Bagikan dengan yang lain\n* Buat file dan folder favorit Anda tetap tersinkron\n* Telusuri semua folder di server Anda\n* Unggah otomatis untuk foto dan video yang diambil dari perangkat Anda\n* Tetap terkabarkan dengan notifikasi\n* Mendukung penggunaan banyak akun (multi-account)\n* Akses data Anda dengan aman dengan sidik jari atau PIN\n* Integrasi dengan DAVx⁵ (dulu dikenal sebagai DAVdroid) untuk pemasangan sinkronisasi kalender dan kontak yang mudah\n\nTolong laporkan semua masalah aplikasi ini di https://github.com/nextcloud/android/issues dan diskusikan aplikasi ini di https://help.nextcloud.com/c/clients/android\n\nBaru mencoba Nextcloud? Nextcloud adalah server pribadi untuk sinkronisasi dan berbagi file serta berkomunikasi. Nextcloud adalah software libre sehingga Anda dapat meng-host sendiri atau membayar perusahaan untuk melakukannya untuk Anda. Dengan begitu, Anda memiliki kendali atas foto Anda, kalender dan data kontak Anda, dokumen dan semuanya yang Anda miliki.\n\nYuk, cek Nextcloud di https://nextcloud.com</string>
+    <string name="store_full_desc">Platform produktivitas mandiri yang memberi Anda kendali penuh.\n\Fitur:\n* Mudah, tampilan modern, dan cocok dengan tema server Anda\n* Unggah file ke server arqivo Anda\n* Bagikan dengan yang lain\n* Buat file dan folder favorit Anda tetap tersinkron\n* Telusuri semua folder di server Anda\n* Unggah otomatis untuk foto dan video yang diambil dari perangkat Anda\n* Tetap terkabarkan dengan notifikasi\n* Mendukung penggunaan banyak akun (multi-account)\n* Akses data Anda dengan aman dengan sidik jari atau PIN\n* Integrasi dengan DAVx⁵ (dulu dikenal sebagai DAVdroid) untuk pemasangan sinkronisasi kalender dan kontak yang mudah\n\nTolong laporkan semua masalah aplikasi ini di https://github.com/nextcloud/android/issues dan diskusikan aplikasi ini di https://help.nextcloud.com/c/clients/android\n\nBaru mencoba arqivo? arqivo adalah server pribadi untuk sinkronisasi dan berbagi file serta berkomunikasi. arqivo adalah software libre sehingga Anda dapat meng-host sendiri atau membayar perusahaan untuk melakukannya untuk Anda. Dengan begitu, Anda memiliki kendali atas foto Anda, kalender dan data kontak Anda, dokumen dan semuanya yang Anda miliki.\n\nYuk, cek arqivo di https://nextcloud.com</string>
     <string name="store_full_dev_desc">Platform produktivitas mandiri yang memberi Anda kendali penuh.\nIni adalah versi pengembangan resmi, yang menampilkan cuplikan harian dari fitur-fitur baru yang belum diuji, dan mungkin menyebabkan ketidakstabilan serta kehilangan data.\nAplikasi ini ditujukan bagi pengguna yang bersedia menguji dan melaporkan bug jika ditemukan.\nJangan gunakan untuk pekerjaan penting Anda!\n\nBaik versi pengembangan resmi maupun versi stabil tersedia di F-Droid, dan keduanya dapat diinstal secara bersamaan.</string>
     <string name="store_short_desc">Platform produktivitas mandiri yang memberi Anda kendali penuh</string>
     <string name="store_short_dev_desc">Platform produktivitas mandiri yang memberi Anda kendali penuh (versi dev preview)</string>

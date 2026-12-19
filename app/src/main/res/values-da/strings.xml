@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Der er ingen browser tilgængelig til at åbne dette link.</string>
     <string name="authenticator_activity_please_complete_login_process">Fuldfør login i din browser</string>
     <string name="auto_upload_background_activity_action">Tillad baggrundsaktivitet</string>
-    <string name="auto_upload_battery_optimization_reason">Nextclouds baggrundsaktivitet er begrænset af batterioptimering.</string>
+    <string name="auto_upload_battery_optimization_reason">arqivos baggrundsaktivitet er begrænset af batterioptimering.</string>
     <string name="auto_upload_battery_saver_action">Åbn indstillinger for batterisparefunktion</string>
     <string name="auto_upload_battery_saver_reason">Batterisparefunktionen er aktiv og kan sætte uploads på pause.</string>
     <string name="auto_upload_delete_dialog_description">Dette fjerner mappen og konfigurationen af automatisk upload. Uploads, der ikke er færdige, annulleres.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Lokale kontakter</string>
     <string name="backup_settings">Indstillinger for backup</string>
     <string name="backup_title">Backup af kontakter og kalender</string>
-    <string name="battery_optimization_banner_message">Nextclouds batteriforbrug er begrænset, så Android kan forsinke automatisk upload. Med ubegrænset batteriforbrug fortsætter automatisk upload også i strømsparetilstand.</string>
+    <string name="battery_optimization_banner_message">arqivos batteriforbrug er begrænset, så Android kan forsinke automatisk upload. Med ubegrænset batteriforbrug fortsætter automatisk upload også i strømsparetilstand.</string>
     <string name="battery_optimization_close">Luk</string>
     <string name="battery_optimization_disable">Deaktiver</string>
     <string name="battery_optimization_exempt_action">Tillad ubegrænset batteriforbrug</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Har du fundet en fejl? Noget mærkeligt?</string>
     <string name="community_testing_headline">Hjælp ved at teste</string>
     <string name="community_testing_report_text">Rapportér et problem på GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistent</string>
+    <string name="compose_activity_label">arqivo Assistent</string>
     <string name="configure_new_media_folder_detection_notifications">Konfigurer</string>
     <string name="confirm_removal">Fjern lokal kryptering</string>
     <string name="confirmation_remove_file_alert">Er du sikker på, at du vil slette %1$s?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Metadataene kunne ikke verificeres, fordi signaturen er tom.</string>
     <string name="ecosystem_apps_display_assistant">Assistent</string>
     <string name="ecosystem_apps_display_more">Mere</string>
-    <string name="ecosystem_apps_more">Flere Nextcloud apps</string>
+    <string name="ecosystem_apps_more">Flere arqivo apps</string>
     <string name="editor_web_view_cannot_open_file">Filvælgeren kan ikke åbnes</string>
     <string name="email_pick_failed">E-mailadressen kunne ikke vælges.</string>
     <string name="empty_albums_message">Du kan organisere alle dine billeder i så mange album, du vil. Du har ikke oprettet et album endnu.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Rydder op …</string>
     <string name="file_migration_dialog_title">Opdaterer datamappen</string>
     <string name="file_migration_directory_already_exists">Datamappen findes allerede. Vælg en af følgende:</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloud-mappen findes allerede</string>
+    <string name="file_migration_failed_dir_already_exists">arqivo-mappen findes allerede</string>
     <string name="file_migration_failed_not_enough_space">Brug for mere plads</string>
     <string name="file_migration_failed_not_readable">Kildefilen kunne ikke læses</string>
     <string name="file_migration_failed_not_writable">Der kunne ikke skrives til destinationsfilen</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Luk</string>
     <string name="please_select_a_server">Vælg en server …</string>
     <string name="power_save_check_dialog_message">Hvis du deaktiverer tjek af strømsparetilstand, kan filer blive uploadet, når batteriet er lavt!</string>
-    <string name="power_saving_banner_ignored_by_app_message">Strømsparetilstand er slået til, men Nextcloud har ubegrænset batteriforbrug, så automatisk upload fortsætter.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Strømsparetilstand er slået til, men arqivo har ubegrænset batteriforbrug, så automatisk upload fortsætter.</string>
     <string name="power_saving_banner_restricting_app_message">Strømsparetilstand er slået til, så automatisk upload er sat på pause, indtil du slår den fra.</string>
     <string name="power_saving_settings_action">Åbn indstillinger for strømsparetilstand</string>
     <string name="pref_behaviour_entries_delete_file">slettet</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Forny krypteringscertifikat</string>
     <string name="prefs_setup_e2e">Opsæt end-to-end kryptering</string>
     <string name="prefs_show_ecosystem_apps">Vis appskifter</string>
-    <string name="prefs_show_ecosystem_apps_summary">Nextcloud-appanbefalinger i navigationspanelet</string>
+    <string name="prefs_show_ecosystem_apps_summary">arqivo-appanbefalinger i navigationspanelet</string>
     <string name="prefs_show_hidden_files">Vis skjulte filer</string>
     <string name="prefs_sourcecode">Hent kildekode</string>
     <string name="prefs_sycned_folders_summary">Administrer mapper til automatisk upload</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Vis videoer</string>
     <string name="sign_tos_failed">Tjek servicevilkårene manuelt!</string>
     <string name="signup_with_provider">Tilmeld dig hos en udbyder</string>
-    <string name="single_sign_on_request_token" formatted="true">Tillad %1$s at få adgang til din Nextcloud-konto %2$s?</string>
+    <string name="single_sign_on_request_token" formatted="true">Tillad %1$s at få adgang til din arqivo-konto %2$s?</string>
     <string name="sort_by">Sorter efter</string>
     <string name="sort_favorites_first">Vis favoritter først</string>
     <string name="sort_folders_before_files">Sorter mapper før filer</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Spørg ikke</string>
     <string name="storage_permission_media_read_only">Medier (skrivebeskyttet)</string>
     <string name="storage_pictures">Billeder</string>
-    <string name="store_full_desc">Den selvhostede produktivitetsplatform, der giver dig kontrollen.\n\nFunktioner:\n* Nem, moderne brugerflade, der passer til temaet på din server\n* Upload filer til din Nextcloud-server\n* Del dem med andre\n* Hold dine favoritfiler og -mapper synkroniseret\n* Søg på tværs af alle mapper på din server\n* Automatisk upload af fotos og videoer taget med din enhed\n* Hold dig opdateret med notifikationer\n* Understøttelse af flere konti\n* Sikker adgang til dine data med fingeraftryk eller PIN\n* Integration med DAVx⁵ (tidligere kendt som DAVdroid) for let opsætning af kalender- og kontaktsynkronisering\n\nRapportér alle problemer på https://github.com/nextcloud/android/issues og diskuter denne app på https://help.nextcloud.com/c/clients/android\n\nNy i Nextcloud? Nextcloud er en privat server til filsynkronisering, deling og kommunikation. Det er fri software, og du kan selv hoste eller betale et firma for at gøre det for dig. På den måde har du fuldstændig kontrol over dine billeder, kalendere, kontaktdata, dine dokumenter og alt andet.\n\nSe Nextcloud på https://nextcloud.com</string>
+    <string name="store_full_desc">Den selvhostede produktivitetsplatform, der giver dig kontrollen.\n\nFunktioner:\n* Nem, moderne brugerflade, der passer til temaet på din server\n* Upload filer til din arqivo-server\n* Del dem med andre\n* Hold dine favoritfiler og -mapper synkroniseret\n* Søg på tværs af alle mapper på din server\n* Automatisk upload af fotos og videoer taget med din enhed\n* Hold dig opdateret med notifikationer\n* Understøttelse af flere konti\n* Sikker adgang til dine data med fingeraftryk eller PIN\n* Integration med DAVx⁵ (tidligere kendt som DAVdroid) for let opsætning af kalender- og kontaktsynkronisering\n\nRapportér alle problemer på https://github.com/nextcloud/android/issues og diskuter denne app på https://help.nextcloud.com/c/clients/android\n\nNy i arqivo? arqivo er en privat server til filsynkronisering, deling og kommunikation. Det er fri software, og du kan selv hoste eller betale et firma for at gøre det for dig. På den måde har du fuldstændig kontrol over dine billeder, kalendere, kontaktdata, dine dokumenter og alt andet.\n\nSe arqivo på https://nextcloud.com</string>
     <string name="store_full_dev_desc">Den selvhostede produktivitetsplatform, der giver dig kontrollen.\nDette er den officielle udviklingsversion med et dagligt udvalg af nye, utestede funktioner, som kan give ustabilitet og tab af data. Appen er til brugere, der vil teste og rapportere fejl, hvis de opstår. Brug den ikke til dit produktive arbejde!\n\nBåde den officielle udviklingsversion og den almindelige version findes på F-Droid og kan installeres samtidig.</string>
     <string name="store_short_desc">Den selvhostede produktivitetsplatform, der giver dig kontrollen</string>
     <string name="store_short_dev_desc">Den selvhostede produktivitetsplatform, der giver dig kontrollen (udviklingsversion)</string>

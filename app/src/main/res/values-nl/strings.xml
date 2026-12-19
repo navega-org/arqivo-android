@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Er is geen browser beschikbaar om deze link te openen.</string>
     <string name="authenticator_activity_please_complete_login_process">Rond het inloggen af in je browser</string>
     <string name="auto_upload_background_activity_action">Achtergrondactiviteit toestaan</string>
-    <string name="auto_upload_battery_optimization_reason">De achtergrondactiviteit van Nextcloud wordt beperkt door batterijoptimalisatie.</string>
+    <string name="auto_upload_battery_optimization_reason">De achtergrondactiviteit van arqivo wordt beperkt door batterijoptimalisatie.</string>
     <string name="auto_upload_battery_saver_action">Instellingen voor batterijbesparing openen</string>
     <string name="auto_upload_battery_saver_reason">Batterijbesparing is actief en kan uploads onderbreken.</string>
     <string name="auto_upload_delete_dialog_description">Hierdoor worden de map en de instellingen voor automatisch uploaden verwijderd. Eventuele nog niet voltooide uploads worden geannuleerd.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Lokale contactpersonen</string>
     <string name="backup_settings">Back-upinstellingen</string>
     <string name="backup_title">Back-up van contactpersonen en agenda</string>
-    <string name="battery_optimization_banner_message">Het batterijgebruik van Nextcloud is beperkt, waardoor Android automatisch uploaden kan vertragen. Met onbeperkt batterijgebruik blijft automatisch uploaden ook in de energiebesparingsmodus actief.</string>
+    <string name="battery_optimization_banner_message">Het batterijgebruik van arqivo is beperkt, waardoor Android automatisch uploaden kan vertragen. Met onbeperkt batterijgebruik blijft automatisch uploaden ook in de energiebesparingsmodus actief.</string>
     <string name="battery_optimization_close">Sluiten</string>
     <string name="battery_optimization_disable">Uitschakelen</string>
     <string name="battery_optimization_exempt_action">Onbeperkt batterijgebruik toestaan</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Bug gevonden? Rare dingen?</string>
     <string name="community_testing_headline">Helpen met testen</string>
     <string name="community_testing_report_text">Probleem melden op GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistent</string>
+    <string name="compose_activity_label">arqivo Assistent</string>
     <string name="configure_new_media_folder_detection_notifications">Configureren</string>
     <string name="confirm_removal">Lokale versleuteling verwijderen</string>
     <string name="confirmation_remove_file_alert">Wil je %1$s echt verwijderen?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">De metagegevens konden niet worden geverifieerd; de handtekening is leeg.</string>
     <string name="ecosystem_apps_display_assistant">Assistent</string>
     <string name="ecosystem_apps_display_more">Meer</string>
-    <string name="ecosystem_apps_more">Meer Nextcloud-apps</string>
+    <string name="ecosystem_apps_more">Meer arqivo-apps</string>
     <string name="editor_web_view_cannot_open_file">Bestandskeuzescherm kan niet worden geopend</string>
     <string name="email_pick_failed">E-mailadres ophalen mislukt.</string>
     <string name="empty_albums_message">Je kunt al je foto’s ordenen in zoveel albums als je wilt. Je hebt nog geen album gemaakt.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Opruimen…</string>
     <string name="file_migration_dialog_title">Gegevensopslagmap bijwerken</string>
     <string name="file_migration_directory_already_exists">Datamap bestaat al. Kies een van de volgende:</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloud-map bestaat al</string>
+    <string name="file_migration_failed_dir_already_exists">arqivo-map bestaat al</string>
     <string name="file_migration_failed_not_enough_space">Meer ruimte nodig</string>
     <string name="file_migration_failed_not_readable">Kan bronbestand niet lezen</string>
     <string name="file_migration_failed_not_writable">Kon niet schrijven naar doelbestand</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Sluiten</string>
     <string name="please_select_a_server">Een server selecteren…</string>
     <string name="power_save_check_dialog_message">Het uitschakelen van de controle op energiebesparing kan ertoe leiden dat bestanden worden geüpload bij een lage batterij!</string>
-    <string name="power_saving_banner_ignored_by_app_message">De energiebesparingsmodus staat aan, maar Nextcloud heeft onbeperkt batterijgebruik, dus automatisch uploaden blijft actief.</string>
+    <string name="power_saving_banner_ignored_by_app_message">De energiebesparingsmodus staat aan, maar arqivo heeft onbeperkt batterijgebruik, dus automatisch uploaden blijft actief.</string>
     <string name="power_saving_banner_restricting_app_message">De energiebesparingsmodus staat aan, dus automatisch uploaden is gepauzeerd totdat je deze uitschakelt.</string>
     <string name="power_saving_settings_action">Instellingen voor energiebesparing openen</string>
     <string name="pref_behaviour_entries_delete_file">verwijderd worden</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Versleutelingscertificaat vernieuwen</string>
     <string name="prefs_setup_e2e">End-to-end-versleuteling instellen</string>
     <string name="prefs_show_ecosystem_apps">Appwisselaar weergeven</string>
-    <string name="prefs_show_ecosystem_apps_summary">Suggesties voor Nextcloud-apps in de navigatiekop</string>
+    <string name="prefs_show_ecosystem_apps_summary">Suggesties voor arqivo-apps in de navigatiekop</string>
     <string name="prefs_show_hidden_files">Verborgen bestanden weergeven</string>
     <string name="prefs_sourcecode">Broncode ophalen</string>
     <string name="prefs_sycned_folders_summary">Mappen beheren voor automatisch uploaden</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Video\'s weergeven</string>
     <string name="sign_tos_failed">Controleer de gebruiksvoorwaarden zelf!</string>
     <string name="signup_with_provider">Registreren bij provider</string>
-    <string name="single_sign_on_request_token" formatted="true">Toestaan dat %1$s je Nextcloud-account %2$s gebruikt?</string>
+    <string name="single_sign_on_request_token" formatted="true">Toestaan dat %1$s je arqivo-account %2$s gebruikt?</string>
     <string name="sort_by">Sorteren op</string>
     <string name="sort_favorites_first">Favorieten eerst sorteren</string>
     <string name="sort_folders_before_files">Mappen voor bestanden sorteren</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Niet vragen</string>
     <string name="storage_permission_media_read_only">Media alleen-lezen</string>
     <string name="storage_pictures">Afbeeldingen</string>
-    <string name="store_full_desc">Het zelfgehoste productiviteitsplatform dat je de controle geeft.\n\nKenmerken:\n* Eenvoudige, moderne interface, afgestemd op het thema van jouw server\n* Bestanden uploaden naar je Nextcloud-server\n* Deel ze met anderen\n* Houd je favoriete bestanden en mappen gesynchroniseerd\n* Zoek in alle mappen op je server\n* Automatisch uploaden van foto\'s en video\'s gemaakt door je apparaat\n* Blijf op de hoogte met meldingen\n* Ondersteuning voor meerdere accounts\n* Veilige toegang tot je gegevens met vingerafdruk of PIN\n* Integratie met DAVx⁵ (voorheen bekend als DAVdroid) voor een gemakkelijke installatie van synchronisatie van agenda en contactpersonen\n\nRapporteer alle problemen op https://github.com/nextcloud/android/issues en bespreek deze app op https://help.nextcloud.com/c/clients/android\n\nNieuw bij Nextcloud? Nextcloud is een privéserver voor bestandssynchronisatie en -deling en communicatie. Het is libre software en je kunt het zelf hosten of een bedrijf betalen om het voor je te doen. Op die manier heb je de controle over je foto\'s, je agenda en contactgegevens, je documenten en alles wat erbij hoort.\n\nBekijk Nextcloud op https://nextcloud.com</string>
+    <string name="store_full_desc">Het zelfgehoste productiviteitsplatform dat je de controle geeft.\n\nKenmerken:\n* Eenvoudige, moderne interface, afgestemd op het thema van jouw server\n* Bestanden uploaden naar je arqivo-server\n* Deel ze met anderen\n* Houd je favoriete bestanden en mappen gesynchroniseerd\n* Zoek in alle mappen op je server\n* Automatisch uploaden van foto\'s en video\'s gemaakt door je apparaat\n* Blijf op de hoogte met meldingen\n* Ondersteuning voor meerdere accounts\n* Veilige toegang tot je gegevens met vingerafdruk of PIN\n* Integratie met DAVx⁵ (voorheen bekend als DAVdroid) voor een gemakkelijke installatie van synchronisatie van agenda en contactpersonen\n\nRapporteer alle problemen op https://github.com/nextcloud/android/issues en bespreek deze app op https://help.nextcloud.com/c/clients/android\n\nNieuw bij arqivo? arqivo is een privéserver voor bestandssynchronisatie en -deling en communicatie. Het is libre software en je kunt het zelf hosten of een bedrijf betalen om het voor je te doen. Op die manier heb je de controle over je foto\'s, je agenda en contactgegevens, je documenten en alles wat erbij hoort.\n\nBekijk arqivo op https://nextcloud.com</string>
     <string name="store_full_dev_desc">Het zelfgehoste productiviteitsplatform dat je de controle geeft.\nDit is de officiële ontwikkelversie die gloednieuwe, ongeteste mogelijkheden heeft, die tot instabiliteit en gegevensverlies zouden kunnen leiden. De app is voor gebruikers die de nieuwe functies willen testen en eventuele bugs willen melden. Gebruik de app niet voor productiewerkzaamheden!\n\nZowel de ontwikkelversie als de reguliere versie zijn beschikbaar in F-Droid en ze kunnen naast elkaar gebruikt worden.</string>
     <string name="store_short_desc">Het zelfgehoste productiviteitsplatform dat je de controle geeft</string>
     <string name="store_short_dev_desc">Het zelfgehoste productiviteitsplatform dat je de controle geeft (preview van de ontwikkelversie)</string>

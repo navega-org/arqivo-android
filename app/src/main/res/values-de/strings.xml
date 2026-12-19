@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Es ist kein Browser verfügbar, um diesen Link zu öffnen.</string>
     <string name="authenticator_activity_please_complete_login_process">Bitte schließen Sie den Anmeldevorgang in Ihrem Browser ab</string>
     <string name="auto_upload_background_activity_action">Hintergrundaktivität zulassen</string>
-    <string name="auto_upload_battery_optimization_reason">Die Hintergrundaktivität von Nextcloud wird durch die Akkuoptimierung eingeschränkt.</string>
+    <string name="auto_upload_battery_optimization_reason">Die Hintergrundaktivität von arqivo wird durch die Akkuoptimierung eingeschränkt.</string>
     <string name="auto_upload_battery_saver_action">Akkuspareinstellungen öffnen</string>
     <string name="auto_upload_battery_saver_reason">Die Akkusparfunktion ist aktiv und kann Uploads unterbrechen.</string>
     <string name="auto_upload_delete_dialog_description">Dadurch werden der Ordner und die Konfiguration für das \"Automatische Hochladen\" entfernt. Alle noch nicht abgeschlossenen Uploads werden abgebrochen.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Lokale Kontakte</string>
     <string name="backup_settings">Sicherungseinstellungen</string>
     <string name="backup_title">Kontakte- und Kalender-Sicherung</string>
-    <string name="battery_optimization_banner_message">Die Akkunutzung von Nextcloud ist eingeschränkt, weshalb Android den automatischen Upload möglicherweise verzögert. Bei uneingeschränkter Akkunutzung bleibt der automatische Upload auch im Energiesparmodus aktiv.</string>
+    <string name="battery_optimization_banner_message">Die Akkunutzung von arqivo ist eingeschränkt, weshalb Android den automatischen Upload möglicherweise verzögert. Bei uneingeschränkter Akkunutzung bleibt der automatische Upload auch im Energiesparmodus aktiv.</string>
     <string name="battery_optimization_close">Schließen</string>
     <string name="battery_optimization_disable">Deaktivieren</string>
     <string name="battery_optimization_exempt_action">Uneingeschränkte Akkunutzung zulassen</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Fehler gefunden? Komisches Verhalten?</string>
     <string name="community_testing_headline">Helfen Sie durch Testen</string>
     <string name="community_testing_report_text">Fehlerbericht auf GitHub erstellen</string>
-    <string name="compose_activity_label">Nextcloud Assistant</string>
+    <string name="compose_activity_label">arqivo Assistant</string>
     <string name="configure_new_media_folder_detection_notifications">Einrichten</string>
     <string name="confirm_removal">Lokale Verschlüsselung entfernen</string>
     <string name="confirmation_remove_file_alert">Soll %1$s gelöscht werden?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Metadaten konnten nicht überprüft werden, die Signatur ist leer.</string>
     <string name="ecosystem_apps_display_assistant">Assistent</string>
     <string name="ecosystem_apps_display_more">Mehr</string>
-    <string name="ecosystem_apps_more">Weitere Nextcloud-Apps</string>
+    <string name="ecosystem_apps_more">Weitere arqivo-Apps</string>
     <string name="editor_web_view_cannot_open_file">Dateiauswahl konnte nicht geöffnet werden</string>
     <string name="email_pick_failed">E-Mail-Adresse konnte nicht ausgewählt werden.</string>
     <string name="empty_albums_message">Sie können alle Ihre Fotos in so vielen Alben organisieren, wie Sie möchten. Sie haben noch kein Album erstellt.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Aufräumen …</string>
     <string name="file_migration_dialog_title">Aktualisiere Speicherordner</string>
     <string name="file_migration_directory_already_exists">Daten-Verzeichnis existiert bereits. Bitte auswählen:</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloud-Verzeichnis existiert bereits</string>
+    <string name="file_migration_failed_dir_already_exists">arqivo-Verzeichnis existiert bereits</string>
     <string name="file_migration_failed_not_enough_space">Mehr Speicherplatz benötigt</string>
     <string name="file_migration_failed_not_readable">Quelldatei kann nicht gelesen werden</string>
     <string name="file_migration_failed_not_writable">Für das Ziel existieren keine Schreibrechte</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Schließen</string>
     <string name="please_select_a_server">Bitte einen Server auswählen …</string>
     <string name="power_save_check_dialog_message">Bei deaktiviertem Energiesparmodus werden Daten auch bei niedrigem Batterieladezustand hochgeladen.</string>
-    <string name="power_saving_banner_ignored_by_app_message">Der Energiesparmodus ist aktiviert, aber für Nextcloud ist eine uneingeschränkte Akkunutzung festgelegt, sodass der automatische Upload weiterhin funktioniert.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Der Energiesparmodus ist aktiviert, aber für arqivo ist eine uneingeschränkte Akkunutzung festgelegt, sodass der automatische Upload weiterhin funktioniert.</string>
     <string name="power_saving_banner_restricting_app_message">Der Energiesparmodus ist aktiviert; daher ist der automatische Upload pausiert, bis Sie ihn wieder ausschalten.</string>
     <string name="power_saving_settings_action">Energiespareinstellungen öffnen</string>
     <string name="pref_behaviour_entries_delete_file">gelöscht</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Verschlüsselungszertifikat erneuern</string>
     <string name="prefs_setup_e2e">Ende-zu-Ende-Verschlüsselung einrichten</string>
     <string name="prefs_show_ecosystem_apps">App-Umschalter anzeigen</string>
-    <string name="prefs_show_ecosystem_apps_summary">Nextcloud-App-Vorschläge in der Navigationsüberschrift</string>
+    <string name="prefs_show_ecosystem_apps_summary">arqivo-App-Vorschläge in der Navigationsüberschrift</string>
     <string name="prefs_show_hidden_files">Versteckte Dateien anzeigen</string>
     <string name="prefs_sourcecode">Zum Quellcode</string>
     <string name="prefs_sycned_folders_summary">Ordner für \"Automatisches Hochladen\" verwalten</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Videos anzeigen</string>
     <string name="sign_tos_failed">Bitte überprüfen Sie die Nutzungsbedingungen selbst!</string>
     <string name="signup_with_provider">Mit Provider anmelden</string>
-    <string name="single_sign_on_request_token" formatted="true">Zulassen, dass %1$s auf Ihr Nextcloud Konto %2$s zugreifen darf?</string>
+    <string name="single_sign_on_request_token" formatted="true">Zulassen, dass %1$s auf Ihr arqivo Konto %2$s zugreifen darf?</string>
     <string name="sort_by">Sortieren nach</string>
     <string name="sort_favorites_first">Favoriten zuerst sortieren</string>
     <string name="sort_folders_before_files">Ordner vor Dateien sortieren</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Nicht nachfragen</string>
     <string name="storage_permission_media_read_only">Medien schreibgeschützt</string>
     <string name="storage_pictures">Bilder</string>
-    <string name="store_full_desc">Die selbstgehostete Produktivitätsplattform, mit der Sie die Kontrolle behalten.\n\nFunktionen:\n* Einfache, moderne Benutzeroberfläche, die an das Design Ihres Servers angepasst ist\n* Laden Sie Dateien auf Ihren Nextcloud-Server hoch\n* Teilen Sie sie mit anderen\n* Halten Sie Ihre Lieblingsdateien und -ordner synchronisiert\n* Durchsuchen Sie alle Ordner auf Ihrem Server\n* Automatisches Hochladen von Fotos und Videos, die mit Ihrem Gerät aufgenommen wurden\n* Bleiben Sie mit Benachrichtigungen auf dem Laufenden\n* Unterstützung für mehrere Konten\n* Sicherer Zugriff auf Ihre Daten mit Fingerabdruck oder PIN\n* Integration mit DAVx⁵ (früher bekannt als DAVdroid) zur einfachen Einrichtung der Kalender- und Kontaktsynchronisierung\n\nBitte melden Sie alle Probleme unter https://github.com/nextcloud/android/issues und diskutieren Sie über diese App unter https://help.nextcloud.com/c/clients/android\n\nNeu bei Nextcloud? Nextcloud ist ein privater Dateisynchronisierungs-, Freigabe- und Kommunikationsserver. Es handelt sich um kostenlose Software, die Sie selbst oder gegen Gebühr bei einem Dienstleister hosten können. Auf diese Weise haben Sie die Kontrolle über Ihre Fotos, Ihre Kalender- und Kontaktdaten, Ihre Dokumente und alles andere.\n\nSehen Sie sich Nextcloud unter https://nextcloud.com an.</string>
+    <string name="store_full_desc">Die selbstgehostete Produktivitätsplattform, mit der Sie die Kontrolle behalten.\n\nFunktionen:\n* Einfache, moderne Benutzeroberfläche, die an das Design Ihres Servers angepasst ist\n* Laden Sie Dateien auf Ihren arqivo-Server hoch\n* Teilen Sie sie mit anderen\n* Halten Sie Ihre Lieblingsdateien und -ordner synchronisiert\n* Durchsuchen Sie alle Ordner auf Ihrem Server\n* Automatisches Hochladen von Fotos und Videos, die mit Ihrem Gerät aufgenommen wurden\n* Bleiben Sie mit Benachrichtigungen auf dem Laufenden\n* Unterstützung für mehrere Konten\n* Sicherer Zugriff auf Ihre Daten mit Fingerabdruck oder PIN\n* Integration mit DAVx⁵ (früher bekannt als DAVdroid) zur einfachen Einrichtung der Kalender- und Kontaktsynchronisierung\n\nBitte melden Sie alle Probleme unter https://github.com/nextcloud/android/issues und diskutieren Sie über diese App unter https://help.nextcloud.com/c/clients/android\n\nNeu bei arqivo? arqivo ist ein privater Dateisynchronisierungs-, Freigabe- und Kommunikationsserver. Es handelt sich um kostenlose Software, die Sie selbst oder gegen Gebühr bei einem Dienstleister hosten können. Auf diese Weise haben Sie die Kontrolle über Ihre Fotos, Ihre Kalender- und Kontaktdaten, Ihre Dokumente und alles andere.\n\nSehen Sie sich arqivo unter https://nextcloud.com an.</string>
     <string name="store_full_dev_desc">Die selbst gehostete Produktivitätsplattform gibt Ihnen die volle Kontrolle.\nDies ist die offizielle Entwicklungsversion und bietet neue, ungetestete Funkitionen. Dies kann zu Instabilitäten und Datenverlust führen. Die App ist für alle Benutzer, die Testen wollen und falls nötig Fehlerberichte erstellen. Nutzen Sie diese Version nicht für Ihre Produktivarbeit!\n\nSowohl die reguläre als auch die Entwicklerversion sind auf F-droid verfügbar und können parallel installiert werden.</string>
     <string name="store_short_desc">Die selbst gehostete Produktivitätsplattform gibt Ihnen die volle Kontrolle</string>
     <string name="store_short_dev_desc">Die selbst gehostete Produktivitätsplattform gibt Ihnen die volle Kontrolle (Vorab- Entwicklungsversion)</string>

@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Ingen webbläsare finns tillgänglig för att öppna denna länk.</string>
     <string name="authenticator_activity_please_complete_login_process">Slutför inloggningen i webbläsaren</string>
     <string name="auto_upload_background_activity_action">Tillåt bakgrundsaktivitet</string>
-    <string name="auto_upload_battery_optimization_reason">Nextclouds bakgrundsaktivitet begränsas av batterioptimering.</string>
+    <string name="auto_upload_battery_optimization_reason">arqivos bakgrundsaktivitet begränsas av batterioptimering.</string>
     <string name="auto_upload_battery_saver_action">Öppna inställningar för batterisparläge</string>
     <string name="auto_upload_battery_saver_reason">Batterisparläge är aktivt och kan pausa uppladdningar.</string>
     <string name="auto_upload_delete_dialog_description">Detta tar bort mappen och konfigurationen för automatisk uppladdning. Alla pågående uppladdningar avbryts.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Lokala kontakter</string>
     <string name="backup_settings">Inställningar för säkerhetskopiering</string>
     <string name="backup_title">Säkerhetskopiering av kontakter och kalender</string>
-    <string name="battery_optimization_banner_message">Nextclouds batterianvändning är begränsad, så Android kan fördröja automatisk uppladdning. Med obegränsad batterianvändning fortsätter den automatiska uppladdningen även i batterisparläge.</string>
+    <string name="battery_optimization_banner_message">arqivos batterianvändning är begränsad, så Android kan fördröja automatisk uppladdning. Med obegränsad batterianvändning fortsätter den automatiska uppladdningen även i batterisparläge.</string>
     <string name="battery_optimization_close">Stäng</string>
     <string name="battery_optimization_disable">Inaktivera</string>
     <string name="battery_optimization_exempt_action">Tillåt obegränsad batterianvändning</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Hittat en bugg? Något som är konstigt?</string>
     <string name="community_testing_headline">Hjälp till att testa</string>
     <string name="community_testing_report_text">Rapportera ditt problem på GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistant</string>
+    <string name="compose_activity_label">arqivo Assistant</string>
     <string name="configure_new_media_folder_detection_notifications">Konfigurera</string>
     <string name="confirm_removal">Ta bort lokal kryptering</string>
     <string name="confirmation_remove_file_alert">Vill du verkligen ta bort %1$s?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Metadata kunde inte verifieras eftersom signaturen är tom.</string>
     <string name="ecosystem_apps_display_assistant">Assistent</string>
     <string name="ecosystem_apps_display_more">Mer</string>
-    <string name="ecosystem_apps_more">Fler Nextcloud-appar</string>
+    <string name="ecosystem_apps_more">Fler arqivo-appar</string>
     <string name="editor_web_view_cannot_open_file">Kan inte öppna filväljaren</string>
     <string name="email_pick_failed">Det gick inte att välja e-postadress.</string>
     <string name="empty_albums_message">Du kan ordna alla dina foton i så många album du vill. Du har inte skapat något album ännu.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Rensar upp…</string>
     <string name="file_migration_dialog_title">Uppdaterar datalagringsmappen</string>
     <string name="file_migration_directory_already_exists">Datamappen finns redan. Välj något av följande:</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloud-mappen finns redan</string>
+    <string name="file_migration_failed_dir_already_exists">arqivo-mappen finns redan</string>
     <string name="file_migration_failed_not_enough_space">Mer utrymme krävs</string>
     <string name="file_migration_failed_not_readable">Det gick inte att läsa källfilen</string>
     <string name="file_migration_failed_not_writable">Det gick inte att skriva till målfilen</string>
@@ -805,12 +805,12 @@
     <string name="player_media_controls_close_action_title">Stäng</string>
     <string name="please_select_a_server">Välj en server…</string>
     <string name="power_save_check_dialog_message">Att inaktivera strömsparningskontrollen kan leda till att filer laddas upp trots låg batterinivå.</string>
-    <string name="power_saving_banner_ignored_by_app_message">Batterisparläge är aktivt, men Nextcloud har obegränsad batterianvändning, så automatisk uppladdning fortsätter att köras.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Batterisparläge är aktivt, men arqivo har obegränsad batterianvändning, så automatisk uppladdning fortsätter att köras.</string>
     <string name="power_saving_banner_restricting_app_message">Batterisparläge är aktivt, så automatisk uppladdning är pausad tills du stänger av det.</string>
     <string name="power_saving_settings_action">Öppna inställningar för batterisparläge</string>
     <string name="pref_behaviour_entries_delete_file">raderas</string>
     <string name="pref_behaviour_entries_keep_file">behålls i originalmappen</string>
-    <string name="pref_behaviour_entries_move">flyttas till Nextcloud-mappen</string>
+    <string name="pref_behaviour_entries_move">flyttas till arqivo-mappen</string>
     <string name="pref_instant_name_collision_policy_dialogTitle">Vad ska göras om filen redan finns?</string>
     <string name="pref_instant_name_collision_policy_entries_always_ask">Fråga mig varje gång</string>
     <string name="pref_instant_name_collision_policy_entries_cancel">Hoppa över uppladdning</string>
@@ -869,7 +869,7 @@
     <string name="prefs_renew_e2e_certificate">Förnya krypteringscertifikatet</string>
     <string name="prefs_setup_e2e">Ställ in ände-till-ände-kryptering</string>
     <string name="prefs_show_ecosystem_apps">Visa appväxlare</string>
-    <string name="prefs_show_ecosystem_apps_summary">Nextcloud-appförslag i navigeringsrubriken</string>
+    <string name="prefs_show_ecosystem_apps_summary">arqivo-appförslag i navigeringsrubriken</string>
     <string name="prefs_show_hidden_files">Visa dolda filer</string>
     <string name="prefs_sourcecode">Hämta källkod</string>
     <string name="prefs_sycned_folders_summary">Hantera mappar för automatisk uppladdning</string>
@@ -1035,7 +1035,7 @@
     <string name="show_video">Visa video</string>
     <string name="sign_tos_failed">Kontrollera användarvillkoren manuellt!</string>
     <string name="signup_with_provider">Registrera dig hos en leverantör</string>
-    <string name="single_sign_on_request_token" formatted="true">Tillåt %1$s att komma åt ditt Nextcloud-konto %2$s?</string>
+    <string name="single_sign_on_request_token" formatted="true">Tillåt %1$s att komma åt ditt arqivo-konto %2$s?</string>
     <string name="sort_by">Sortera efter</string>
     <string name="sort_favorites_first">Sortera favoriter först</string>
     <string name="sort_folders_before_files">Sortera mappar före filer</string>
@@ -1080,7 +1080,7 @@
     <string name="storage_permission_dont_ask">Fråga inte</string>
     <string name="storage_permission_media_read_only">Läsåtkomst till media</string>
     <string name="storage_pictures">Bilder</string>
-    <string name="store_full_desc">Den självhostade produktivitetsplattformen som ger dig full kontroll.\n\nFunktioner:\n* Enkelt, modernt gränssnitt som följer temat på din server\n* Ladda upp filer till din Nextcloud-server\n* Dela dem med andra\n* Håll dina favoritfiler och mappar synkroniserade\n* Sök i alla mappar på servern\n* Ladda automatiskt upp foton och videor som tagits med enheten\n* Håll dig uppdaterad med aviseringar\n* Stöd för flera konton\n* Säker åtkomst till dina data med fingeravtryck eller PIN-kod\n* Integration med DAVx⁵ (tidigare DAVdroid) för enkel konfigurering av synkronisering av kalender och kontakter\n\nRapportera problem på https://github.com/nextcloud/android/issues och diskutera appen på https://help.nextcloud.com/c/clients/android\n\nNy på Nextcloud? Nextcloud är en privat server för synkronisering och delning av filer samt kommunikation. Det är fri programvara som du kan vara värd för själv eller betala ett företag för att driva. På så sätt behåller du kontrollen över dina foton, kalenderposter, kontakter, dokument och övriga data.\n\nLäs mer om Nextcloud på https://nextcloud.com</string>
+    <string name="store_full_desc">Den självhostade produktivitetsplattformen som ger dig full kontroll.\n\nFunktioner:\n* Enkelt, modernt gränssnitt som följer temat på din server\n* Ladda upp filer till din arqivo-server\n* Dela dem med andra\n* Håll dina favoritfiler och mappar synkroniserade\n* Sök i alla mappar på servern\n* Ladda automatiskt upp foton och videor som tagits med enheten\n* Håll dig uppdaterad med aviseringar\n* Stöd för flera konton\n* Säker åtkomst till dina data med fingeravtryck eller PIN-kod\n* Integration med DAVx⁵ (tidigare DAVdroid) för enkel konfigurering av synkronisering av kalender och kontakter\n\nRapportera problem på https://github.com/nextcloud/android/issues och diskutera appen på https://help.nextcloud.com/c/clients/android\n\nNy på arqivo? arqivo är en privat server för synkronisering och delning av filer samt kommunikation. Det är fri programvara som du kan vara värd för själv eller betala ett företag för att driva. På så sätt behåller du kontrollen över dina foton, kalenderposter, kontakter, dokument och övriga data.\n\nLäs mer om arqivo på https://nextcloud.com</string>
     <string name="store_full_dev_desc">Den självhostade produktivitetsplattformen som ger dig kontroll.\nDetta är den officiella utvecklingsversionen. Den innehåller dagliga versioner av ny och oprövad funktionalitet som kan orsaka instabilitet och dataförlust. Appen är avsedd för användare som vill testa och rapportera fel. Använd den inte i produktionsmiljö!\n\nBåde den officiella utvecklingsversionen och den vanliga versionen finns på F-Droid och kan installeras samtidigt.</string>
     <string name="store_short_desc">Den självhostade produktivitetsplattformen som ger dig kontroll</string>
     <string name="store_short_dev_desc">Den självhostade produktivitetsplattformen som ger dig kontroll (förhandsversion för utvecklare)</string>

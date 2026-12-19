@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Nem érhető el böngésző a hivatkozás megnyitásához.</string>
     <string name="authenticator_activity_please_complete_login_process">Fejezze be a bejelentkezési folyamatot a böngészőben</string>
     <string name="auto_upload_background_activity_action">Háttérfolyamatok futásának engedélyezése</string>
-    <string name="auto_upload_battery_optimization_reason">A Nextcloud háttértevékenységét az akkumulátoroptimalizálás korlátozza.</string>
+    <string name="auto_upload_battery_optimization_reason">A arqivo háttértevékenységét az akkumulátoroptimalizálás korlátozza.</string>
     <string name="auto_upload_battery_saver_action">Akkumulátorkímélési beállítások megnyitása</string>
     <string name="auto_upload_battery_saver_reason">Az akkumulátorkímélő mód aktív, és szüneteltetheti a feltöltéseket.</string>
     <string name="auto_upload_delete_dialog_description">Ez eltávolítja a mappát és az automatikus feltöltési beállításokat. A befejezetlen feltöltések meg lesznek szakítva.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Helyi névjegyek</string>
     <string name="backup_settings">Biztonsági mentés beállításai</string>
     <string name="backup_title">Névjegyek és naptár biztonsági mentése</string>
-    <string name="battery_optimization_banner_message">A Nextcloud akkumulátorhasználata korlátozott, így az Android késleltetheti az automatikus feltöltést. Korlátlan akkumulátorhasználat esetén az automatikus felöltés akkumulátorkímélő mód esetén is fut.</string>
+    <string name="battery_optimization_banner_message">A arqivo akkumulátorhasználata korlátozott, így az Android késleltetheti az automatikus feltöltést. Korlátlan akkumulátorhasználat esetén az automatikus felöltés akkumulátorkímélő mód esetén is fut.</string>
     <string name="battery_optimization_close">Bezárás</string>
     <string name="battery_optimization_disable">Letiltás</string>
     <string name="battery_optimization_exempt_action">Korlátlan akkumulátorhasználat engedélyezése</string>
@@ -242,7 +242,7 @@
     <string name="community_testing_bug_text">Hibát talált? Vagy furcsaságot?</string>
     <string name="community_testing_headline">Segítsen a teszteléssel</string>
     <string name="community_testing_report_text">Jelentse az esetet a GitHubon</string>
-    <string name="compose_activity_label">Nextcloud Asszisztens</string>
+    <string name="compose_activity_label">arqivo Asszisztens</string>
     <string name="configure_new_media_folder_detection_notifications">Beállítás</string>
     <string name="confirm_removal">Helyi titkosítás eltávolítása</string>
     <string name="confirmation_remove_file_alert">Biztos, hogy törli ezt: %1$s?</string>
@@ -389,7 +389,7 @@
     <string name="e2e_signature_is_empty">Nem sikerült ellenőrizni a metaadatokat, az aláírás üres.</string>
     <string name="ecosystem_apps_display_assistant">Asszisztens</string>
     <string name="ecosystem_apps_display_more">Továbbiak</string>
-    <string name="ecosystem_apps_more">További nextcloudos alkalmazások</string>
+    <string name="ecosystem_apps_more">További arqivoos alkalmazások</string>
     <string name="editor_web_view_cannot_open_file">Nem lehet megnyitni a fájlválasztót</string>
     <string name="email_pick_failed">Az e-mail-cím kiválasztása sikertelen.</string>
     <string name="empty_albums_message">Annyi albumba szervezheti a fényképeit, amennyibe csak szeretné. Még nem hozott létre albumot.</string>
@@ -527,7 +527,7 @@
     <string name="file_migration_cleaning">Tisztítás…</string>
     <string name="file_migration_dialog_title">Adattároló mappa frissítése</string>
     <string name="file_migration_directory_already_exists">Már létezik az adatmappa. Válasszon egyet a következőkből:</string>
-    <string name="file_migration_failed_dir_already_exists">A Nextcloud mappa már létezik</string>
+    <string name="file_migration_failed_dir_already_exists">A arqivo mappa már létezik</string>
     <string name="file_migration_failed_not_enough_space">Több helyre van szükség</string>
     <string name="file_migration_failed_not_readable">A forrásfájl nem olvasható</string>
     <string name="file_migration_failed_not_writable">A célfájl nem írható</string>
@@ -791,7 +791,7 @@
     <string name="player_media_controls_close_action_title">Bezárás</string>
     <string name="please_select_a_server">Válasszon egy kiszolgálót…</string>
     <string name="power_save_check_dialog_message">Az energiagazdálkodási ellenőrzés letiltása fájlfeltöltést eredményezhet akkor is, ha az akkumulátor töltöttsége alacsony.</string>
-    <string name="power_saving_banner_ignored_by_app_message">Az akkumulátorkímélő mód be van kapcsolva, de a Nextcloud korlátlan akkumulátorhasználattal rendelkezik, így az automatikus feltöltés továbbra is fut.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Az akkumulátorkímélő mód be van kapcsolva, de a arqivo korlátlan akkumulátorhasználattal rendelkezik, így az automatikus feltöltés továbbra is fut.</string>
     <string name="power_saving_banner_restricting_app_message">Az akkumulátorkímélő mód be van kapcsolva, így az automatikus feltöltés egészen addig szünetel, amíg ki nem kapcsolja.</string>
     <string name="power_saving_settings_action">Energiagazdálkodási beállítások megnyitása</string>
     <string name="pref_behaviour_entries_delete_file">törölt</string>
@@ -854,7 +854,7 @@
     <string name="prefs_renew_e2e_certificate">Titkosítási tanúsítvány megújítása</string>
     <string name="prefs_setup_e2e">Végpontok közti titkosítás beállítása</string>
     <string name="prefs_show_ecosystem_apps">Alkalmazásváltó megjelenítése</string>
-    <string name="prefs_show_ecosystem_apps_summary">Nextcloud alkalmazásjavaslatok a navigációs fejlécben</string>
+    <string name="prefs_show_ecosystem_apps_summary">arqivo alkalmazásjavaslatok a navigációs fejlécben</string>
     <string name="prefs_show_hidden_files">Rejtett fájlok megjelenítése</string>
     <string name="prefs_sourcecode">Forráskód beszerzése</string>
     <string name="prefs_sycned_folders_summary">Mappák kezelése az automatikus feltöltéshez</string>
@@ -1020,7 +1020,7 @@
     <string name="show_video">Videók megjelenítése</string>
     <string name="sign_tos_failed">Kézileg nézze meg a szolgáltatási feltételeket!</string>
     <string name="signup_with_provider">Regisztráció egy szolgáltatóval</string>
-    <string name="single_sign_on_request_token" formatted="true">Engedélyezi, hogy a(z) %1$s hozzáférjen a(z) %2$s Nextcloud-fiókjához?</string>
+    <string name="single_sign_on_request_token" formatted="true">Engedélyezi, hogy a(z) %1$s hozzáférjen a(z) %2$s arqivo-fiókjához?</string>
     <string name="sort_by">Rendezés elve</string>
     <string name="sort_favorites_first">Kedvencek előre rendezése</string>
     <string name="sort_folders_before_files">Mappák fájlok elé rendezése</string>
@@ -1069,7 +1069,7 @@
 
 Szolgáltatások:
 * Egyszerű, modern felület, mely igazodik a kiszolgáló témájához.
-* Fájlok feltöltése a Nextcloud kiszolgálójára
+* Fájlok feltöltése a arqivo kiszolgálójára
 * Fájlmegosztás másokkal
 * Kedvenc fájljai és mappái szinkronizálása
 * Keresés a kiszolgáló mappái között
@@ -1081,9 +1081,9 @@ Szolgáltatások:
 
 Jelentsen minden hibát a https://github.com/nextcloud/android/issues címen, és beszélgessen az alkalmazásról itt: https://help.nextcloud.com/c/clients/android
 
-Új Önnek a Nextcloud? A Nextcloud egy privát fájlszinkronizáló, -megosztó és kommunikációs kiszolgáló. Teljesen szabad szoftver, melyet saját maga is futtathat, vagy fizethet más cégeknek, hogy megtegyék Ön helyett. Segítségével teljesen ura lehet a saját képeinek, naptárainak, névjegyeinek, fájljainak és minden egyebedének.
+Új Önnek a arqivo? A arqivo egy privát fájlszinkronizáló, -megosztó és kommunikációs kiszolgáló. Teljesen szabad szoftver, melyet saját maga is futtathat, vagy fizethet más cégeknek, hogy megtegyék Ön helyett. Segítségével teljesen ura lehet a saját képeinek, naptárainak, névjegyeinek, fájljainak és minden egyebedének.
 
-A Nextcloud itt érhető el: https://nextcloud.com</string>
+A arqivo itt érhető el: https://nextcloud.com</string>
     <string name="store_full_dev_desc">A saját üzemeltetésű irodai platform, amely az Ön kezébe adja az irányítást.\nEz a hivatalos fejlesztői változat, amely napi mintát ad a nem tesztelt, új funkciókról, melyek instabilitást és adatvesztést okozhatnak. Az alkalmazások azoknak a felhasználóknak készült, akik hajlandóak tesztelni, és hibákat bejelenteni, ha azok előfordulnak. Ne használja éles munkához!\n\nMind a hivatalos fejlesztői, mind a szokásos verzió elérhető az F-droidon, és egyszerre is telepíthetőek.</string>
     <string name="store_short_desc">A saját üzemeltetésű irodai platform, amely az Ön kezébe adja az irányítást</string>
     <string name="store_short_dev_desc">A saját üzemeltetésű irodai platform, amely az Ön kezébe adja az irányítást (fejlesztői előzetes verzió)</string>

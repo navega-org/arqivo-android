@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Selle lingi avamiseks ei leidu ühtegi brauserit.</string>
     <string name="authenticator_activity_please_complete_login_process">Palun lõpeta sisselogimisprotsess oma veebibrauseris</string>
     <string name="auto_upload_background_activity_action">Luba rakenduse töö taustal</string>
-    <string name="auto_upload_battery_optimization_reason">Nextcloudi tegevus taustateenusena on piiratud akukasutuse optimeerimise poolt</string>
+    <string name="auto_upload_battery_optimization_reason">arqivoi tegevus taustateenusena on piiratud akukasutuse optimeerimise poolt</string>
     <string name="auto_upload_battery_saver_action">Ava akukasutuse seadistused</string>
     <string name="auto_upload_battery_saver_reason">Akukasutuse optimeerimine on aktiivne ja see võib üleslaadimisi peatada.</string>
     <string name="auto_upload_delete_dialog_description">Järgnevaga eemaldad kausta ja automaatse üleslaadimise seadistused. Kõik lõpetamata üleslaadimised katkestatakse.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Kohalikud kontaktid</string>
     <string name="backup_settings">Varunduse seadistused</string>
     <string name="backup_title">Kontaktide ja kalendri varundus</string>
-    <string name="battery_optimization_banner_message">Nextcloudi rakenduse akukasutus on piiratud ja seega võib Android automaatset üleslaadimist viivitada. Kui piiramatu akukasutus on lubatud, siis automaatne üleslaadimine toimib ka energiasäästurežiimis.</string>
+    <string name="battery_optimization_banner_message">arqivoi rakenduse akukasutus on piiratud ja seega võib Android automaatset üleslaadimist viivitada. Kui piiramatu akukasutus on lubatud, siis automaatne üleslaadimine toimib ka energiasäästurežiimis.</string>
     <string name="battery_optimization_close">Sulge</string>
     <string name="battery_optimization_disable">Lülita välja</string>
     <string name="battery_optimization_exempt_action">Luba piiramatu akukasutus</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Leidsid vea? Midagi veidrat?</string>
     <string name="community_testing_headline">Aita testimisega</string>
     <string name="community_testing_report_text">Teavita probleemist GitHubis</string>
-    <string name="compose_activity_label">Nextcloudi Abiline</string>
+    <string name="compose_activity_label">arqivoi Abiline</string>
     <string name="configure_new_media_folder_detection_notifications">Seadista</string>
     <string name="confirm_removal">Eemalda kohalik krüptimine</string>
     <string name="confirmation_remove_file_alert">Oled sa kindel, et soovid %1$s kustutada?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Kuna allkiri on tühi, siis metainfo verifitseerimine ei õnnestunud</string>
     <string name="ecosystem_apps_display_assistant">Abiline</string>
     <string name="ecosystem_apps_display_more">Veel</string>
-    <string name="ecosystem_apps_more">Veel Nextcloudi rakendusi</string>
+    <string name="ecosystem_apps_more">Veel arqivoi rakendusi</string>
     <string name="editor_web_view_cannot_open_file">Failivalija avamine ei õnnestu</string>
     <string name="email_pick_failed">Ei õnnestu valida e-posti aadressi</string>
     <string name="empty_albums_message">Sa võid oma fotosid hallata nii mitme albumina, kui parasjagu tahad. Hetkel sa pole veel ühtegi albumit koostanud.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Puhastan...</string>
     <string name="file_migration_dialog_title">Uuendan andmeruumi kausta</string>
     <string name="file_migration_directory_already_exists">Andmekaust on juba olemas. Vali üks alljärgnevast:</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloudi kaust on juba olemas</string>
+    <string name="file_migration_failed_dir_already_exists">arqivoi kaust on juba olemas</string>
     <string name="file_migration_failed_not_enough_space">On vaja rohkem ruumi</string>
     <string name="file_migration_failed_not_readable">Lähtefaili lugemine ei õnnestunud</string>
     <string name="file_migration_failed_not_writable">Sihtfaili kirjutamine ei õnnestu.</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Sulge</string>
     <string name="please_select_a_server">Palun vali server…</string>
     <string name="power_save_check_dialog_message">Energiasäästurežiimi keelamise tulemusel võib madala akutäitumuse tingimustes toimida failide sünkroniseerimine paremini! </string>
-    <string name="power_saving_banner_ignored_by_app_message">Energiasäästurežiim on lülitatud sisse, aga Nextcloudi rakenduse jaoks on lubatud piiranguteta akukasutus ja seega automaatne üleslaadimine on jätkuvalt töös.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Energiasäästurežiim on lülitatud sisse, aga arqivoi rakenduse jaoks on lubatud piiranguteta akukasutus ja seega automaatne üleslaadimine on jätkuvalt töös.</string>
     <string name="power_saving_banner_restricting_app_message">Energiasäästurežiim on lülitatud sisse ja seega automaatne üleslaadimine on lülitatud välja seniks, kuni sa energiasäästurežiimi välja lülitad.</string>
     <string name="power_saving_settings_action">Ava toitehalduse seadistused</string>
     <string name="pref_behaviour_entries_delete_file">kustutatud</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Uuenda krüptimise sertifikaati</string>
     <string name="prefs_setup_e2e">Võta läbiv krüptimine kasutusele</string>
     <string name="prefs_show_ecosystem_apps">Näita rakenduste vahetajat</string>
-    <string name="prefs_show_ecosystem_apps_summary">Nextcloudi rakenduste soovitused päises</string>
+    <string name="prefs_show_ecosystem_apps_summary">arqivoi rakenduste soovitused päises</string>
     <string name="prefs_show_hidden_files">Näita peidetud faile</string>
     <string name="prefs_sourcecode">Vaata lähtekoodi</string>
     <string name="prefs_sycned_folders_summary">Halda automaatse üleslaadimise kaustu</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Näita videoid</string>
     <string name="sign_tos_failed">Palun tutvu kasutustingimustega!</string>
     <string name="signup_with_provider">Või liitu teenusepakkujaga</string>
-    <string name="single_sign_on_request_token" formatted="true">Kas lubad „%1$s“ teenusel ligipääsu sinu Nextcloudi kasutajakontole „%2$s“?</string>
+    <string name="single_sign_on_request_token" formatted="true">Kas lubad „%1$s“ teenusel ligipääsu sinu arqivoi kasutajakontole „%2$s“?</string>
     <string name="sort_by">Järjesta</string>
     <string name="sort_favorites_first">Järjesta lemmikud esimesena</string>
     <string name="sort_folders_before_files">Järjesta kaustad enne faile</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Ära küsi</string>
     <string name="storage_permission_media_read_only">Meedium on vaid lugemisõigustes</string>
     <string name="storage_pictures">Pildid</string>
-    <string name="store_full_desc">Tarbetarkvara sinu serveris ja sinu kontrolli all.\n\nOmadused:\n* Lihtne ja moodne kasutajaliides, mille välimus ühtib serveris seadistatud kujundusega\n* Laadi oma failid üles enda Nextcloudi serverisse\n* Jaga oma faile teistega\n* Hoia oma lemmikfailid ja -kaustad sünkroonis\n* Otsi kõigist kaustadest oma serveris\n* Oma seadmega tehtud piltide ja videode automaatne üleslaadimine\n* Hoia end kursis uuenduste abil\n* Mitme konto kasutamise võimalus\n* Muuda oma andmetele ligipääs turvalisemaks kasutades sõrmejälge või PIN-koodi\n* Lõiming DAVx⁵ rakendusega (vana nimega DAVdroid), mis võimaldab lihtsalt kalender ja kontaktid sünkroonis hoida\n\nTeavita kõigist probleemidest aadressil https://github.com/nextcloud/android/issues ja osale rakenduse kohta käivas arutelus aadressil https://help.nextcloud.com/c/clients/android\n\nKas Nextcloud on sinu jaoks midagi uut? Nextcloud on privaatne failide sünkroniseerimise ja jagamise ning suhtlusserver. Lahendus on vaba tarkvara ja põhineb avatud lähtekoodil ning sa saad selle oma serverisse püsti panna või lasta seda kellelgi teisel teha või osta lahendus valmisteenusena. Nii omad kontrolli oma piltide, kalendri, kontaktandmete, dokumentide ja kõige muu üle.\n\nUuri Nextcloudi kohta aadressil https://nextcloud.com</string>
+    <string name="store_full_desc">Tarbetarkvara sinu serveris ja sinu kontrolli all.\n\nOmadused:\n* Lihtne ja moodne kasutajaliides, mille välimus ühtib serveris seadistatud kujundusega\n* Laadi oma failid üles enda arqivoi serverisse\n* Jaga oma faile teistega\n* Hoia oma lemmikfailid ja -kaustad sünkroonis\n* Otsi kõigist kaustadest oma serveris\n* Oma seadmega tehtud piltide ja videode automaatne üleslaadimine\n* Hoia end kursis uuenduste abil\n* Mitme konto kasutamise võimalus\n* Muuda oma andmetele ligipääs turvalisemaks kasutades sõrmejälge või PIN-koodi\n* Lõiming DAVx⁵ rakendusega (vana nimega DAVdroid), mis võimaldab lihtsalt kalender ja kontaktid sünkroonis hoida\n\nTeavita kõigist probleemidest aadressil https://github.com/nextcloud/android/issues ja osale rakenduse kohta käivas arutelus aadressil https://help.nextcloud.com/c/clients/android\n\nKas arqivo on sinu jaoks midagi uut? arqivo on privaatne failide sünkroniseerimise ja jagamise ning suhtlusserver. Lahendus on vaba tarkvara ja põhineb avatud lähtekoodil ning sa saad selle oma serverisse püsti panna või lasta seda kellelgi teisel teha või osta lahendus valmisteenusena. Nii omad kontrolli oma piltide, kalendri, kontaktandmete, dokumentide ja kõige muu üle.\n\nUuri arqivoi kohta aadressil https://nextcloud.com</string>
     <string name="store_full_dev_desc">Tarbetarkvara sinu serveris ja sinu kontrolli all.\nSee on ametlik arendusversioon, milles leidub uut ja testimata funktsionaalsust ning mis võib põhjustada töö katkemist ja andmekadu. Rakenduse see variant sobib kasutajatele, kes on huvitatud testimisest ja soovivad leitud vigadest arendajatele teada anda. Palun ära kasuta seda oma igapäevasteks tegemisteks!\n\nNii tavaversioon kui arendusversioon leiduvad F-Droidis ja sa saad neid paigaldada samaaegselt.</string>
     <string name="store_short_desc">Tarbetarkvara platvorm sinu omas serveris ja sinu kontrolli all</string>
     <string name="store_short_dev_desc">Tarbetarkvara platvorm sinu omas serveris ja sinu kontrolli all (arendusversioon)</string>

@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Pre tento odkaz nie je k dispozícii žiadny prehliadač.</string>
     <string name="authenticator_activity_please_complete_login_process">Prosím, dokončite proces prihlasovania vo vašom prehliadači</string>
     <string name="auto_upload_background_activity_action">Povoliť aktivitu na pozadí</string>
-    <string name="auto_upload_battery_optimization_reason">Aktivita Nextcloudu na pozadí je obmedzená optimalizáciou batérie.</string>
+    <string name="auto_upload_battery_optimization_reason">Aktivita arqivou na pozadí je obmedzená optimalizáciou batérie.</string>
     <string name="auto_upload_battery_saver_action">Otvoriť nastavenia šetrenia batérie</string>
     <string name="auto_upload_battery_saver_reason">Šetrenie batérie je aktívne a môže pozastaviť nahrávanie.</string>
     <string name="auto_upload_delete_dialog_description">Týmto sa odstráni priečinok a konfigurácia automatického nahrávania. Všetky nedokončené nahrávania budú zrušené.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Lokálne kontakty</string>
     <string name="backup_settings">Nastavenie zálohovania</string>
     <string name="backup_title">Zálohovanie kontaktov a kalendára</string>
-    <string name="battery_optimization_banner_message">Využívanie batérie aplikáciou Nextcloud je obmedzené, preto môže Android oneskoriť automatické nahrávanie. Pri neobmedzenom využívaní batérie automatické nahrávanie pokračuje aj v režime úspory energie.</string>
+    <string name="battery_optimization_banner_message">Využívanie batérie aplikáciou arqivo je obmedzené, preto môže Android oneskoriť automatické nahrávanie. Pri neobmedzenom využívaní batérie automatické nahrávanie pokračuje aj v režime úspory energie.</string>
     <string name="battery_optimization_close">Zatvoriť</string>
     <string name="battery_optimization_disable">Zakázať</string>
     <string name="battery_optimization_exempt_action">Povoliť neobmedzené využívanie batérie</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Iné drobnosti?</string>
     <string name="community_testing_headline">Pomôžte s testovaním</string>
     <string name="community_testing_report_text">Nahlásiť chybu na Githube</string>
-    <string name="compose_activity_label">Nextcloud Asistent</string>
+    <string name="compose_activity_label">arqivo Asistent</string>
     <string name="configure_new_media_folder_detection_notifications">Nastaviť</string>
     <string name="confirm_removal">Odstrániť lokálne šifrovanie</string>
     <string name="confirmation_remove_file_alert">Naozaj chcete odstrániť %1$s?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Nebolo možné overiť metadata, podpis je prázdny.</string>
     <string name="ecosystem_apps_display_assistant">Asistent</string>
     <string name="ecosystem_apps_display_more">Viac</string>
-    <string name="ecosystem_apps_more">Ďalšie Nextcloud aplikácie</string>
+    <string name="ecosystem_apps_more">Ďalšie arqivo aplikácie</string>
     <string name="editor_web_view_cannot_open_file">Nie je možné otvoriť výber súboru</string>
     <string name="email_pick_failed">Nepodarilo sa vybrať e-mailovú adresu.</string>
     <string name="empty_albums_message">Svoje fotografie môžete usporiadať do ľubovoľného počtu albumov. Zatiaľ ste nevytvorili žiadny album.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Čistenie…</string>
     <string name="file_migration_dialog_title">Aktualizujem priečinok dátového úložiska</string>
     <string name="file_migration_directory_already_exists">Dátový priečinok uz existuje. Vyberte jednu z možností:</string>
-    <string name="file_migration_failed_dir_already_exists">Nextcloud priečinok už existuje</string>
+    <string name="file_migration_failed_dir_already_exists">arqivo priečinok už existuje</string>
     <string name="file_migration_failed_not_enough_space">Nedostatok priestoru</string>
     <string name="file_migration_failed_not_readable">Nepodarilo sa prečítať zdrojový súbor</string>
     <string name="file_migration_failed_not_writable">Nepodarilo sa zapísať do cieľového súboru</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Zavrieť</string>
     <string name="please_select_a_server">Prosím vyberte server ...</string>
     <string name="power_save_check_dialog_message">Vypnutie kontroly úspory energie môže spôsobiť nahrávanie súborov v čase keď je batérie takmer vybitá!</string>
-    <string name="power_saving_banner_ignored_by_app_message">Režim úspory energie je zapnutý, ale Nextcloud má neobmedzené využívanie batérie, takže automatické nahrávanie pokračuje.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Režim úspory energie je zapnutý, ale arqivo má neobmedzené využívanie batérie, takže automatické nahrávanie pokračuje.</string>
     <string name="power_saving_banner_restricting_app_message">Režim úspory energie je zapnutý, preto je automatické nahrávanie pozastavené, kým tento režim nevypnete.</string>
     <string name="power_saving_settings_action">Otvoriť nastavenia úspory energie</string>
     <string name="pref_behaviour_entries_delete_file">vymazané</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Obnoviť šifrovací certifikát</string>
     <string name="prefs_setup_e2e">Nastaviť šifrovanie end-to-end</string>
     <string name="prefs_show_ecosystem_apps">Zobraziť prepínač aplikácií</string>
-    <string name="prefs_show_ecosystem_apps_summary">Návrhy Nextcloud aplikácií v navigačnom záhlaví</string>
+    <string name="prefs_show_ecosystem_apps_summary">Návrhy arqivo aplikácií v navigačnom záhlaví</string>
     <string name="prefs_show_hidden_files">Zobraziť skryté súbory</string>
     <string name="prefs_sourcecode">Získajte zdrojový kód</string>
     <string name="prefs_sycned_folders_summary">Spravovať adresáre pre automatické nahrávanie</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Zobraziť videá</string>
     <string name="sign_tos_failed">Prosím manuálne skontrolujte podmienky poskytovania služby!</string>
     <string name="signup_with_provider">Zaregistrovať sa u poskytovateľa</string>
-    <string name="single_sign_on_request_token" formatted="true">Umožniť %1$s pristupovať k Vášmu Nextcloud účtu %2$s?</string>
+    <string name="single_sign_on_request_token" formatted="true">Umožniť %1$s pristupovať k Vášmu arqivo účtu %2$s?</string>
     <string name="sort_by">Zoradiť podľa</string>
     <string name="sort_favorites_first">Zoradiť od najobľúbenejších</string>
     <string name="sort_folders_before_files">Zoradiť adresáre pred súbormi</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Nepýtať sa</string>
     <string name="storage_permission_media_read_only">Médiá iba na čítanie</string>
     <string name="storage_pictures">Obrázky</string>
-    <string name="store_full_desc">Samo-hostovaná platforma pre produktivitu, ktorá vás ponecháva v kontrole.\n\nFunkcie:\n* Jednoduché, moderné rozhranie prispôsobené téme vášho servera\n* Nahrávanie súborov na váš Nextcloud server\n* Zdieľanie súborov s ostatnými\n* Synchronizácia obľúbených súborov a priečinkov\n* Vyhľadávanie vo všetkých priečinkoch na vašom serveri\n* Automatické nahrávanie fotografií a videí vytvorených vaším zariadením\n* Aktuálny prehľad vďaka upozorneniam\n* Podpora viacerých účtov\n* Zabezpečený prístup k vašim údajom pomocou odtlačku prsta alebo PIN kódu\n* Integrácia s DAVx⁵ (predtým známe ako DAVdroid) pre jednoduché nastavenie synchronizácie kalendára a kontaktov\n\nNahláste prosím všetky problémy na https://github.com/nextcloud/android/issues a diskutujte o tejto aplikácii na https://help.nextcloud.com/c/clients/android\n\nSte v Nextcloude noví? Nextcloud je súkromný server na synchronizáciu a zdieľanie súborov a komunikáciu. Je to slobodný softvér (libre software), ktorý môžete hostovať sami alebo zaplatiť spoločnosti, aby to urobila za vás. Takto máte pod kontrolou svoje fotografie, kalendár, kontaktné údaje, dokumenty a všetko ostatné.\n\nPozrite si Nextcloud na https://nextcloud.com</string>
+    <string name="store_full_desc">Samo-hostovaná platforma pre produktivitu, ktorá vás ponecháva v kontrole.\n\nFunkcie:\n* Jednoduché, moderné rozhranie prispôsobené téme vášho servera\n* Nahrávanie súborov na váš arqivo server\n* Zdieľanie súborov s ostatnými\n* Synchronizácia obľúbených súborov a priečinkov\n* Vyhľadávanie vo všetkých priečinkoch na vašom serveri\n* Automatické nahrávanie fotografií a videí vytvorených vaším zariadením\n* Aktuálny prehľad vďaka upozorneniam\n* Podpora viacerých účtov\n* Zabezpečený prístup k vašim údajom pomocou odtlačku prsta alebo PIN kódu\n* Integrácia s DAVx⁵ (predtým známe ako DAVdroid) pre jednoduché nastavenie synchronizácie kalendára a kontaktov\n\nNahláste prosím všetky problémy na https://github.com/nextcloud/android/issues a diskutujte o tejto aplikácii na https://help.nextcloud.com/c/clients/android\n\nSte v arqivoe noví? arqivo je súkromný server na synchronizáciu a zdieľanie súborov a komunikáciu. Je to slobodný softvér (libre software), ktorý môžete hostovať sami alebo zaplatiť spoločnosti, aby to urobila za vás. Takto máte pod kontrolou svoje fotografie, kalendár, kontaktné údaje, dokumenty a všetko ostatné.\n\nPozrite si arqivo na https://nextcloud.com</string>
     <string name="store_full_dev_desc">Platforma, ktorú môžete bežať na vlastnom serveri, ktorú môžete mať kompletne pod kontrolou.\nToto je oficiálna vývojová verzia, obsahujúca dennú vzorku všetkých nových a nevyskúšaných funkcií, ktoré môžu spôsobovať nestabilitu a viesť ku strate dát. Aplikácia v tomto štádiu vývoja je určená tým používateľom, ktorí sú ochotní skúšať a hlásiť chyby, ktoré sa vyskytnú. Nepoužívajte ju pre svoju produkčnú prácu.\n\nObe oficiálne verzie, tak vývojová ako aj produkčná sú k dispozícii na F-droid a je možné ich mať nainštalované súbežne.</string>
     <string name="store_short_desc">Platforma, ktorú môžete bežať na vlastnom serveri, ktorú môžete mať kompletne pod kontrolou.</string>
     <string name="store_short_dev_desc">Platforma, ktorú môžete bežať na vlastnom serveri, ktorú môžete mať kompletne pod kontrolou (vývojová verzia)</string>

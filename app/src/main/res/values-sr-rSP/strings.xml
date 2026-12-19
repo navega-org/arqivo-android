@@ -124,7 +124,7 @@
     <string name="community_testing_bug_text">Našli ste grešku? Nešto čudno?</string>
     <string name="community_testing_headline">Pomozi testirajući</string>
     <string name="community_testing_report_text">Prijavite problem na GitHub-u</string>
-    <string name="compose_activity_label">Nextcloud asistent</string>
+    <string name="compose_activity_label">arqivo asistent</string>
     <string name="configure_new_media_folder_detection_notifications">Podesi</string>
     <string name="confirmation_remove_file_alert">Da li stvarno želite da obrišete %1$s?</string>
     <string name="confirmation_remove_files_alert">Da li stvarno želite da obrišete označene stavke?</string>

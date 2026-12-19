@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Nu există niciun browser disponibil pentru deschiderea acestui link.</string>
     <string name="authenticator_activity_please_complete_login_process">Finalizează autentificarea în browser</string>
     <string name="auto_upload_background_activity_action">Permite activitatea în fundal</string>
-    <string name="auto_upload_battery_optimization_reason">Activitatea în fundal a Nextcloud este limitată de optimizarea bateriei.</string>
+    <string name="auto_upload_battery_optimization_reason">Activitatea în fundal a arqivo este limitată de optimizarea bateriei.</string>
     <string name="auto_upload_battery_saver_action">Deschide setările economisirii bateriei</string>
     <string name="auto_upload_battery_saver_reason">Economisirea bateriei este activă și poate întrerupe încărcările.</string>
     <string name="auto_upload_delete_dialog_description">Vor fi eliminate dosarul și configurația de încărcare automată. Încărcările nefinalizate vor fi anulate.</string>
@@ -239,7 +239,7 @@
     <string name="community_testing_bug_text">Ai găsit un bug? Se întâmplă ceva ciudat?</string>
     <string name="community_testing_headline">Ajută-ne să testăm</string>
     <string name="community_testing_report_text">Raportează o problemă pe GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistant</string>
+    <string name="compose_activity_label">arqivo Assistant</string>
     <string name="configure_new_media_folder_detection_notifications">Configurează</string>
     <string name="confirm_removal">Elimină criptarea locală</string>
     <string name="confirmation_remove_file_alert">Sigur vrei să ștergi %1$s?</string>
@@ -385,7 +385,7 @@
     <string name="e2e_signature_is_empty">Metadatele nu au putut fi verificate, semnătura este goală.</string>
     <string name="ecosystem_apps_display_assistant">Asistent</string>
     <string name="ecosystem_apps_display_more">Mai multe</string>
-    <string name="ecosystem_apps_more">Mai multe aplicații Nextcloud</string>
+    <string name="ecosystem_apps_more">Mai multe aplicații arqivo</string>
     <string name="editor_web_view_cannot_open_file">Selectorul de fișiere nu poate fi deschis</string>
     <string name="email_pick_failed">Nu s-a putut alege adresa de e-mail.</string>
     <string name="empty_albums_message">Îți poți organiza toate fotografiile în oricâte albume vrei. Încă nu ai creat niciun album.</string>
@@ -530,7 +530,7 @@
     <string name="file_migration_cleaning">Se curăță…</string>
     <string name="file_migration_dialog_title">Se actualizează dosarul de stocare a datelor</string>
     <string name="file_migration_directory_already_exists">Dosarul de date există deja. Alege una dintre următoarele variante:</string>
-    <string name="file_migration_failed_dir_already_exists">Dosarul Nextcloud există deja</string>
+    <string name="file_migration_failed_dir_already_exists">Dosarul arqivo există deja</string>
     <string name="file_migration_failed_not_enough_space">Este necesar mai mult spațiu</string>
     <string name="file_migration_failed_not_readable">Fișierul sursă nu a putut fi citit</string>
     <string name="file_migration_failed_not_writable">Nu s-a putut scrie în fișierul de destinație</string>
@@ -851,7 +851,7 @@
     <string name="prefs_renew_e2e_certificate">Reînnoiește certificatul de criptare</string>
     <string name="prefs_setup_e2e">Configurează criptarea end-to-end</string>
     <string name="prefs_show_ecosystem_apps">Afișează comutatorul de aplicații</string>
-    <string name="prefs_show_ecosystem_apps_summary">Sugestii de aplicații Nextcloud în antetul navigării</string>
+    <string name="prefs_show_ecosystem_apps_summary">Sugestii de aplicații arqivo în antetul navigării</string>
     <string name="prefs_show_hidden_files">Afișează fișierele ascunse</string>
     <string name="prefs_sourcecode">Obține codul sursă</string>
     <string name="prefs_sycned_folders_summary">Gestionează dosarele pentru încărcarea automată</string>
@@ -1017,7 +1017,7 @@
     <string name="show_video">Afișează videoclipurile</string>
     <string name="sign_tos_failed">Verifică manual termenii de utilizare!</string>
     <string name="signup_with_provider">Înregistrează-te la un furnizor</string>
-    <string name="single_sign_on_request_token" formatted="true">Permiți aplicației %1$s să-ți acceseze contul Nextcloud %2$s?</string>
+    <string name="single_sign_on_request_token" formatted="true">Permiți aplicației %1$s să-ți acceseze contul arqivo %2$s?</string>
     <string name="sort_by">Sortare după</string>
     <string name="sort_favorites_first">Afișează favoritele primele</string>
     <string name="sort_folders_before_files">Sortează dosarele înainte de fișiere</string>
@@ -1062,7 +1062,7 @@
     <string name="storage_permission_dont_ask">Nu mai întreba</string>
     <string name="storage_permission_media_read_only">Media doar pentru citire</string>
     <string name="storage_pictures">Imagini</string>
-    <string name="store_full_desc">Platforma de productivitate găzduită pe propriul server, care te lasă pe tine la control.\n\nFuncționalități:\n* Interfață simplă și modernă, adaptată temei serverului tău\n* Încarcă fișiere pe serverul tău Nextcloud\n* Partajează-le cu alții\n* Păstrează sincronizate fișierele și dosarele favorite\n* Caută în toate dosarele de pe server\n* Încărcare automată pentru fotografiile și videoclipurile făcute cu dispozitivul\n* Rămâi la curent prin notificări\n* Suport pentru mai multe conturi\n* Acces securizat la date cu amprentă sau PIN\n* Integrare cu DAVx⁵ (cunoscut anterior ca DAVdroid) pentru configurarea ușoară a sincronizării calendarului și a contactelor\n\nRaportează problemele la https://github.com/nextcloud/android/issues și discută despre această aplicație la https://help.nextcloud.com/c/clients/android\n\nNou în Nextcloud? Nextcloud este un server privat de sincronizare și partajare a fișierelor și de comunicare. Este software liber, pe care îl poți găzdui singur sau poți plăti o companie să o facă pentru tine. Astfel, tu deții controlul asupra fotografiilor, calendarului, contactelor, documentelor și a tot restul.\n\nDescoperă Nextcloud la https://nextcloud.com</string>
+    <string name="store_full_desc">Platforma de productivitate găzduită pe propriul server, care te lasă pe tine la control.\n\nFuncționalități:\n* Interfață simplă și modernă, adaptată temei serverului tău\n* Încarcă fișiere pe serverul tău arqivo\n* Partajează-le cu alții\n* Păstrează sincronizate fișierele și dosarele favorite\n* Caută în toate dosarele de pe server\n* Încărcare automată pentru fotografiile și videoclipurile făcute cu dispozitivul\n* Rămâi la curent prin notificări\n* Suport pentru mai multe conturi\n* Acces securizat la date cu amprentă sau PIN\n* Integrare cu DAVx⁵ (cunoscut anterior ca DAVdroid) pentru configurarea ușoară a sincronizării calendarului și a contactelor\n\nRaportează problemele la https://github.com/nextcloud/android/issues și discută despre această aplicație la https://help.nextcloud.com/c/clients/android\n\nNou în arqivo? arqivo este un server privat de sincronizare și partajare a fișierelor și de comunicare. Este software liber, pe care îl poți găzdui singur sau poți plăti o companie să o facă pentru tine. Astfel, tu deții controlul asupra fotografiilor, calendarului, contactelor, documentelor și a tot restul.\n\nDescoperă arqivo la https://nextcloud.com</string>
     <string name="store_full_dev_desc">Platforma de productivitate găzduită pe propriul server, care te lasă pe tine la control.\nAceasta este versiunea oficială de dezvoltare, care conține zilnic funcționalități noi netestate, ce pot cauza instabilitate și pierderi de date. Aplicația este destinată utilizatorilor dispuși să testeze și să raporteze erorile care apar. Nu o folosi pentru munca ta productivă!\n\nAtât versiunea oficială de dezvoltare, cât și cea obișnuită sunt disponibile în F-Droid și pot fi instalate în același timp.</string>
     <string name="store_short_desc">Platforma de productivitate găzduită pe propriul server, sub controlul tău</string>
     <string name="store_short_dev_desc">Platforma de productivitate găzduită pe propriul server, sub controlul tău (versiune de dezvoltare)</string>

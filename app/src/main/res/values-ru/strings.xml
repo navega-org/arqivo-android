@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Нет браузера, чтобы открыть эту ссылку.</string>
     <string name="authenticator_activity_please_complete_login_process">Завершите процесс входа в браузере.</string>
     <string name="auto_upload_background_activity_action">Разрешить фоновую активность</string>
-    <string name="auto_upload_battery_optimization_reason">Оптимизация батареи ограничивает фоновую работу Nextcloud.</string>
+    <string name="auto_upload_battery_optimization_reason">Оптимизация батареи ограничивает фоновую работу arqivo.</string>
     <string name="auto_upload_battery_saver_action">Открыть настройки энергосбережения</string>
     <string name="auto_upload_battery_saver_reason">Режим энергосбережения включён и может приостанавливать загрузку.</string>
     <string name="auto_upload_delete_dialog_description">Это удалит папку и конфигурацию автозагрузки. Все незавершённые загрузки будут отменены.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Локальные контакты</string>
     <string name="backup_settings">Настройки резервного копирования</string>
     <string name="backup_title">Резервное копирование контактов и календаря</string>
-    <string name="battery_optimization_banner_message">Расход батареи для Nextcloud ограничен, поэтому Android может откладывать автозагрузку. Снимите ограничение, и автозагрузка будет работать даже в режиме энергосбережения.</string>
+    <string name="battery_optimization_banner_message">Расход батареи для arqivo ограничен, поэтому Android может откладывать автозагрузку. Снимите ограничение, и автозагрузка будет работать даже в режиме энергосбережения.</string>
     <string name="battery_optimization_close">Закрыть</string>
     <string name="battery_optimization_disable">Отключить</string>
     <string name="battery_optimization_exempt_action">Разрешить неограниченный расход батареи</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Нашли ошибку? Заметили необычное поведение программы?</string>
     <string name="community_testing_headline">Помогите нам в тестировании</string>
     <string name="community_testing_report_text">Сообщить о проблеме на GitHub</string>
-    <string name="compose_activity_label">Помощник Nextcloud</string>
+    <string name="compose_activity_label">Помощник arqivo</string>
     <string name="configure_new_media_folder_detection_notifications">Настроить</string>
     <string name="confirm_removal">Отключить шифрование на устройстве</string>
     <string name="confirmation_remove_file_alert">Действительно удалить «%1$s»?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Не удалось проверить метаданные: подпись пуста.</string>
     <string name="ecosystem_apps_display_assistant">Помощник</string>
     <string name="ecosystem_apps_display_more">Ещё</string>
-    <string name="ecosystem_apps_more">Больше приложений для Nextcloud</string>
+    <string name="ecosystem_apps_more">Больше приложений для arqivo</string>
     <string name="editor_web_view_cannot_open_file">Не удалось открыть окно выбора файлов</string>
     <string name="email_pick_failed">Невозможно выбрать адрес электронной почты.</string>
     <string name="empty_albums_message">Фотографии можно разложить по любому числу альбомов. Пока нет ни одного альбома.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Очистка…</string>
     <string name="file_migration_dialog_title">Обновление папки хранения данных</string>
     <string name="file_migration_directory_already_exists">Папка с данными уже существует. Выберите действие:</string>
-    <string name="file_migration_failed_dir_already_exists">Папка «Nextcloud» уже существует</string>
+    <string name="file_migration_failed_dir_already_exists">Папка «arqivo» уже существует</string>
     <string name="file_migration_failed_not_enough_space">Недостаточно свободного места</string>
     <string name="file_migration_failed_not_readable">Не удалось прочитать исходный файл</string>
     <string name="file_migration_failed_not_writable">Не удалось выполнить запись в файл назначения</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Закрыть</string>
     <string name="please_select_a_server">Выберите сервер…</string>
     <string name="power_save_check_dialog_message">Отключение проверки энергосбережения может привести к загрузке файлов при низком заряде батареи!</string>
-    <string name="power_saving_banner_ignored_by_app_message">Режим энергосбережения включён, но для Nextcloud расход батареи не ограничен, поэтому автозагрузка продолжает работать.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Режим энергосбережения включён, но для arqivo расход батареи не ограничен, поэтому автозагрузка продолжает работать.</string>
     <string name="power_saving_banner_restricting_app_message">Режим энергосбережения включён, поэтому автозагрузка приостановлена, пока вы его не выключите.</string>
     <string name="power_saving_settings_action">Открыть настройки энергосбережения</string>
     <string name="pref_behaviour_entries_delete_file">удалён</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Продлить срок действия сертификата шифрования</string>
     <string name="prefs_setup_e2e">Настройка сквозного шифрования</string>
     <string name="prefs_show_ecosystem_apps">Показывать переключатель приложений</string>
-    <string name="prefs_show_ecosystem_apps_summary">Предложения приложений Nextcloud в заголовке боковой панели</string>
+    <string name="prefs_show_ecosystem_apps_summary">Предложения приложений arqivo в заголовке боковой панели</string>
     <string name="prefs_show_hidden_files">Показывать скрытые файлы</string>
     <string name="prefs_sourcecode">Получить исходный код</string>
     <string name="prefs_sycned_folders_summary">Управление папками для автозагрузки</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Показать видео</string>
     <string name="sign_tos_failed">Проверьте условия использования вручную!</string>
     <string name="signup_with_provider">Зарегистрироваться у поставщика услуг</string>
-    <string name="single_sign_on_request_token" formatted="true">Разрешить %1$s доступ к вашей учётной записи Nextcloud %2$s?</string>
+    <string name="single_sign_on_request_token" formatted="true">Разрешить %1$s доступ к вашей учётной записи arqivo %2$s?</string>
     <string name="sort_by">Порядок сортировки</string>
     <string name="sort_favorites_first">Сначала избранное</string>
     <string name="sort_folders_before_files">Начинать список с папок</string>
@@ -1079,8 +1079,8 @@
     <string name="storage_permission_dont_ask">Не спрашивать</string>
     <string name="storage_permission_media_read_only">Медиафайлы только для чтения</string>
     <string name="storage_pictures">Изображения</string>
-    <string name="store_full_desc">Устанавливаемая на свой сервер платформа для повышения продуктивности, которая позволяет держать всё под контролем.\n\nВозможности:\n* Простой, современный интерфейс, соответствующий тематике вашего сервера\n* Загружайте файлы на свой сервер Nextcloud\n* Делитесь ими с другими\n* Синхронизируйте избранные файлы и папки\n* Поиск по всем папкам на вашем сервере\n* Автоматическая загрузка фотографий и видео, снятых на вашем устройстве\n* Будьте в курсе событий благодаря уведомлениям\n* Поддержка нескольких учётных записей\n* Безопасный доступ к вашим данным с помощью отпечатка пальца или PIN-кода\n* Интеграция с DAVx⁵ (ранее известен как DAVdroid) для простой настройки синхронизации календаря и контактов\n\nСообщайте обо всех проблемах на https://github.com/nextcloud/android/issues и обсуждайте это приложение на https://help.nextcloud.com/c/clients/android\n\nНовичок в Nextcloud? Nextcloud — это приватный сервер синхронизации и обмена файлами и коммуникационный сервер. Это свободное программное обеспечение, и вы можете разместить его самостоятельно или заплатить компании, чтобы это сделали за вас. Таким образом, вы управляете своими фотографиями, календарём и контактными данными, документами и всем остальным.\n\nОзнакомьтесь с Nextcloud по адресу https://nextcloud.com</string>
-    <string name="store_full_dev_desc">Платформа, размещаемая на собственных ресурсах и позволяющая самостоятельно управлять данными.\nЭто разрабатываемая версия официального приложения Nextcloud, содержащая новые возможности, тестирование которых ещё не завершено. Разрабатываемая версия может быть нестабильна и её использование может привести к потере данных. Это приложение предназначено для пользователей, которые хотят познакомиться с новыми возможностями и сообщать об обнаруженных ошибках. Не используйте его для работы!\n\nРазрабатываемая версия может быть установлена совместно с официальным приложением Nextcloud, которое также доступно в F-Droid.</string>
+    <string name="store_full_desc">Устанавливаемая на свой сервер платформа для повышения продуктивности, которая позволяет держать всё под контролем.\n\nВозможности:\n* Простой, современный интерфейс, соответствующий тематике вашего сервера\n* Загружайте файлы на свой сервер arqivo\n* Делитесь ими с другими\n* Синхронизируйте избранные файлы и папки\n* Поиск по всем папкам на вашем сервере\n* Автоматическая загрузка фотографий и видео, снятых на вашем устройстве\n* Будьте в курсе событий благодаря уведомлениям\n* Поддержка нескольких учётных записей\n* Безопасный доступ к вашим данным с помощью отпечатка пальца или PIN-кода\n* Интеграция с DAVx⁵ (ранее известен как DAVdroid) для простой настройки синхронизации календаря и контактов\n\nСообщайте обо всех проблемах на https://github.com/nextcloud/android/issues и обсуждайте это приложение на https://help.nextcloud.com/c/clients/android\n\nНовичок в arqivo? arqivo — это приватный сервер синхронизации и обмена файлами и коммуникационный сервер. Это свободное программное обеспечение, и вы можете разместить его самостоятельно или заплатить компании, чтобы это сделали за вас. Таким образом, вы управляете своими фотографиями, календарём и контактными данными, документами и всем остальным.\n\nОзнакомьтесь с arqivo по адресу https://nextcloud.com</string>
+    <string name="store_full_dev_desc">Платформа, размещаемая на собственных ресурсах и позволяющая самостоятельно управлять данными.\nЭто разрабатываемая версия официального приложения arqivo, содержащая новые возможности, тестирование которых ещё не завершено. Разрабатываемая версия может быть нестабильна и её использование может привести к потере данных. Это приложение предназначено для пользователей, которые хотят познакомиться с новыми возможностями и сообщать об обнаруженных ошибках. Не используйте его для работы!\n\nРазрабатываемая версия может быть установлена совместно с официальным приложением arqivo, которое также доступно в F-Droid.</string>
     <string name="store_short_desc">Платформа, размещаемая на собственных ресурсах и позволяющая самостоятельно управлять данными</string>
     <string name="store_short_dev_desc">Платформа, размещаемая на собственных ресурсах и позволяющая самостоятельно управлять данными (разрабатываемая версия)</string>
     <string name="stream">Потоковое вещание…</string>

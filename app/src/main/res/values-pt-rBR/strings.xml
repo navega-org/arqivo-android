@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Não há nenhum navegador disponível para abrir este link.</string>
     <string name="authenticator_activity_please_complete_login_process">Por favor, conclua o processo de login no seu navegador</string>
     <string name="auto_upload_background_activity_action">Permitir atividades em segundo plano</string>
-    <string name="auto_upload_battery_optimization_reason">A atividade em segundo plano do Nextcloud é limitada pela otimização da bateria.</string>
+    <string name="auto_upload_battery_optimization_reason">A atividade em segundo plano do arqivo é limitada pela otimização da bateria.</string>
     <string name="auto_upload_battery_saver_action">Abrir as configurações do economizador de bateria</string>
     <string name="auto_upload_battery_saver_reason">O modo de economia de bateria está ativado e pode interromper os envios.</string>
     <string name="auto_upload_delete_dialog_description">Isso removerá a pasta e a configuração de upload automático. Quaisquer envios em andamento serão cancelados.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Contatos locais</string>
     <string name="backup_settings">Configurações de backup </string>
     <string name="backup_title">Backup de contatos e calendário</string>
-    <string name="battery_optimization_banner_message">O uso da bateria do Nextcloud é restrito; por isso, o Android pode atrasar o upload automático. Com o uso da bateria irrestrito, o upload automático continua funcionando mesmo no modo de economia de energia.</string>
+    <string name="battery_optimization_banner_message">O uso da bateria do arqivo é restrito; por isso, o Android pode atrasar o upload automático. Com o uso da bateria irrestrito, o upload automático continua funcionando mesmo no modo de economia de energia.</string>
     <string name="battery_optimization_close">Fechar</string>
     <string name="battery_optimization_disable">Desativar</string>
     <string name="battery_optimization_exempt_action">Permitir o uso irrestrito da bateria</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Encontrou um erro? Algo estranho?</string>
     <string name="community_testing_headline">Ajude testando</string>
     <string name="community_testing_report_text">Relate um problema no GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistente</string>
+    <string name="compose_activity_label">arqivo Assistente</string>
     <string name="configure_new_media_folder_detection_notifications">Configurar</string>
     <string name="confirm_removal">Remover criptografia local</string>
     <string name="confirmation_remove_file_alert">Quer realmente excluir %1$s?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Não foi possível verificar os metadados; a assinatura está vazia.</string>
     <string name="ecosystem_apps_display_assistant">Assistente</string>
     <string name="ecosystem_apps_display_more">Mais</string>
-    <string name="ecosystem_apps_more">Mais Aplicativos Nextcloud</string>
+    <string name="ecosystem_apps_more">Mais Aplicativos arqivo</string>
     <string name="editor_web_view_cannot_open_file">Não é possível abrir o seletor de arquivos</string>
     <string name="email_pick_failed">Falha ao escolher o endereço de e-mail.</string>
     <string name="empty_albums_message">Você pode organizar todas as suas fotos em quantos álbuns quiser. Você ainda não criou nenhum álbum.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Limpando…</string>
     <string name="file_migration_dialog_title">Atualizando a pasta de armazenamento se dados</string>
     <string name="file_migration_directory_already_exists">Pasta de dados já existe. Escolha uma das seguintes:</string>
-    <string name="file_migration_failed_dir_already_exists">Pasta Nextcloud já existe</string>
+    <string name="file_migration_failed_dir_already_exists">Pasta arqivo já existe</string>
     <string name="file_migration_failed_not_enough_space">Mais espaço é necessário</string>
     <string name="file_migration_failed_not_readable">Não foi possível ler o arquivo fonte</string>
     <string name="file_migration_failed_not_writable">Não foi possível gravar o arquivo de destino</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Fechar</string>
     <string name="please_select_a_server">Selecione um servidor…</string>
     <string name="power_save_check_dialog_message">Desativar a verificação de economia de energia pode resultar em uploads com a bateria baixa!</string>
-    <string name="power_saving_banner_ignored_by_app_message">O modo de economia de energia está ativado, mas o Nextcloud não tem restrições de uso da bateria, então o upload automático continua funcionando.</string>
+    <string name="power_saving_banner_ignored_by_app_message">O modo de economia de energia está ativado, mas o arqivo não tem restrições de uso da bateria, então o upload automático continua funcionando.</string>
     <string name="power_saving_banner_restricting_app_message">O modo de economia de energia está ativado, portanto, o upload automático está suspenso até que você o desative.</string>
     <string name="power_saving_settings_action">Abrir as configurações de economia de energia</string>
     <string name="pref_behaviour_entries_delete_file">excluído</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Renovar o certificado de criptografia</string>
     <string name="prefs_setup_e2e">Configurar criptografia de ponta-a-ponta</string>
     <string name="prefs_show_ecosystem_apps">Mostrar alternador de aplicativos</string>
-    <string name="prefs_show_ecosystem_apps_summary">Sugestões de aplicativos Nextcloud no título de navegação</string>
+    <string name="prefs_show_ecosystem_apps_summary">Sugestões de aplicativos arqivo no título de navegação</string>
     <string name="prefs_show_hidden_files">Mostrar arquivos ocultos</string>
     <string name="prefs_sourcecode">Obter código-fonte</string>
     <string name="prefs_sycned_folders_summary">Gerenciar pastas para upload automático</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Não pergunte</string>
     <string name="storage_permission_media_read_only">Mídia somente leitura</string>
     <string name="storage_pictures">Imagens</string>
-    <string name="store_full_desc">A plataforma de produtividade auto-hospedada que mantém você no controle.\n\nRecursos:\n* Interface fácil e moderna, adequada ao tema do seu servidor\n* Faça upload de arquivos para o seu servidor Nextcloud\n* Compartilhe-os com outras pessoas\n * Mantenha seus arquivos e pastas favoritos sincronizados\n* Pesquise todas as pastas do seu servidor\n* Faça upload automático de fotos e vídeos feitos pelo seu dispositivo\n* Mantenha-se atualizado com notificações\n* Suporte para várias contas\n* Acesso seguro aos seus dados com impressão digital ou PIN\n* Integração com DAVx⁵ (anteriormente conhecido como DAVdroid) para facilitar a configuração de sincronização de calendário e contatos\n\nPor favor, relate todos os problemas em https://github.com/nextcloud/android/issues e discuta este aplicativo em https://help.nextcloud.com/c/clients/android\n\n Novo no Nextcloud? Nextcloud é um servidor privado de sincronização e compartilhamento de arquivos e de comunicação. É um software livre e você pode hospedá-lo sozinho ou pagar uma empresa para fazer isso por você. Dessa forma, você controla suas fotos, sua agenda e dados de contatos, seus documentos e tudo mais.\n\nConheça o Nextcloud em https://nextcloud.com</string>
+    <string name="store_full_desc">A plataforma de produtividade auto-hospedada que mantém você no controle.\n\nRecursos:\n* Interface fácil e moderna, adequada ao tema do seu servidor\n* Faça upload de arquivos para o seu servidor arqivo\n* Compartilhe-os com outras pessoas\n * Mantenha seus arquivos e pastas favoritos sincronizados\n* Pesquise todas as pastas do seu servidor\n* Faça upload automático de fotos e vídeos feitos pelo seu dispositivo\n* Mantenha-se atualizado com notificações\n* Suporte para várias contas\n* Acesso seguro aos seus dados com impressão digital ou PIN\n* Integração com DAVx⁵ (anteriormente conhecido como DAVdroid) para facilitar a configuração de sincronização de calendário e contatos\n\nPor favor, relate todos os problemas em https://github.com/nextcloud/android/issues e discuta este aplicativo em https://help.nextcloud.com/c/clients/android\n\n Novo no arqivo? arqivo é um servidor privado de sincronização e compartilhamento de arquivos e de comunicação. É um software livre e você pode hospedá-lo sozinho ou pagar uma empresa para fazer isso por você. Dessa forma, você controla suas fotos, sua agenda e dados de contatos, seus documentos e tudo mais.\n\nConheça o arqivo em https://nextcloud.com</string>
     <string name="store_full_dev_desc">A plataforma de produtividade auto-hospedada que mantém você no controle.\nEsta é a versão oficial de desenvolvimento, apresentando uma amostra diária de qualquer nova funcionalidade não testada e que pode causar instabilidade e perda de dados. O aplicativo é para usuários dispostos a testar e relatar erros caso eles ocorram. Não o use para o seu trabalho produtivo!\n\nOs aplicativos oficiais e a versão regular estão disponíveis no F-droid e podem ser instalados ao mesmo tempo.</string>
     <string name="store_short_desc">A plataforma de produtividade auto-hospedada que mantém você no controle</string>
     <string name="store_short_dev_desc">A plataforma de produtividade auto-hospedada que mantém você no controle (versão preview)</string>

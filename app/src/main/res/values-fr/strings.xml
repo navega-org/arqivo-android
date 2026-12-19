@@ -130,7 +130,7 @@
     <string name="authenticator_activity_no_web_browser_found">Aucun navigateur n\'est disponible pour ouvrir ce lien.</string>
     <string name="authenticator_activity_please_complete_login_process">Veuillez finaliser la connexion dans votre navigateur</string>
     <string name="auto_upload_background_activity_action">Autoriser l’activité en arrière-plan</string>
-    <string name="auto_upload_battery_optimization_reason">L’activité en arrière-plan de Nextcloud est limitée par l’optimisation de la batterie.</string>
+    <string name="auto_upload_battery_optimization_reason">L’activité en arrière-plan de arqivo est limitée par l’optimisation de la batterie.</string>
     <string name="auto_upload_battery_saver_action">Ouvrir les paramètres d’économie de batterie</string>
     <string name="auto_upload_battery_saver_reason">L’économiseur de batterie est activé et peut interrompre les téléversements.</string>
     <string name="auto_upload_delete_dialog_description">Cette action supprimera le dossier et la configuration de téléversement automatique. Tout téléversement inachevé sera annulé.</string>
@@ -169,7 +169,7 @@
     <string name="backup_list_adapter_local_contacts">Contacts locaux</string>
     <string name="backup_settings">Paramètres de sauvegarde</string>
     <string name="backup_title">Sauvegarde des contacts et de l\'agenda</string>
-    <string name="battery_optimization_banner_message">L\'usage de la batterie par Nextcloud est restreint. Par conséquent, Android peut retarder le téléversement automatique. Avec un usage non restreint de la batterie, le téléversement automatique continue de fonctionner même en mode d\'économie d\'énergie.</string>
+    <string name="battery_optimization_banner_message">L\'usage de la batterie par arqivo est restreint. Par conséquent, Android peut retarder le téléversement automatique. Avec un usage non restreint de la batterie, le téléversement automatique continue de fonctionner même en mode d\'économie d\'énergie.</string>
     <string name="battery_optimization_close">Fermer</string>
     <string name="battery_optimization_disable">Désactiver</string>
     <string name="battery_optimization_exempt_action">Autoriser l\'usage non restreint de la batterie</string>
@@ -244,7 +244,7 @@
     <string name="community_testing_bug_text">Vous avez trouvé un bug ? Quelque chose vous semble étrange ?</string>
     <string name="community_testing_headline">Aidez en réalisant des tests</string>
     <string name="community_testing_report_text">Signaler un problème sur GitHub</string>
-    <string name="compose_activity_label">Nextcloud Assistant</string>
+    <string name="compose_activity_label">arqivo Assistant</string>
     <string name="configure_new_media_folder_detection_notifications">Configurer</string>
     <string name="confirm_removal">Retirer le chiffrement local</string>
     <string name="confirmation_remove_file_alert">Souhaitez-vous vraiment supprimer %1$s ?</string>
@@ -391,7 +391,7 @@
     <string name="e2e_signature_is_empty">Impossible de vérifier les métadonnées, la signature est vide.</string>
     <string name="ecosystem_apps_display_assistant">Assistant</string>
     <string name="ecosystem_apps_display_more">Plus</string>
-    <string name="ecosystem_apps_more">Plus d’applications Nextcloud</string>
+    <string name="ecosystem_apps_more">Plus d’applications arqivo</string>
     <string name="editor_web_view_cannot_open_file">Impossible d\'ouvrir le sélecteur de fichiers</string>
     <string name="email_pick_failed">Le choix de l\'adresse e-mail a échoué.</string>
     <string name="empty_albums_message">Vous pouvez organiser toutes vos photos dans autant d\'albums que vous voulez. Vous n\'avez pas créé d\'album pour le moment.</string>
@@ -539,7 +539,7 @@
     <string name="file_migration_cleaning">Nettoyage…</string>
     <string name="file_migration_dialog_title">Mise à jour du dossier de stockage des données</string>
     <string name="file_migration_directory_already_exists">Le dossier de données existe déjà. Choisissez l’une des options suivantes :</string>
-    <string name="file_migration_failed_dir_already_exists">Le dossier Nextcloud existe déjà</string>
+    <string name="file_migration_failed_dir_already_exists">Le dossier arqivo existe déjà</string>
     <string name="file_migration_failed_not_enough_space">Davantage d’espace est nécessaire</string>
     <string name="file_migration_failed_not_readable">Impossible de lire le fichier source</string>
     <string name="file_migration_failed_not_writable">Impossible d’écrire dans le fichier de destination</string>
@@ -805,7 +805,7 @@
     <string name="player_media_controls_close_action_title">Fermer</string>
     <string name="please_select_a_server">Veuillez sélectionner un serveur…</string>
     <string name="power_save_check_dialog_message">Désactiver la vérification de l’économie d’énergie peut entraîner le téléversement de fichiers lorsque la batterie est faible !</string>
-    <string name="power_saving_banner_ignored_by_app_message">Le mode d\'économie d\'énergie est actif mais Nextcloud dispose d\'un usage non restreint de la batterie. Par conséquent, le téléversement automatique continue de fonctionner.</string>
+    <string name="power_saving_banner_ignored_by_app_message">Le mode d\'économie d\'énergie est actif mais arqivo dispose d\'un usage non restreint de la batterie. Par conséquent, le téléversement automatique continue de fonctionner.</string>
     <string name="power_saving_banner_restricting_app_message">Le mode d\'économie d\'énergie est actif. Par conséquent, le téléversement automatique est suspendu jusqu\'à ce que vous désactiviez ce mode.</string>
     <string name="power_saving_settings_action">Ouvrir les paramètres d\'économie d\'énergie</string>
     <string name="pref_behaviour_entries_delete_file">supprimé</string>
@@ -868,7 +868,7 @@
     <string name="prefs_renew_e2e_certificate">Renouveler le certificat de chiffrement</string>
     <string name="prefs_setup_e2e">Configurer le chiffrement de bout en bout</string>
     <string name="prefs_show_ecosystem_apps">Afficher le sélecteur d\'applications</string>
-    <string name="prefs_show_ecosystem_apps_summary">Suggestions d\'applications Nextcloud dans l\'en-tête de navigation</string>
+    <string name="prefs_show_ecosystem_apps_summary">Suggestions d\'applications arqivo dans l\'en-tête de navigation</string>
     <string name="prefs_show_hidden_files">Afficher les fichiers masqués</string>
     <string name="prefs_sourcecode">Obtenir le code source</string>
     <string name="prefs_sycned_folders_summary">Gérer les dossiers pour le téléversement automatique</string>
@@ -1034,7 +1034,7 @@
     <string name="show_video">Afficher les vidéos</string>
     <string name="sign_tos_failed">Veuillez vérifier manuellement les conditions générales d’utilisation !</string>
     <string name="signup_with_provider">S’inscrire auprès d’un fournisseur</string>
-    <string name="single_sign_on_request_token" formatted="true">Autoriser %1$s à accéder à votre compte Nextcloud %2$s ?</string>
+    <string name="single_sign_on_request_token" formatted="true">Autoriser %1$s à accéder à votre compte arqivo %2$s ?</string>
     <string name="sort_by">Trier par</string>
     <string name="sort_favorites_first">Trier les favoris en premier</string>
     <string name="sort_folders_before_files">Trier les dossiers avant les fichiers</string>
@@ -1079,7 +1079,7 @@
     <string name="storage_permission_dont_ask">Ne pas demander</string>
     <string name="storage_permission_media_read_only">Médias en lecture seule</string>
     <string name="storage_pictures">Images</string>
-    <string name="store_full_desc">La plateforme de productivité auto-hébergée qui vous permet de garder le contrôle.\n\nFonctionnalités :\n* Interface simple et moderne, adaptée au thème de votre serveur\n* Téléversez des fichiers sur votre serveur Nextcloud\n* Partagez-les avec d’autres personnes\n* Gardez vos fichiers et dossiers favoris synchronisés\n* Recherchez dans tous les dossiers de votre serveur\n* Téléversement automatique des photos et vidéos prises par votre appareil\n* Restez informé grâce aux notifications\n* Prise en charge de plusieurs comptes\n* Accès sécurisé à vos données par empreinte digitale ou code PIN\n* Intégration à DAVx⁵ (anciennement DAVdroid) pour configurer facilement la synchronisation de l’agenda et des contacts\n\nVeuillez signaler tout problème sur https://github.com/nextcloud/android/issues et discuter de cette application sur https://help.nextcloud.com/c/clients/android\n\nVous découvrez Nextcloud ? Nextcloud est un serveur privé de synchronisation et de partage de fichiers et de communication. C’est un logiciel libre que vous pouvez héberger vous-même ou faire héberger par une entreprise. Ainsi, vous gardez le contrôle de vos photos, de votre agenda et de vos contacts, de vos documents et de toutes vos autres données.\n\nDécouvrez Nextcloud sur https://nextcloud.com</string>
+    <string name="store_full_desc">La plateforme de productivité auto-hébergée qui vous permet de garder le contrôle.\n\nFonctionnalités :\n* Interface simple et moderne, adaptée au thème de votre serveur\n* Téléversez des fichiers sur votre serveur arqivo\n* Partagez-les avec d’autres personnes\n* Gardez vos fichiers et dossiers favoris synchronisés\n* Recherchez dans tous les dossiers de votre serveur\n* Téléversement automatique des photos et vidéos prises par votre appareil\n* Restez informé grâce aux notifications\n* Prise en charge de plusieurs comptes\n* Accès sécurisé à vos données par empreinte digitale ou code PIN\n* Intégration à DAVx⁵ (anciennement DAVdroid) pour configurer facilement la synchronisation de l’agenda et des contacts\n\nVeuillez signaler tout problème sur https://github.com/nextcloud/android/issues et discuter de cette application sur https://help.nextcloud.com/c/clients/android\n\nVous découvrez arqivo ? arqivo est un serveur privé de synchronisation et de partage de fichiers et de communication. C’est un logiciel libre que vous pouvez héberger vous-même ou faire héberger par une entreprise. Ainsi, vous gardez le contrôle de vos photos, de votre agenda et de vos contacts, de vos documents et de toutes vos autres données.\n\nDécouvrez arqivo sur https://nextcloud.com</string>
     <string name="store_full_dev_desc">La plateforme de productivité auto-hébergée qui vous permet de garder le contrôle.\nIl s’agit de la version officielle de développement, qui intègre chaque jour de nouvelles fonctionnalités non testées susceptibles de provoquer des instabilités et des pertes de données. Cette application s’adresse aux personnes souhaitant tester ces nouveautés et signaler les bugs rencontrés. Ne l’utilisez pas pour un usage en production !\n\nLa version officielle de développement et la version stable sont toutes deux disponibles sur F-Droid et peuvent être installées simultanément.</string>
     <string name="store_short_desc">La plateforme de productivité auto-hébergée qui vous permet de garder le contrôle</string>
     <string name="store_short_dev_desc">La plateforme de productivité auto-hébergée qui vous permet de garder le contrôle (version de développement en démonstration)</string>
