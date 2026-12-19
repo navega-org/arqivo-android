@@ -269,17 +269,6 @@ class DialogFragmentIT : AbstractIT() {
                 )
                 userAccountManager.setCurrentOwnCloudAccount(newAccount.name)
 
-                val newAccount2 = Account("user1@nextcloud.localhost", MainApp.getAccountType(targetContext))
-                accountManager.addAccountExplicitly(newAccount2, "password", null)
-                accountManager.setUserData(newAccount2, AccountUtils.Constants.KEY_OC_BASE_URL, serverUrl)
-                accountManager.setUserData(newAccount2, AccountUtils.Constants.KEY_USER_ID, "user1")
-                accountManager.setUserData(newAccount2, AccountUtils.Constants.KEY_OC_VERSION, "20.0.0")
-                accountManager.setAuthToken(
-                    newAccount2,
-                    AccountTypeUtils.getAuthTokenTypePass(newAccount.type),
-                    "password"
-                )
-
                 sut = newInstance(
                     RegisteredUser(
                         newAccount,

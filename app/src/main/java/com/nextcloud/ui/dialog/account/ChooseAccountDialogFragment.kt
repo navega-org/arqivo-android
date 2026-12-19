@@ -19,18 +19,13 @@ import android.widget.ImageView
 import androidx.fragment.app.DialogFragment
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.nextcloud.client.account.User
-import com.nextcloud.client.account.UserAccountManager
 import com.nextcloud.client.di.Injectable
 import com.nextcloud.utils.avatar.AvatarGenerationListener
 import com.nextcloud.utils.avatar.AvatarGenerator
 import com.nextcloud.utils.extensions.getParcelableArgument
-import com.nextcloud.utils.mdm.MDMConfig
 import com.owncloud.android.R
 import com.owncloud.android.databinding.DialogChooseAccountBinding
-import com.owncloud.android.ui.activity.BaseActivity
-import com.owncloud.android.ui.activity.drawer.DrawerActivity
-import com.owncloud.android.ui.adapter.UserListAdapter
-import com.owncloud.android.ui.adapter.UserListItem
+import com.owncloud.android.ui.activity.ManageAccountsActivity
 import com.owncloud.android.utils.theme.ViewThemeUtils
 import javax.inject.Inject
 
@@ -39,11 +34,9 @@ private const val ARG_CURRENT_USER_PARAM = "currentUser"
 class ChooseAccountDialogFragment :
     DialogFragment(),
     AvatarGenerationListener,
-    UserListAdapter.ClickListener,
     Injectable {
     private lateinit var dialogView: View
     private var currentUser: User? = null
-    private lateinit var accountManager: UserAccountManager
 
     private var _binding: DialogChooseAccountBinding? = null
     val binding get() = _binding!!
@@ -76,7 +69,6 @@ class ChooseAccountDialogFragment :
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        accountManager = (activity as BaseActivity).userAccountManager
         currentUser?.let { user ->
 
             // Defining user picture
@@ -97,34 +89,14 @@ class ChooseAccountDialogFragment :
             val icon = viewThemeUtils.platform.tintPrimaryDrawable(requireContext(), R.drawable.ic_check_circle)
             binding.currentAccount.accountMenu.setImageDrawable(icon)
 
-            // Creating adapter for accounts list
-            val adapter = UserListAdapter(
-                activity as BaseActivity,
-                accountManager,
-                getAccountListItems(),
-                this,
-                false,
-                false,
-                true,
-                viewThemeUtils,
-                avatarGenerator
-            )
-
-            if (!MDMConfig.multiAccountSupport(requireContext())) {
-                binding.addAccount.visibility = View.GONE
-            }
-
-            binding.accountsList.adapter = adapter
-
             // Creating listeners for quick-actions
             binding.currentAccount.root.setOnClickListener {
                 dismiss()
             }
-            binding.addAccount.setOnClickListener {
-                (activity as DrawerActivity).openAddAccount()
-            }
-            binding.manageAccounts.setOnClickListener {
-                (activity as DrawerActivity).openManageAccounts()
+            binding.removeAccount.setOnClickListener {
+                val fragmentManager = requireActivity().supportFragmentManager
+                dismiss()
+                ManageAccountsActivity.openAccountRemovalDialog(user, fragmentManager)
             }
         }
 
@@ -135,22 +107,8 @@ class ChooseAccountDialogFragment :
         viewThemeUtils.platform.themeDialogDivider(binding.separatorLine)
         viewThemeUtils.platform.themeDialog(binding.root)
 
-        viewThemeUtils.material.colorMaterialTextButton(binding.addAccount)
-        viewThemeUtils.dialog.colorDialogMenuText(binding.addAccount)
-        viewThemeUtils.material.colorMaterialTextButton(binding.manageAccounts)
-        viewThemeUtils.dialog.colorDialogMenuText(binding.manageAccounts)
-    }
-
-    private fun getAccountListItems(): List<UserListItem> {
-        val users = accountManager.allUsers
-        val adapterUserList: MutableList<UserListItem> = ArrayList(users.size)
-        // Remove the current account from the adapter to display only other accounts
-        for (user in users) {
-            if (user != currentUser) {
-                adapterUserList.add(UserListItem(user))
-            }
-        }
-        return adapterUserList
+        viewThemeUtils.material.colorMaterialTextButton(binding.removeAccount)
+        viewThemeUtils.dialog.colorDialogMenuText(binding.removeAccount)
     }
 
     /**
@@ -175,14 +133,6 @@ class ChooseAccountDialogFragment :
         if (_binding != null) {
             binding.currentAccount.userIcon.setImageDrawable(avatarDrawable)
         }
-    }
-
-    override fun onAccountClicked(user: User?) {
-        (activity as DrawerActivity).accountClicked(user)
-    }
-
-    override fun onOptionItemClicked(user: User?, view: View?) {
-        // Un-needed for this context
     }
 
     override fun onDestroyView() {
