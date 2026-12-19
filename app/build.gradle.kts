@@ -106,7 +106,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.nextcloud.client"
+        applicationId = "tech.navega.arqivo.poc"
         minSdk {
             version = release(28)
         }
@@ -160,17 +160,17 @@ android {
     productFlavors {
         // used for f-droid
         register("generic") {
-            applicationId = "com.nextcloud.client"
+            applicationId = "tech.navega.arqivo.poc"
             dimension = "default"
         }
 
         register("gplay") {
-            applicationId = "com.nextcloud.client"
+            applicationId = "tech.navega.arqivo.poc"
             dimension = "default"
         }
 
         register("huawei") {
-            applicationId = "com.nextcloud.client"
+            applicationId = "tech.navega.arqivo.poc"
             dimension = "default"
         }
 
