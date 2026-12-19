@@ -169,7 +169,7 @@ Quando não há conta no aparelho:
   o slideshow, "Sign up with provider" e "Host your own server" (e os recursos órfãos: strings `first_run_*`,
   `signup_with_provider`, `host_your_own_server`, estilo `OutlineLoginButton`, drawables `arqivo_waves`,
   `arqivo_cloud_pattern`, `arqivo_symbol_dark/light`, exceção de tint em `FeatureFragment.java`).
-- Servidor fixo: `webview_login_url` em `values/setup.xml` = `https://arqivo.navega.tech/index.php/login/v2`.
+- Servidor fixo: `webview_login_url` em `values/setup.xml` = `https://arqivo-poc.navega.tech/index.php/login/v2`.
   O Login pula a tela de URL e abre direto o navegador do sistema no Login Flow v2 do servidor. O valor precisa ser a
   URL completa terminando em `/index.php/login/v2`.
 - `AuthenticatorActivity.kt`: o início do login agora espera o retorno da `FirstRunActivity`
@@ -177,14 +177,14 @@ Quando não há conta no aparelho:
 - `show_provider_or_own_installation` continua `true` (se for `false` a tela inicial é pulada).
 - Código do cadastro por provedor (`SignupWebViewLogin`, `EXTRA_USE_PROVIDER_AS_WEBLOGIN`, `provider_registration_server`)
   ficou, mas não é mais alcançável pela interface.
-- Testado no aparelho: Login abre direto a página "Conectar à sua conta" de `arqivo.navega.tech`. Essa página mostra o
+- Testado no aparelho: Login abre direto a página "Conectar à sua conta" de `arqivo-poc.navega.tech`. Essa página mostra o
   user-agent do app ("Nextcloud-android/35.2.0 …"), que ainda carrega a marca Nextcloud (ver `GlideHelper.kt:226`).
 - Pendências: as 6 imagens de referência `FirstRunActivityIT_open*.png` em `app/screenshots/generic/debug/` ficaram
   desatualizadas (regenerar com `scripts/updateScreenshots.sh`); a URL fixa vale para todos os usuários do build
   (sem servidor alternativo, sem QR code, sem `enforce_servers`).
 
 ## 7. Logo do drawer
-O cabeçalho do drawer usava o logo vindo do servidor (Theming do `arqivo.navega.tech`). Esse logo é a versão para fundo
+O cabeçalho do drawer usava o logo vindo do servidor (Theming do `arqivo-poc.navega.tech`). Esse logo é a versão para fundo
 claro (verde sobre verde) e ficava invisível. Agora o drawer mantém o logo embutido (versão branca) por causa do bool
 `show_server_logo_in_drawer=false` em `values/setup.xml` (`DrawerHeaderController.kt`); a cor de fundo continua vindo do
 servidor. Com `true`, volta o comportamento original. Alternativa no servidor: subir o logo para fundo escuro no

@@ -105,7 +105,7 @@
     <string name="login_data_own_scheme" translatable="false">nc</string>
     <!-- url for webview login, with the protocol prefix and with full url (normally /index.php/login/flow)
     If set, will replace all other login methods available -->
-    <string name="webview_login_url" translatable="false">https://arqivo.navega.tech/index.php/login/v2</string>
+    <string name="webview_login_url" translatable="false">https://arqivo-poc.navega.tech/index.php/login/v2</string>
 
     <!--    [{\"name\":\"name1\",\"url\":\"url\"},{\"name\":\"name2\",\"url\":\"url1\"}]-->
     <string name="enforce_servers" translatable="false"></string>
